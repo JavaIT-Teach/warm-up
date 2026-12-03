@@ -139,10 +139,10 @@ WU.content.timemachineScreen = {
     demo: 'TEACHER DEMO: I go first!', demoShow: false
   },
   levels: [
-    { t_pp: false, t_ppc: false, t_pas: false, t_pac: false, t_pap: false, t_papc: false, t_fs: false, t_fc: false, t_fp: false, t_fpc: false, sQ: true, demoShow: true, hintAuto: true },
-    { t_pp: false, t_ppc: false, t_pac: false, t_pap: false, t_papc: false, t_fc: false, t_fp: false, t_fpc: false, hintAuto: true },
-    { t_ppc: false, t_pap: false, t_papc: false, t_fc: false, t_fp: false, t_fpc: false },
-    { t_papc: false, t_fp: false, t_fpc: false },
+    { sQ: true, demoShow: true, hintAuto: true },
+    { hintAuto: true },
+    {},
+    {},
     {}, {}, {}
   ]
 };
