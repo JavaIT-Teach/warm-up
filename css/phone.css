@@ -121,6 +121,8 @@ body.phone button { color: var(--ink); }
 .psel { flex: 1 1 auto; min-width: 0; padding: 8px 10px; background: #fff; border: 3px solid var(--ink); border-radius: 0; font-size: 15px; font-weight: 800; }
 .ptog { flex: none; padding: 8px 12px; background: #fff; border: 3px solid var(--ink); font-family: var(--display); font-size: 13px; }
 .ptog.on { background: var(--pink); }
+.tpicks { flex-wrap: wrap; gap: 6px; }
+.tpicks .ptog { font-size: 12px; padding: 6px 8px; }
 
 /* multiple choice */
 .pchoices { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }

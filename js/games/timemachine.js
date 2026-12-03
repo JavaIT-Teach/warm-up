@@ -3,10 +3,11 @@
    WHEN gives away the tense. The picked student builds the sentence; Space reveals it with the tense name.
    T chooses the family: all tenses, simple only, continuous only, perfect only, perfect continuous only,
    present only, past only or future only (from the tenses this level uses).
+   Y opens the tense picker: choose 1 or 2 specific tenses (saved per level; T then also cycles to "MY TENSES").
    Silly mode (Z) mixes in silly subjects and verbs (a penguin, three tiny aliens, steal the moon).
    Verbs are tasks (finish) or activities (no end): deadlines (by 2030) only go with tasks, lengths of time (for two hours) only with activities.
    H shows the pattern and an example in the same tense and type (another subject and verb); the reveal shows them too.
-   Keys: Space spin / reveal, H pattern + example, T tense family, Z silly mode, P other student, 1-4 team points.
+   Keys: Space spin / reveal, H pattern + example, T tense family, Y choose 1-2 tenses, Z silly mode, P other student, 1-4 team points.
    Content: content/timemachine.js (the same lists at every level) and Screen text & timing (tenses per level). */
 (function () {
   'use strict';
@@ -49,6 +50,7 @@
   fields.push({ type: 'head', label: 'Names on screen' });
   TENSES.forEach(function (t) { fields.push({ k: 'n_' + t, label: 'Name: ' + TNAMES[t], type: 'text', max: 32 }); });
   FAMILIES.forEach(function (f) { fields.push({ k: 'f_' + f[0], label: 'Family (T key): ' + f[0], type: 'text', max: 28 }); });
+  fields.push({ k: 'f_pick', label: 'Family (T key): the 1-2 tenses you chose (Y key)', type: 'text', max: 28 });
   fields.push({ k: 'demo', label: 'Teacher demo banner (first spin only)', type: 'text', max: 40 }, { k: 'demoShow', label: 'Teacher demo round', type: 'bool', on: 'On', off: 'Off' });
 
   var scr = kit.screen({ game: 'timemachine', title: 'Time Machine', content: function () { return WU.content.timemachineScreen; }, fields: fields });
@@ -148,8 +150,16 @@
 
   /* ---------- families and the round ---------- */
   function levelTenses() { var S = scr.get(); return TENSES.filter(function (t) { return S['t_' + t]; }); }
+  // Tenses this level can play: switched on and with at least one time phrase.
+  function playable() { var lt = levelTenses(), mk = WU.list('timemachine', 'markers', 0); return lt.filter(function (t) { return mk.some(function (m) { return m.tense === t && m.text; }); }); }
+  // The 1-2 tenses the teacher chose (Y key / phone), per level.
+  var MAXPICK = 2;
+  function picks() { var p = WU.store.get('tm-pick-' + WU.state.level, []), ok = playable(); return ok.filter(function (t) { return Array.isArray(p) && p.indexOf(t) >= 0; }).slice(0, MAXPICK); }
+  function setPicks(a) { WU.store.set('tm-pick-' + WU.state.level, (a || []).slice(-MAXPICK)); }
+  function pickName(S) { return picks().map(function (t) { return (S['n_' + t] || TNAMES[t]).toUpperCase(); }).join(' + '); }
   function families() {
-    var lt = levelTenses(), mk = WU.list('timemachine', 'markers', 0), out = [], seen = {};
+    var lt = levelTenses(), mk = WU.list('timemachine', 'markers', 0), out = [], seen = {}, pk = picks();
+    if (pk.length) { out.push({ id: 'pick', tenses: pk }); seen[pk.join(',')] = 1; }
     FAMILIES.forEach(function (f) {
       var ts = f[1].filter(function (t) { return lt.indexOf(t) >= 0 && mk.some(function (m) { return m.tense === t && m.text; }); }), key = ts.join(',');
       if (!ts.length || seen[key]) return; // same tenses as a family already listed: skip it
@@ -219,7 +229,7 @@
   WU.engines = WU.engines || {};
   WU.engines.timemachine = {
     TNAMES: TNAMES, scr: scr, families: families, pick: pickRound, round: round, answers: answers, example: makeExample,
-    build: build, asText: asText, asHTML: asHTML, silly: silly
+    build: build, asText: asText, asHTML: asHTML, silly: silly, playable: playable, picks: picks, setPicks: setPicks, MAXPICK: MAXPICK
   };
 
   /* ---------- screen ---------- */
@@ -227,7 +237,8 @@
   function render() {
     var S = scr.get(), ph = st.phase, r = round(), f = family(), h = '';
     h += '<div class="ghead">' + kit.chip(S.tag, scr.ea('tag'), '#3d6bff') +
-      (f ? '<div class="gpill tmfam" data-h="fam"' + scr.ea('f_' + f.id) + '>' + WU.esc(S['f_' + f.id]) + '</div>' : '') +
+      (f ? (f.id === 'pick' ? '<div class="gpill tmfam" data-h="fam" data-auto>' + WU.esc(pickName(S)) + '</div>'
+        : '<div class="gpill tmfam" data-h="fam"' + scr.ea('f_' + f.id) + '>' + WU.esc(S['f_' + f.id]) + '</div>') : '') +
       (silly() && S.silly ? '<div class="gpill tmsilly"' + scr.ea('silly') + '>' + WU.esc(S.silly) + '</div>' : '') +
       (st.demo && S.demo ? '<div class="demo"' + scr.ea('demo') + '>' + WU.esc(S.demo) + '</div>' : '') + '</div>';
     if (+S.seconds > 0) h += bar.html();
@@ -264,9 +275,9 @@
   function renderHints() {
     var sc = WU.state.teams ? [['S', 'scores']] : [], ph = st.phase;
     var hk = scr.get().hintAuto ? [] : [['H', st.hint ? 'hide example' : 'example']];
-    var hs = ph === 'ask' ? [['SPACE', 'reveal']].concat(hk, [['T', 'tenses']]).concat([ ['Z', silly() ? 'silly off' : 'silly mode'], ['P', 'other student'], ['Esc', 'home']])
+    var hs = ph === 'ask' ? [['SPACE', 'reveal']].concat(hk, [['T', 'tenses'], ['Y', 'choose tenses']]).concat([ ['Z', silly() ? 'silly off' : 'silly mode'], ['P', 'other student'], ['Esc', 'home']])
       : ph === 'spin' ? [['Esc', 'home']]
-      : [['SPACE', 'spin'], ['T', 'tenses'], ['Z', silly() ? 'silly off' : 'silly mode'], ['Esc', 'home']];
+      : [['SPACE', 'spin'], ['T', 'tenses'], ['Y', 'choose tenses'], ['Z', silly() ? 'silly off' : 'silly mode'], ['Esc', 'home']];
     kit.hints(sh.root, hs.concat(sc), keyAction);
   }
 
@@ -294,11 +305,52 @@
     WU.sound.clack(); WU.toast(scr.get()['f_' + nf.id] + ': ' + nf.tenses.map(function (t) { return scr.get()['n_' + t]; }).join(', '));
     if (st.phase !== 'spin') { st.demo = false; spin(); }
   }
+  // Tense picker (Y): click or arrows + Space to tick 1-2 tenses, Enter plays them. A third tick drops the oldest.
+  function openPicker() {
+    var all = playable(), sel = picks(), cur = 0;
+    if (!all.length) return;
+    function draw(el) {
+      var S = scr.get();
+      el.innerHTML = '<div class="panel tmpick" data-ctrl><div class="chip-label" style="background:#ffe600">CHOOSE 1 OR 2 TENSES</div>' +
+        '<div class="tmp-grid">' + all.map(function (t, i) {
+          var n = sel.indexOf(t);
+          return '<div class="tmp-i' + (n >= 0 ? ' on' : '') + (i === cur ? ' cur' : '') + '" tabindex="0" data-t="' + t + '"><span class="tmp-n">' + (n >= 0 ? n + 1 : '') + '</span>' + WU.esc(S['n_' + t] || TNAMES[t]) + '</div>';
+        }).join('') + '</div>' +
+        '<div class="tmp-bot"><span class="note">Click or arrows + Space to choose · Enter to play · C to clear</span>' +
+        '<div class="btn" tabindex="0" data-a="clear">Clear</div><div class="btn go" tabindex="0" data-a="go">Play these</div></div></div>';
+      el.querySelectorAll('[data-t]').forEach(function (b) { b.onclick = function () { cur = all.indexOf(b.getAttribute('data-t')); toggle(all[cur]); draw(el); }; });
+      el.querySelector('[data-a="clear"]').onclick = function () { sel = []; draw(el); };
+      el.querySelector('[data-a="go"]').onclick = go;
+    }
+    function toggle(t) { var i = sel.indexOf(t); if (i >= 0) sel.splice(i, 1); else { sel.push(t); if (sel.length > MAXPICK) sel.shift(); } WU.sound.clack(); }
+    function go() {
+      var S = scr.get(); setPicks(sel); WU.closeOverlay();
+      if (sel.length) { st.fam = 'pick'; WU.toast(S.f_pick + ': ' + sel.map(function (t) { return S['n_' + t]; }).join(' + ')); }
+      else { st.fam = 'all'; WU.toast(S.f_all); }
+      WU.store.set('tm-fam-' + WU.state.level, st.fam);
+      st.moved = true; st.demo = false; if (st.phase !== 'spin') spin();
+    }
+    WU.openOverlay({
+      cls: 'tmpicker', render: draw,
+      onKey: function (e) {
+        var k = e.key, n = all.length, cols = 4;
+        if (k === 'ArrowRight') cur = Math.min(n - 1, cur + 1); else if (k === 'ArrowLeft') cur = Math.max(0, cur - 1);
+        else if (k === 'ArrowDown') cur = Math.min(n - 1, cur + cols); else if (k === 'ArrowUp') cur = Math.max(0, cur - cols);
+        else if (e.code === 'Space') { e.preventDefault(); toggle(all[cur]); }
+        else if (k === 'Enter') { e.preventDefault(); go(); return true; }
+        else if (k === 'c' || k === 'C') sel = [];
+        else if (k === 'y' || k === 'Y') { WU.closeOverlay(); return true; }
+        else return false;
+        draw(WU.overlay.el); return true;
+      }
+    });
+  }
   function refresh() { if (!st) return; if (!st.moved) st.demo = !!scr.get().demoShow; if (!round()) st.r = pickRound(); if (st.phase !== 'spin') render(); }
   function keyAction(k) {
     var ph = st.phase;
     if (k === 'SPACE') { st.moved = true; if (ph === 'ask') reveal(); else if (ph === 'reveal') { st.demo = false; spin(); } }
     else if (k === 'T') { st.moved = true; cycleFamily(); }
+    else if (k === 'Y') { if (ph !== 'spin') openPicker(); }
     else if (k === 'H') { if (ph === 'ask') { st.hint = !st.hint; WU.sound.clack(); render(); } }
     else if (k === 'Z') { st.moved = true; WU.store.set('tm-silly', !silly()); WU.sound.pop(); WU.toast(silly() ? 'Silly mode ON' : 'Silly mode OFF'); if (st.phase !== 'spin') { st.demo = false; spin(); } }
     else if (k === 'P') { if (ph === 'ask') { st.who = kit.student([st.who]); WU.sound.clack(); render(); } }
@@ -312,13 +364,13 @@
       if (!st) return null;
       var r = round(), S = scr.get(), f = family(), sec = [], info = [];
       if (r && st.phase !== 'spin') { sec.push({ label: 'Answer', text: answers().map(asText).join(' / '), big: true }); sec.push({ label: 'Tense', text: S['n_' + r.m.tense] }); }
-      if (f) info.push({ label: 'Tenses (T)', text: S['f_' + f.id] + ': ' + f.tenses.map(function (t) { return S['n_' + t]; }).join(', ') });
+      if (f) info.push({ label: 'Tenses (T / Y)', text: S['f_' + f.id] + ': ' + f.tenses.map(function (t) { return S['n_' + t]; }).join(', ') });
       if (r && st.ex && st.phase !== 'spin') info.push({ label: 'Example (H)', text: S['x_' + r.m.tense] + ' · ' + asText(build(st.ex.m.tense, st.ex.sign, st.ex.s, st.ex.v, st.ex.m.text)) });
       info.push({ label: 'Student', text: st.who || '' });
       if (silly()) info.push({ label: 'Silly mode', text: 'on (Z = off)' });
       return { secret: sec, info: info };
     },
-    help: function () { return [['Space', 'reveal / spin again'], ['H', 'pattern + an example in the same tense'], ['T', 'tense family: all, simple, continuous, perfect...'], ['Z', 'silly mode on / off (penguins, pirates, aliens...)'], ['P', 'other student'], ['1 - 4', 'team point'], ['S', 'show / hide scores']]; },
+    help: function () { return [['Space', 'reveal / spin again'], ['H', 'pattern + an example in the same tense'], ['T', 'tense family: all, simple, continuous, perfect...'], ['Y', 'choose 1 or 2 specific tenses'], ['Z', 'silly mode on / off (penguins, pirates, aliens...)'], ['P', 'other student'], ['1 - 4', 'team point'], ['S', 'show / hide scores']]; },
     mount: function (el) {
       sh = gram.shell(el, 'tmg', 'Time Machine', 'timemachine-sb'); box = sh.box;
       st = { phase: 'ask', r: null, fam: WU.store.get('tm-fam-' + WU.state.level, 'all'), demo: !!scr.get().demoShow, who: null };
@@ -330,7 +382,7 @@
     onKey: function (e) {
       if (sh.sb && sh.sb.onKey(e)) return true;
       if (e.code === 'Space') { e.preventDefault(); keyAction('SPACE'); return true; }
-      var map = { t: 'T', z: 'Z', h: 'H', p: 'P', s: 'S' }, k = map[e.key.toLowerCase()];
+      var map = { t: 'T', y: 'Y', z: 'Z', h: 'H', p: 'P', s: 'S' }, k = map[e.key.toLowerCase()];
       if (k) { keyAction(k); return true; }
     }
   };

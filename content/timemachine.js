@@ -131,7 +131,7 @@ WU.content.timemachineScreen = {
     n_pas: 'past simple', n_pac: 'past continuous', n_pap: 'past perfect', n_papc: 'past perfect continuous',
     n_fs: 'future simple', n_fc: 'future continuous', n_fp: 'future perfect', n_fpc: 'future perfect continuous',
     f_all: 'ALL TENSES', f_simple: 'SIMPLE ONLY', f_cont: 'CONTINUOUS ONLY', f_perf: 'PERFECT ONLY', f_perfc: 'PERFECT CONTINUOUS ONLY',
-    f_present: 'PRESENT ONLY', f_past: 'PAST ONLY', f_future: 'FUTURE ONLY',
+    f_present: 'PRESENT ONLY', f_past: 'PAST ONLY', f_future: 'FUTURE ONLY', f_pick: 'MY TENSES',
     x_ps: 'verb (he / she / it: verb + s) · do / does + verb', x_pc: 'am / is / are + verb-ing', x_pp: 'have / has + past participle', x_ppc: 'have / has been + verb-ing',
     x_pas: 'past form (went, played) · did + verb', x_pac: 'was / were + verb-ing', x_pap: 'had + past participle', x_papc: 'had been + verb-ing',
     x_fs: 'will + verb · am / is / are going to + verb', x_fc: 'will be + verb-ing', x_fp: 'will have + past participle', x_fpc: 'will have been + verb-ing',

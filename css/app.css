@@ -1030,6 +1030,16 @@ body.tw-body-page { overflow: auto; background: var(--paper); height: auto; min-
 @keyframes wu-peek { 0%, 100% { transform: translateY(40px) } 40%, 70% { transform: translateY(0) } }
 @keyframes wu-lava { from { height: 20% } to { height: 95% } }
 @keyframes wu-domino { 0%, 30% { transform: rotate(0) } 50%, 85% { transform: rotate(72deg) } 100% { transform: rotate(0) } }
+.tmpick { width: 1500px; padding: 34px 42px; gap: 24px; }
+.tmpick .tmp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.tmpick .tmp-i { position: relative; padding: 22px 18px 22px 62px; background: #fff; border: 4px solid var(--ink); font-family: var(--display); font-size: 34px; line-height: 1.1; cursor: pointer; }
+.tmpick .tmp-i.on { background: var(--blue); color: #fff; }
+.tmpick .tmp-i.cur { box-shadow: 8px 8px 0 var(--yellow); }
+.tmpick .tmp-n { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border: 3px solid currentColor; display: flex; align-items: center; justify-content: center; font-size: 26px; }
+.tmpick .tmp-bot { display: flex; align-items: center; gap: 18px; }
+.tmpick .tmp-bot .note { flex: 1; font-size: 26px; font-weight: 600; }
+.tmpick .btn { font-size: 32px; padding: 10px 22px; background: #fff; cursor: pointer; }
+.tmpick .btn.go { background: var(--yellow); }
 .tmg .tmsilly { background: var(--pink); color: var(--ink); border: 4px solid var(--ink); transform: rotate(-3deg); }
 /* G8 Pin It! (reuses the Article Showdown layout: .arg) */
 .pig .pimode { background: #33c24d; color: var(--ink); border: 4px solid var(--ink); cursor: pointer; }

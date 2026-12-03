@@ -50,8 +50,15 @@
       var S = E.scr.get(ctx.level), r = E.round(st.r), h = '';
       if (!r) { next(); return; }
       var fs = E.families(), sk = { plus: ['plus', 'plusName'], minus: ['minus', 'minusName'], q: ['q', 'qName'] }[r.sign];
-      h += '<div class="prow"><select class="psel" aria-label="Tenses">' + fs.map(function (f) { return '<option value="' + f.id + '"' + (f.id === famId() ? ' selected' : '') + '>' + esc(S['f_' + f.id] || f.id) + '</option>'; }).join('') + '</select>' +
+      var hasPick = fs.some(function (f) { return f.id === 'pick'; });
+      h += '<div class="prow"><select class="psel" aria-label="Tenses">' + fs.map(function (f) { return '<option value="' + f.id + '"' + (f.id === famId() ? ' selected' : '') + '>' + esc(S['f_' + f.id] || f.id) + '</option>'; }).join('') +
+        (hasPick ? '' : '<option value="pick">' + esc(S.f_pick || 'MY TENSES') + '</option>') + '</select>' +
         '<button class="ptog' + (E.silly() ? ' on' : '') + '" data-act="silly">' + esc(S.silly || 'SILLY') + '</button></div>';
+      // MY TENSES: tap 1 or 2 tenses (a third tap drops the oldest).
+      if (famId() === 'pick') {
+        var pk = E.picks();
+        h += '<div class="prow tpicks">' + E.playable().map(function (t) { return '<button class="ptog' + (pk.indexOf(t) >= 0 ? ' on' : '') + '" data-tp="' + t + '">' + esc(S['n_' + t] || E.TNAMES[t]) + '</button>'; }).join('') + '</div>';
+      }
       h += '<div class="tgrid">' + win(S.lWho, '<b>' + esc(r.s.text) + '</b>', 'who') +
         win(S.lWhat, (r.v.pic ? '<span class="tpic">' + WU.pic(r.v.pic) + '</span>' : '') + '<b>' + esc((r.v.base + ' ' + r.v.rest).trim()) + '</b>', 'what') +
         win(S.lWhen, '<b>' + esc(r.m.text) + '</b>', 'when') +
@@ -69,7 +76,17 @@
           (S.revealExample ? hintHtml : '');
       }
       body.innerHTML = h;
-      var sel = body.querySelector('select'); sel.onchange = function () { WU.store.set('phone-tm-fam', sel.value); next(); };
+      var sel = body.querySelector('select'); sel.onchange = function () {
+        if (sel.value === 'pick' && !E.picks().length) { var pl = E.playable(); if (pl.length) E.setPicks([pl[0]]); }
+        WU.store.set('phone-tm-fam', sel.value); next();
+      };
+      body.querySelectorAll('[data-tp]').forEach(function (b) {
+        b.onclick = function () {
+          var t = b.getAttribute('data-tp'), pk = E.picks(), i = pk.indexOf(t);
+          if (i >= 0) { if (pk.length === 1) { P.toast('Keep at least one tense.'); return; } pk.splice(i, 1); } else { pk.push(t); if (pk.length > E.MAXPICK) pk.shift(); }
+          E.setPicks(pk); next();
+        };
+      });
       body.querySelector('[data-act="silly"]').onclick = function () { WU.store.set('tm-silly', !E.silly()); next(); };
       var ta = body.querySelector('textarea'); if (ta) ta.oninput = function () { st.typed = ta.value; };
       ctx.actions(st.phase === 'ask'
