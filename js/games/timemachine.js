@@ -161,7 +161,8 @@
     var lt = levelTenses(), mk = WU.list('timemachine', 'markers', 0), out = [], seen = {}, pk = picks();
     if (pk.length) { out.push({ id: 'pick', tenses: pk }); seen[pk.join(',')] = 1; }
     FAMILIES.forEach(function (f) {
-      var ts = f[1].filter(function (t) { return lt.indexOf(t) >= 0 && mk.some(function (m) { return m.tense === t && m.text; }); }), key = ts.join(',');
+      // ALL TENSES follows the level; a chosen family (future only...) always has every tense in it.
+      var ts = f[1].filter(function (t) { return (f[0] !== 'all' || lt.indexOf(t) >= 0) && mk.some(function (m) { return m.tense === t && m.text; }); }), key = ts.join(',');
       if (!ts.length || seen[key]) return; // same tenses as a family already listed: skip it
       seen[key] = 1; out.push({ id: f[0], tenses: ts });
     });
