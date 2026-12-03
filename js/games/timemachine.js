@@ -3,7 +3,7 @@
    WHEN gives away the tense. The picked student builds the sentence; Space reveals it with the tense name.
    T chooses the family: all tenses, simple only, continuous only, perfect only, perfect continuous only,
    present only, past only or future only (from the tenses this level uses).
-   Y opens the tense picker: choose 1 or 2 specific tenses (saved per level; T then also cycles to "MY TENSES").
+   Y opens the tense picker: choose 1 or 2 of all 12 tenses, at any level (saved per level; T then also cycles to "MY TENSES").
    Silly mode (Z) mixes in silly subjects and verbs (a penguin, three tiny aliens, steal the moon).
    Verbs are tasks (finish) or activities (no end): deadlines (by 2030) only go with tasks, lengths of time (for two hours) only with activities.
    H shows the pattern and an example in the same tense and type (another subject and verb); the reveal shows them too.
@@ -150,8 +150,8 @@
 
   /* ---------- families and the round ---------- */
   function levelTenses() { var S = scr.get(); return TENSES.filter(function (t) { return S['t_' + t]; }); }
-  // Tenses this level can play: switched on and with at least one time phrase.
-  function playable() { var lt = levelTenses(), mk = WU.list('timemachine', 'markers', 0); return lt.filter(function (t) { return mk.some(function (m) { return m.tense === t && m.text; }); }); }
+  // Tenses the picker offers: all 12 (whatever the level switches on), if they have at least one time phrase.
+  function playable() { var lt = TENSES, mk = WU.list('timemachine', 'markers', 0); return lt.filter(function (t) { return mk.some(function (m) { return m.tense === t && m.text; }); }); }
   // The 1-2 tenses the teacher chose (Y key / phone), per level.
   var MAXPICK = 2;
   function picks() { var p = WU.store.get('tm-pick-' + WU.state.level, []), ok = playable(); return ok.filter(function (t) { return Array.isArray(p) && p.indexOf(t) >= 0; }).slice(0, MAXPICK); }
