@@ -1,7 +1,7 @@
 /* Warm Up: content for LOST VOWELS (writing). Words from the taught units lose their vowels (a, e, i, o, u):
    "_nt_rt__nm_nt". Students write the whole words on paper before the time runs out; then the vowels drop back in
    one word at a time and students check their spelling.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; new units added 2026-12-04).
    words[level]: { id, word, clue, pic, unit }
      word = the word or short phrase (letters and spaces). clue = a short help line under it (empty = none).
      pic  = picture (Beginner and Elementary: shows the meaning). unit = the taught unit (teacher screen).
@@ -13,8 +13,23 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
     return list.map(function (x) { return { id: prefix + x[0].toLowerCase().replace(/[^a-z]+/g, '-'), word: x[0], clue: x[1] || '', pic: x[2] || '', unit: unit }; });
   }
   WU.content.vowels = [
-    /* ---------- 0. Beginner (A1): Unit 9 Feeling Good, Unit 10 Things We Do, Unit 11 My Digital Life (Part 1) ---------- */
+    /* ---------- 0. Beginner (A1): Unit 9 Feeling Good to Unit 14 Out and About ---------- */
     { words: [].concat(
+      W('a1-lv-', 'Unit 14 · Out and About', [
+        ['train', 'transport', 'train'], ['plane', 'transport: in the sky', 'plane'], ['taxi', 'a yellow car. You pay the driver.', 'taxi'],
+        ['boat', 'transport: on the water', 'boat'], ['tram', 'transport in the city', ''], ['Underground', 'trains under the city (the Tube)', ''],
+        ['coach', 'a big bus for long journeys', 'bus'], ['museum', 'go to a ___', ''], ['go shopping', 'go ___', 'shop']
+      ]),
+      W('a1-lv-', 'Unit 12 · Working Life', [
+        ['doctor', 'a job: in a hospital', 'doctor'], ['farmer', 'a job: grows food', 'farmer'], ['firefighter', 'a job: wears special clothes', 'firefighter'],
+        ['waiter', 'a job: in a café', ''], ['musician', 'a job: writes music', 'guitar'], ['journalist', 'a job: writes news stories', ''],
+        ['photographer', 'a job: takes pictures', 'camera'], ['plate', 'in a café', 'plate'], ['spoon', 'in a café', 'spoon'],
+        ['knife', 'in a café', 'knife'], ['bowl', 'in a café: for soup', 'soup'], ['sugar', 'in a café: in your tea', 'tea']
+      ]),
+      W('a1-lv-', 'Unit 11 · My Digital Life', [
+        ['laptop', 'technology', 'computer'], ['tablet', 'technology', ''], ['smartphone', 'technology', 'phone'],
+        ['digital camera', 'technology', 'camera'], ['emails', 'send ___', ''], ['websites', 'visit ___', '']
+      ]),
       W('a1-lv-', 'Unit 9 · Feeling Good', [
         ['tennis', 'play ___', 'tennis'], ['basketball', 'play ___', 'basketball'], ['swimming', 'go ___', 'a-swim'],
         ['dancing', 'go ___', 'a-dance'], ['running', 'go ___', 'a-run'], ['vegetables', "They're good for you.", 'carrot'],
@@ -31,8 +46,22 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['concert', 'Music! Lots of people!', 'microphone'], ['TV show', 'You watch it.', 'TV']
       ])
     ) },
-    /* ---------- 1. Elementary (A2): Unit 8 Favourite Places, Unit 9 Clothes and Fashion, Unit 10 Buying Things ---------- */
+    /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 13 Healthy Bodies ---------- */
     { words: [].concat(
+      W('a2-lv-', 'Unit 13 · Healthy Bodies', [
+        ['headache', "I've got a ___.", ''], ['temperature', "I've got a ___. I'm very hot.", 'thermometer'], ['stomach ache', "I've got a ___.", ''],
+        ['toothache', "I've got ___.", 'toothache'], ['broken arm', "I've got a ___.", 'arm'], ['hospital', 'Doctors and nurses work here.', 'hospital']
+      ]),
+      W('a2-lv-', 'Unit 12 · The Latest Technology', [
+        ['headphones', 'You listen to music with them.', ''], ['keyboard', 'You type on it.', 'computer'], ['printer', 'It puts your work on paper.', ''],
+        ['games console', 'You play video games on it.', 'a-games'], ['download', '___ music, ___ an app', ''], ['software', 'programs on a computer', ''],
+        ['virus', 'It makes your computer ill!', ''], ['memory', 'How much can your phone save?', '']
+      ]),
+      W('a2-lv-', 'Unit 11 · Eating Out', [
+        ['mushroom', 'a small vegetable, white or brown', 'mushroom'], ['strawberry', 'a small red fruit', 'strawberry'], ['noodles', 'long and thin, like pasta', 'noodles'],
+        ['pancakes', 'flat and round. With jam!', ''], ['omelette', 'You make it with eggs.', 'egg'], ['seafood', 'fish, prawns...', 'fish'],
+        ['lemonade', 'a sweet, cold drink', 'lemon'], ['curry', 'hot and spicy, with rice', 'chilli']
+      ]),
       W('a2-lv-', 'Unit 8 · Favourite Places', [
         ['cushion', 'Soft. You put it on a sofa or a bed.', ''], ['curtains', 'You close them at night.', 'window'], ['lamp', 'It gives light.', 'lamp'],
         ['mirror', 'You look at yourself in it.', ''], ['bookshelf', 'You put your books on it.', 'book'], ['blanket', 'It keeps you warm in bed.', 'bed'],
@@ -49,8 +78,22 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['entrepreneur', 'Someone who starts their own business', ''], ['online', 'You buy it on the internet.', 'computer']
       ])
     ) },
-    /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This!, Unit 11 A Healthy Future, Unit 12 Incredible Wildlife ---------- */
+    /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 15 Digital Life ---------- */
     { words: [].concat(
+      W('a2p-lv-', 'Unit 15 · Digital Life', [
+        ['password', 'secret letters and numbers'], ['upload', '___ photos to the internet'], ['install', '___ an app on your phone'],
+        ['podcast', 'a radio show you can download'], ['search', 'do a ___ on Google'], ['share links', '___ with your friends']
+      ]),
+      W('a2p-lv-', 'Unit 14 · On Screen', [
+        ['documentary', 'a film about real life'], ['soap opera', 'a TV series about the same people, every day'], ['animation', 'a cartoon film, like Toy Story'],
+        ['comedy', 'It makes you laugh.'], ['horror', 'a very scary film'], ['character', 'a person in a film or story'],
+        ['soundtrack', 'the music of a film'], ['trailer', 'a short video before a new film comes out'], ['reviews', 'You read them before you choose a film.']
+      ]),
+      W('a2p-lv-', 'Unit 13 · Mixed Feelings', [
+        ['embarrassed', 'Everyone laughed at my mistake. My face went red.'], ['disappointed', "It wasn't as good as I hoped."], ['confused', "I don't understand!"],
+        ['grateful', 'Thank you so much!'], ['proud', 'I did it! My parents are ___ of me.'], ['stressed', 'Too much work, too little time'],
+        ['amazed', 'very, very surprised'], ['hopeful', 'I think it will be OK.']
+      ]),
       W('a2p-lv-', 'Unit 10 · Taste This!', [
         ['delicious', 'It tastes really good.'], ['disgusting', 'It tastes really bad.'], ['pineapple', 'a big, sweet, juicy fruit'],
         ['vegetarian', "Someone who doesn't eat meat"], ['recipe', 'It tells you how to cook something.'], ['sour', 'like lemon juice'],
@@ -67,8 +110,22 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['species', 'a type of animal or plant'], ['definitely', '100% sure'], ['probably', 'about 80% sure']
       ])
     ) },
-    /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger, Unit 11 Off to School, Unit 12 Getting Around ---------- */
+    /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 15 City or Country? ---------- */
     { words: [].concat(
+      W('b1-lv-', 'Unit 15 · City or Country?', [
+        ['pollution', 'dirty air and water'], ['wildlife', 'animals and plants in nature'], ['valley', 'low land between mountains'],
+        ['facilities', 'shops, gyms, health centres...'], ['ruins', 'what is left of very old buildings'], ['street lights', 'They light the roads at night.'],
+        ['air conditioning', 'It keeps a room cool in summer.'], ['architecture', 'the style of buildings']
+      ]),
+      W('b1-lv-', "Unit 14 · Let's Cook!", [
+        ['barbecue', 'cook outside, over a fire'], ['boil', 'cook in hot water'], ['roast', 'cook meat in the oven with oil'],
+        ['bake', 'cook bread or cakes in the oven'], ['steam', 'cook over boiling water'], ['freeze', 'make it very cold, like ice'],
+        ['stir', 'move it round with a spoon'], ['aubergine', 'a purple vegetable']
+      ]),
+      W('b1-lv-', 'Unit 13 · #NoFilter', [
+        ['follow', '___ someone on Instagram'], ['commented', 'She ___ on my photo.'], ['tagged', 'He ___ me in a photo.'],
+        ['block', 'stop someone contacting you'], ['take down', 'remove a post'], ['shared', 'I ___ the video with my friends.']
+      ]),
       W('b1-lv-', 'Unit 10 · Animals in Danger', [
         ['environment', 'the natural world around us'], ['endangered', 'in danger of disappearing'], ['habitat', 'the natural home of an animal'],
         ['creatures', 'living things, like animals'], ['rainforest', 'a tropical forest with a lot of rain'], ['population', 'how many live in a place'],
