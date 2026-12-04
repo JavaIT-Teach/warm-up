@@ -1,15 +1,27 @@
 /* Warm Up: content for VANISHING SENTENCE (writing). A sentence from the last lessons appears; the class reads it aloud.
    Words vanish a few at a time and the class reads it again, missing words too, until nothing is left.
    Then everyone writes the whole sentence on paper, and the words come back so students check their spelling.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-04).
    items[level]: { id, text, focus, pic, stress }. stress = the stressed words, separated by commas (empty = automatic:
      the content words, not a / the / is / to...). Shown big in the first reading so the class reads with rhythm. focus = the grammar or vocabulary it practises (shown as a tag).
    id is PERMANENT: teacher edits (Edit mode) point at it. Never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.vanish = [
-  /* ---------- 0. Beginner (A1): Unit 7 My Day, Unit 8 At School, Unit 9 Feeling Good ---------- */
+  /* ---------- 0. Beginner (A1): Unit 7 My Day to Unit 14 Out and About ---------- */
   {
     items: [
+      { id: "a1-vs-hes-cleaning-bath", text: "He's cleaning the bath.", focus: "Unit 10 · present continuous", pic: "bath" },
+      { id: "a1-vs-are-you-tidying", text: "Are you tidying your room?", focus: "Unit 10 · present continuous questions", pic: "" },
+      { id: "a1-vs-she-isnt-cooking", text: "She isn't cooking dinner now.", focus: "Unit 10 · present continuous: negative", pic: "a-cook" },
+      { id: "a1-vs-always-walk-dog", text: "I always walk the dog in the morning.", focus: "Unit 11 · always, often, sometimes, never", pic: "dog" },
+      { id: "a1-vs-never-watches-tv", text: "My dad never watches TV.", focus: "Unit 11 · always, often, sometimes, never", pic: "TV" },
+      { id: "a1-vs-how-many-games", text: "How many games have you got on your phone?", focus: "Unit 11 · How much? / How many?", pic: "phone" },
+      { id: "a1-vs-mum-doctor-today", text: "My mum is a doctor, but today she's working at home.", focus: "Unit 12 · present simple and present continuous", pic: "doctor" },
+      { id: "a1-vs-can-i-have-water", text: "Can I have a glass of water, please?", focus: "Unit 12 · can: requests", pic: "water" },
+      { id: "a1-vs-like-bus-not-plane", text: "I like the bus, but I don't like the plane.", focus: "Unit 14 · and, but, or, because", pic: "bus" },
+      { id: "a1-vs-bike-because-fast", text: "I go to school by bike because it's fast.", focus: "Unit 14 · because", pic: "bike" },
+      { id: "a1-vs-lets-go-park", text: "Let's go to the park!", focus: "Unit 14 · Let's... / Shall we...?", pic: "park" },
+      { id: "a1-vs-shall-we-meet", text: "Shall we meet at eight o'clock?", focus: "Unit 14 · Let's... / Shall we...?", pic: "clock" },
       { id: "a1-vs-she-gets-up", text: "She gets up at seven o'clock.", focus: "Unit 7 · present simple: he / she + -s", pic: "clock" },
       { id: "a1-vs-he-has-lunch", text: "He has lunch at half past one.", focus: "Unit 7 · telling the time", pic: "sandwich" },
       { id: "a1-vs-we-dont-go", text: "We don't go to school on Sundays.", focus: "Unit 7 · don't / doesn't", pic: "school" },
@@ -27,9 +39,20 @@ WU.content.vanish = [
       { id: "a1-vs-eat-fruit", text: "Eat fruit and you'll feel better.", focus: "Unit 9 · Health", pic: "apple" }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip, Unit 8 Favourite Places, Unit 9 Clothes (Part 1) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 13 Healthy Bodies ---------- */
   {
     items: [
+      { id: "a2-vs-jumper-wool", text: "My jumper is made of wool.", focus: "Unit 9 · materials", pic: "" },
+      { id: "a2-vs-a-few-coins", text: "I've got a few coins in my purse.", focus: "Unit 10 · some, any, a lot of, a few", pic: "money" },
+      { id: "a2-vs-isnt-any-milk", text: "There isn't any milk in the fridge.", focus: "Unit 10 · some, any", pic: "fridge" },
+      { id: "a2-vs-pay-in-cash", text: "Can I pay in cash?", focus: "Unit 10 · buying and selling", pic: "money" },
+      { id: "a2-vs-pasta-cheaper", text: "Pasta is cheaper than pizza.", focus: "Unit 11 · comparative adjectives", pic: "pizza" },
+      { id: "a2-vs-not-as-big-as", text: "My burger isn't as big as yours.", focus: "Unit 11 · as ... as", pic: "burger" },
+      { id: "a2-vs-most-expensive-laptop", text: "This is the most expensive laptop in the shop.", focus: "Unit 12 · superlative adjectives", pic: "computer" },
+      { id: "a2-vs-oldest-phone", text: "My phone is the oldest in the class.", focus: "Unit 12 · superlative adjectives", pic: "phone" },
+      { id: "a2-vs-got-a-headache", text: "I've got a headache and a temperature.", focus: "Unit 13 · illness", pic: "thermometer" },
+      { id: "a2-vs-should-drink-water", text: "You should drink a lot of water.", focus: "Unit 13 · should / shouldn't", pic: "water" },
+      { id: "a2-vs-shouldnt-watch-tv", text: "You shouldn't watch TV late.", focus: "Unit 13 · should / shouldn't", pic: "TV" },
       { id: "a2-vs-went-camping", text: "We went camping last summer.", focus: "Unit 7 · past simple: irregular verbs", pic: "" },
       { id: "a2-vs-did-you-take-photos", text: "Did you take any photos?", focus: "Unit 7 · past simple questions", pic: "camera" },
       { id: "a2-vs-didnt-buy-presents", text: "I didn't buy any presents.", focus: "Unit 7 · past simple negatives", pic: "present" },
@@ -47,9 +70,20 @@ WU.content.vanish = [
       { id: "a2-vs-bright-red-cap", text: "His cap is bright red.", focus: "Unit 9 · clothes · pale / bright", pic: "cap" }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop, Unit 10 Taste This!, Unit 11 A Healthy Future (Part 1) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 15 Digital Life ---------- */
   {
     items: [
+      { id: "a2p-vs-will-rain", text: "I think it will rain tomorrow.", focus: "Unit 11 · will and be going to", pic: "" },
+      { id: "a2p-vs-going-to-see-doctor", text: "I'm going to see a doctor this afternoon.", focus: "Unit 11 · will and be going to", pic: "" },
+      { id: "a2p-vs-might-be-fox", text: "It might be a fox.", focus: "Unit 12 · modals of probability", pic: "" },
+      { id: "a2p-vs-cant-be-shark", text: "That can't be a shark. It's too small.", focus: "Unit 12 · modals of probability", pic: "" },
+      { id: "a2p-vs-just-had-lunch", text: "We've just had lunch.", focus: "Unit 13 · just, already, yet", pic: "" },
+      { id: "a2p-vs-finished-yet", text: "Have you finished your homework yet?", focus: "Unit 13 · just, already, yet", pic: "" },
+      { id: "a2p-vs-already-seen", text: "I've already seen this film twice.", focus: "Unit 13 · just, already, yet", pic: "" },
+      { id: "a2p-vs-boring-bored", text: "The film was so boring that I was bored.", focus: "Unit 13 · -ed or -ing adjectives", pic: "" },
+      { id: "a2p-vs-actor-who-plays", text: "He's the actor who plays the doctor.", focus: "Unit 14 · relative clauses: who", pic: "" },
+      { id: "a2p-vs-cinema-where", text: "That's the cinema where we saw it.", focus: "Unit 14 · relative clauses: where", pic: "" },
+      { id: "a2p-vs-dont-share-password", text: "Don't share your password with anyone.", focus: "Unit 15 · computer phrases", pic: "" },
       { id: "a2p-vs-ever-bought-online", text: "Have you ever bought something online?", focus: "Unit 9 · present perfect: ever", pic: "" },
       { id: "a2p-vs-never-worn", text: "I've never worn these shoes.", focus: "Unit 9 · present perfect: never", pic: "shoes" },
       { id: "a2p-vs-gone-to-shops", text: "My brother has gone to the shops.", focus: "Unit 9 · been or gone?", pic: "" },
@@ -67,9 +101,20 @@ WU.content.vanish = [
       { id: "a2p-vs-hurt-knee", text: "He fell and hurt his knee.", focus: "Unit 11 · parts of the body", pic: "" }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now, Unit 10 Animals in Danger, Unit 11 Off to School (Part 1) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 15 City or Country? ---------- */
   {
     items: [
+      { id: "b1-vs-had-already-started", text: "When we arrived, the lesson had already started.", focus: "Unit 11 · past perfect", pic: "" },
+      { id: "b1-vs-dont-have-to-wear", text: "You don't have to wear a uniform.", focus: "Unit 12 · modals: obligation and necessity", pic: "" },
+      { id: "b1-vs-need-to-book", text: "You need to book your ticket before you travel.", focus: "Unit 12 · need to / don't need to", pic: "" },
+      { id: "b1-vs-went-on-foot", text: "We went there on foot.", focus: "Unit 12 · phrases with on", pic: "" },
+      { id: "b1-vs-photo-was-shared", text: "The photo was shared thousands of times.", focus: "Unit 13 · the passive: past simple", pic: "" },
+      { id: "b1-vs-posts-are-uploaded", text: "Millions of posts are uploaded every day.", focus: "Unit 13 · the passive: present simple", pic: "" },
+      { id: "b1-vs-grandmother-who", text: "My grandmother, who lives in Samarkand, makes the best plov.", focus: "Unit 14 · non-defining relative clauses", pic: "" },
+      { id: "b1-vs-restaurant-where", text: "The restaurant where we had dinner was great.", focus: "Unit 14 · defining relative clauses", pic: "" },
+      { id: "b1-vs-fry-the-onions", text: "First fry the onions, then add the carrots.", focus: "Unit 14 · verbs for cooking", pic: "" },
+      { id: "b1-vs-pollution-city", text: "There's too much pollution in the city centre.", focus: "Unit 15 · artificial and natural world", pic: "" },
+      { id: "b1-vs-wildlife-valley", text: "You can see a lot of wildlife in the valley.", focus: "Unit 15 · artificial and natural world", pic: "" },
       { id: "b1-vs-be-driving", text: "This time tomorrow I'll be driving to the airport.", focus: "Unit 9 · future continuous", pic: "car" },
       { id: "b1-vs-going-to-watch", text: "He's going to watch their progress.", focus: "Unit 9 · be going to", pic: "" },
       { id: "b1-vs-plug-it-in", text: "Plug it in and charge the battery.", focus: "Unit 9 · technology", pic: "phone" },
