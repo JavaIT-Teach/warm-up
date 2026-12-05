@@ -1671,3 +1671,48 @@ body.editing .home .tile .fit { transform: rotate(-1.5deg); }
 .cbg .cbbottom { position: absolute; left: 70px; right: 70px; top: 900px; bottom: 96px; display: flex; align-items: center; justify-content: center; text-align: center; }
 .cbg .cbbig { font-family: var(--display); font-size: 50px; line-height: 1.05; letter-spacing: -0.02em; }
 .calm .cbg .cbrow.last, .calm .cbg .cbword { animation: none; }
+
+/* Quick Read (reading): the text on a page, then it vanishes; statements one by one with TRUE / FALSE / NOT GIVEN */
+.qrg .qrtitle, .qrg .qrunit { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.qrg .qrunit { font-size: 30px; }
+.qrg .qrempty { position: absolute; left: 70px; right: 70px; top: 400px; text-align: center; font-family: var(--display); font-size: 56px; }
+.qrg .qrpage { position: absolute; left: 70px; right: 70px; top: 252px; height: 600px; padding: 36px 48px; background: #fff; border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--ink); overflow: hidden; }
+.qrg .qrpage.done { box-shadow: 10px 10px 0 var(--lime); }
+.qrg .qrtext { max-height: 100%; font-size: 54px; font-weight: 700; line-height: 1.32; overflow: hidden; }
+.qrg .qrbottom { position: absolute; left: 70px; right: 70px; top: 876px; bottom: 96px; display: flex; align-items: center; justify-content: center; gap: 30px; text-align: center; }
+.qrg .qrbottom.col { flex-direction: column; gap: 6px; }
+.qrg .qrbig { font-family: var(--display); font-size: 50px; line-height: 1.05; letter-spacing: -0.02em; }
+.qrg .qrbottom .gwho { font-size: 40px; }
+.qrg .qrside { position: absolute; left: 70px; width: 470px; top: 252px; height: 700px; display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 30px; background: var(--ink); border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--yellow); overflow: hidden; }
+.qrg .qrside.look { justify-content: flex-start; background: #fff; box-shadow: 10px 10px 0 var(--ink); }
+.qrg .qrside .qrtext { font-size: 34px; line-height: 1.25; }
+.qrg .qrgone { display: flex; flex-direction: column; gap: 22px; }
+.qrg .qrgone i { display: block; height: 26px; background: #4a4740; animation: qr-fade 1.2s ease both; }
+.qrg .qrgone i:nth-child(2n) { width: 82%; }
+.qrg .qrgone i:nth-child(3n) { width: 64%; }
+.qrg .qrgl { margin-top: 18px; color: var(--yellow); font-family: var(--display); font-size: 40px; line-height: 1.08; }
+.qrg .qrmain { position: absolute; left: 590px; right: 70px; top: 252px; height: 700px; display: flex; flex-direction: column; gap: 22px; }
+.qrg .qrcount { align-self: flex-start; padding: 2px 18px; background: var(--ink); color: var(--yellow); font-family: var(--display); font-size: 40px; }
+.qrg .qrst { flex: none; height: 230px; display: flex; align-items: center; padding: 18px 34px; background: #fff; border: 5px solid var(--ink); box-shadow: 8px 8px 0 var(--blue); font-size: 72px; font-weight: 800; line-height: 1.1; overflow: hidden; animation: qr-in .4s cubic-bezier(.2, .9, .3, 1.2) both; }
+.qrg .qrshow { font-family: var(--display); font-size: 54px; text-align: center; }
+.qrg .qrans { display: flex; gap: 22px; }
+.qrg .qra { flex: 1 1 0; min-width: 0; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 5px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); background: #fff; transition: opacity .3s, transform .3s; }
+.qrg .qra b { font-family: var(--display); font-size: 46px; line-height: 1; }
+.qrg .qra i { font-style: normal; font-size: 26px; font-weight: 700; }
+.qrg .qrem { font-size: 40px; line-height: 1.1; }
+.qrg .qra.qr-T { background: var(--lime); }
+.qrg .qra.qr-F { background: #ff8a8a; }
+.qrg .qra.qr-NG { background: var(--yellow); }
+.qrg .qra.dim { opacity: .28; transform: scale(.94); }
+.qrg .qra.right { transform: scale(1.05); box-shadow: 10px 10px 0 var(--ink); }
+.qrg .qrres { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; gap: 26px; }
+.qrg .qrstamp { flex: none; padding: 6px 22px; border: 5px solid var(--ink); font-family: var(--display); font-size: 50px; transform: rotate(-5deg); animation: qr-in .35s cubic-bezier(.2, .9, .3, 1.2) both; }
+.qrg .qrstamp.qr-T { background: var(--lime); }
+.qrg .qrstamp.qr-F { background: #ff8a8a; }
+.qrg .qrstamp.qr-NG { background: var(--yellow); }
+.qrg .qrproof { flex: 1 1 auto; min-width: 0; max-height: 170px; overflow: hidden; font-size: 38px; line-height: 1.15; }
+.qrg .qrproof span { font-weight: 800; color: var(--blue); }
+.qrg .qrproof b { font-weight: 700; font-style: italic; }
+@keyframes qr-in { from { opacity: 0; transform: translateY(24px); } }
+@keyframes qr-fade { from { opacity: 1; background: #fff; } }
+.calm .qrg .qrst, .calm .qrg .qrstamp, .calm .qrg .qrgone i { animation: none; }

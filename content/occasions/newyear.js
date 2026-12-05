@@ -1,7 +1,9 @@
 /* Warm Up: NEW YEAR themed content (occasion id 'newyear', see content/themes.js). Live Dec 25-31.
    Adds items with theme: 'newyear' to the games' lists, per level (0 = Beginner, 1 = Elementary, 2 = Pre-Intermediate,
    3 = Intermediate). Same item formats and permanent-id rules as each game's own content file.
-   Language: taught material + a few theme words (New Year tree, fireworks, present, snowman, midnight, wish, party). */
+   Language: taught material + a few theme words (New Year tree, fireworks, present, snowman, midnight, wish, party).
+   Re-checked 2026-12-05: Beginner items use only be, have got, there is, colours and favourite (Units 0-4), because the
+   Beginner 14:00 (Mon/Wed/Fri) group starts on Dec 4 and reaches about Unit 4 by Dec 25. */
 (function () {
   var T = 'newyear', C = WU.content;
   function add(game, list, level, items) { items.forEach(function (it) { it.theme = T; C[game][level][list].push(it); }); }
@@ -9,8 +11,8 @@
   /* ---------- 0. Beginner ---------- */
   add('bomb', 'cats', 0, [
     { id: 'ny-a1-c-things', name: 'New Year things', tag: 'newyear', icon: 'ny-tree', frame: "It's ___." },
-    { id: 'ny-a1-c-party-food', name: 'Party food', tag: 'food', icon: 'cake', frame: 'I like ___.' },
-    { id: 'ny-a1-c-presents', name: 'Presents I want', tag: 'toy', icon: 'present', frame: 'I want ___.' },
+    { id: 'ny-a1-c-party-food', name: 'Party food', tag: 'food', icon: 'cake', frame: "It's ___." },
+    { id: 'ny-a1-c-presents', name: 'Good presents', tag: 'toy', icon: 'present', frame: "It's ___." },
     { id: 'ny-a1-c-winter', name: 'Winter things', tag: 'cold', icon: 'snowman', frame: "It's ___." }
   ]);
   add('hotseat', 'words', 0, ['ny-tree', 'fireworks', 'present', 'snowman', 'star', 'cake', 'candle', 'balloon', 'snow', 'clock'].map(function (p) { return { id: 'ny-a1-h-' + p, pic: p }; }));
@@ -20,10 +22,10 @@
     { id: 'ny-a1-t-presents-vs-parties', left: 'presents', leftPic: 'present', right: 'parties', rightPic: 'balloon' }
   ]);
   add('standup', 'sentences', 0, [
-    { id: 'ny-a1-s-like-snow', text: 'Stand up if you like snow.', pic: 'snow', follow: 'I like ___.' },
-    { id: 'ny-a1-s-tree-at-home', text: 'Stand up if you have a New Year tree at home.', pic: 'ny-tree', follow: 'My tree is ___.' },
-    { id: 'ny-a1-s-like-presents', text: 'Stand up if you like presents.', pic: 'present', follow: 'I want ___.' },
-    { id: 'ny-a1-s-like-cake', text: 'Stand up if you like cake.', pic: 'cake', follow: 'I like ___ cake.' }
+    { id: 'ny-a1-s-like-snow', text: "Stand up if you're cold today.", pic: 'snow', follow: "I'm ___." },
+    { id: 'ny-a1-s-tree-at-home', text: "Stand up if you've got a New Year tree at home.", pic: 'ny-tree', follow: 'My tree is ___.' },
+    { id: 'ny-a1-s-like-presents', text: "Stand up if you've got a present for your family.", pic: 'present', follow: "It's ___." },
+    { id: 'ny-a1-s-like-cake', text: "Stand up if your favourite colour is red.", pic: 'c-red', follow: 'My favourite colour is ___.' }
   ]);
   add('zones', 'questions', 0, [
     { id: 'ny-a1-z-winter-thing', q: 'Favourite winter thing?', a1: 'snow', p1: 'snow', a2: 'snowman', p2: 'snowman', a3: 'fireworks', p3: 'fireworks', a4: 'presents', p4: 'present' },

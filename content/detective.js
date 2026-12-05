@@ -1,7 +1,7 @@
 /* Warm Up: content for MISTAKE DETECTIVE (reading + writing). A short text from the taught units hides 3 or 4 mistakes
    (the mistakes the groups made in class). Pairs read it and write the right sentences; then the mistakes are revealed
    one by one (or the class calls out a line and the teacher checks it).
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-28).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-28; topped up 2026-12-05).
    texts[level]: { id, title, unit, l1 ... l6 }
      l1 ... l6 = the lines of the text (3 to 6; empty = not used). Mark a mistake like this: [wrong|right]
        "He [drive|drives] a big lorry every day." shows "He drive a big lorry every day." and reveals "drives".
@@ -30,9 +30,11 @@ WU.content.detective = [
         l4: "Megan's dad is a doctor.", l5: 'He [is helping|helps] people at work every day.', l6: '' }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology (Part 1) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies (added 2026-12-05) ---------- */
   {
     texts: [
+      { id: "a2-md-whats-the-matter", title: "At the doctor's", unit: "Unit 13 · Healthy Bodies", l1: "Doctor: Hello! What's the matter?", l2: "Ali: I've got [headache|a headache] and my eye hurts.", l3: "Doctor: You [should to rest|should rest] at home today.", l4: "You [don't should|shouldn't] watch TV late.", l5: "And you should [drinks|drink] a lot of water.", l6: "" },
+      { id: "a2-md-keep-fit", title: "Advice for runners", unit: "Unit 13 · Healthy Bodies", l1: "Do you want to [do fit|keep fit]?", l2: "Running is [more good|better] than going to the gym.", l3: "You should [buying|buy] good trainers.", l4: "You shouldn't run every day. Have a rest between runs.", l5: "Maybe one day you can [stay|enter] a race!", l6: "" },
       { id: 'a2-md-pizza-palace', title: 'Pizza Palace', unit: 'Unit 11 · Eating Out',
         l1: 'Pizza Palace is my favourite restaurant.', l2: "It's [more cheaper|cheaper] than Easy Burgers.", l3: 'The pizzas are [biger|bigger] too!',
         l4: "It isn't [expensive as|as expensive as] the burger restaurant.", l5: 'And the desserts are [more nice|nicer]!', l6: '' },
@@ -50,9 +52,11 @@ WU.content.detective = [
         l4: 'Fresh vegetables are [more healthy|healthier] than chips.', l5: 'But chips are [popularer|more popular]!', l6: '' }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen (Part 1) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life (added 2026-12-05) ---------- */
   {
     texts: [
+      { id: "a2p-md-did-you-know", title: "Did you know?", unit: "Unit 15 · Digital Life", l1: "Millions of apps [downloaded|are downloaded] every day.", l2: "The password 123456 [is use|is used] by a lot of people.", l3: "Most smartphones [made|are made] in Asia.", l4: "Anti-virus software is downloaded by millions of people.", l5: "More than $200 billion [are spent|is spent] on apps every year.", l6: "" },
+      { id: "a2p-md-my-laptop", title: "My old laptop", unit: "Unit 15 · Digital Life", l1: "My laptop is old and very slow.", l2: "Yesterday I [plugged in it|plugged it in] and turned it on.", l3: "Then I [made|did] a search for a new laptop.", l4: "My brother's music was too loud, so I asked him to [turn down it|turn it down].", l5: "I found a great laptop. It [is recommend|is recommended] by lots of people.", l6: "" },
       { id: 'a2p-md-kates-saturday', title: "Kate's Saturday", unit: 'Unit 13 · Mixed Feelings',
         l1: "It's only ten o'clock, but Kate has [already tidy|already tidied] her room.", l2: 'She [just has|has just] finished her breakfast.', l3: "She hasn't [yet done her homework|done her homework yet].",
         l4: "She's a bit [stressing|stressed] about it.", l5: "But first she wants to watch a film. She's a big fan of comedies!", l6: '' },
@@ -70,9 +74,11 @@ WU.content.detective = [
         l4: 'Have you [watch|watched] the new science fiction series yet?', l5: 'No, I [didn\'t see|haven\'t seen] it yet. Let\'s watch it!', l6: '' }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook! (Part 1) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country? (added 2026-12-05) ---------- */
   {
     texts: [
+      { id: "b1-md-my-town", title: "My town", unit: "Unit 15 · City or Country?", l1: "I live in [the small town|a small town] near the sea.", l2: "[The life|Life] here is quiet, but I like it.", l3: "There's [a|an] old castle in the centre.", l4: "When friends visit, I always [show around them|show them around].", l5: "[Despite of the rain|Despite the rain], we always have fun.", l6: "" },
+      { id: "b1-md-sydney", title: "Life in Sydney", unit: "Unit 15 · City or Country?", l1: "Harry lives in [the Sydney|Sydney], in Australia.", l2: "He loves the city because it's close to [ocean|the ocean].", l3: "He rarely stays in at the weekend.", l4: "He often [catches up|catches up with] his friends at the beach.", l5: "There's [a lot of pollutions|a lot of pollution] in the centre, however.", l6: "" },
       { id: 'b1-md-airbrush', title: "Don't airbrush me!", unit: 'Unit 13 · #NoFilter',
         l1: 'Photos in magazines [are often change|are often changed] with software.', l2: 'In the beginning, it [used|was used] to tidy up small problems.', l3: 'Now, almost anything [can do|can be done] on a computer.',
         l4: 'Many people think these photos are bad for our body image.', l5: 'Some teenagers are campaigning for real photos.', l6: '' },

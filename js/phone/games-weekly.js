@@ -1,4 +1,4 @@
-/* Warm Up on a phone: Story Shuffle, Lost Vowels, Mistake Detective and Clue by Clue (weekly games, see js/phone/shell.js).
+/* Warm Up on a phone: Story Shuffle, Lost Vowels, Mistake Detective, Clue by Clue and Quick Read (weekly games, see js/phone/shell.js).
    Content and screen texts come from the board games through the edit layer (WU.list), so teacher edits show here too. */
 (function () {
   'use strict';
@@ -202,5 +202,51 @@
       ctx.actions(done ? [{ label: 'Next word', on: newCard }] : [{ label: st.k < n ? 'Next clue' : 'Show it', alt: true, small: true, on: function () { st.typed = ''; more(); } }, { label: 'Check', on: check }]);
     }
     return { mount: function (b, c) { body = b; ctx = c; newCard(); }, unmount: function () { body = ctx = st = null; } };
+  })();
+
+  /* ======================= QUICK READ ======================= */
+  // Read the text (it hides when you tap "I've read it" or the time runs out), then answer each statement:
+  // TRUE / FALSE / NOT GIVEN. The phone shows the right answer and the proof from the text.
+  P.games.quickread = (function () {
+    var body, ctx, st, deck = WU.kit.deck(), timer = null, E = function () { return WU.engines.quickread; };
+    function ng() { return !!ctx.S.ngShow; }
+    function pool() { return WU.list('quickread', 'texts', ctx.level).filter(function (t) { return String(t.text || '').trim() && E().stmtsOf(t, ng()).length >= 2; }); }
+    function stop() { if (timer) clearTimeout(timer); timer = null; }
+    function label(a) { var S = ctx.S; return a === 'F' ? (S.fLabel || 'FALSE') : a === 'NG' ? (S.nLabel || 'NOT GIVEN') : (S.tLabel || 'TRUE'); }
+    function newText() {
+      stop();
+      var t = deck(pool()); if (!t) { ctx.empty(); return; }
+      st = { t: t, ss: E().stmtsOf(t, ng()), k: 0, pick: null, phase: 'read' }; render();
+      var sec = Math.max(0, Math.min(300, +ctx.S.readSec || 0));
+      if (sec) timer = setTimeout(function () { if (st && st.phase === 'read') { WU.sound.beep(300); hide(); } }, sec * 1000);
+    }
+    function hide() { stop(); st.phase = 'q'; render(); }
+    function render() {
+      var S = ctx.S, t = st.t, h = '';
+      h += '<div class="prow">' + (t.unit && S.unitShow ? '<span class="ptag" style="background:#00e5c7">' + esc(t.unit) + '</span>' : '') +
+        (st.phase === 'q' ? '<span class="ptag" style="background:#0d0d0d;color:#ffe600">' + (st.k + 1) + ' / ' + st.ss.length + '</span>' : '') + '</div>';
+      if (t.title) h += '<div class="pbig">' + esc(t.title) + '</div>';
+      if (st.phase === 'read' || st.phase === 'done') {
+        h += '<div class="pcard2' + (st.phase === 'done' ? ' lit' : '') + '" style="text-align:left;font-size:19px;line-height:1.4;font-weight:600">' + esc(t.text) + '</div>';
+        h += '<p class="pnote big">' + esc(st.phase === 'read' ? (S.read || 'Read it fast! It will vanish.') : (S.done || 'Read it again. Were you right?')) + '</p>';
+      } else {
+        var c = st.ss[st.k];
+        h += '<p class="pnote">' + esc(S.gone || 'The text is gone! True or false?') + '</p>';
+        h += '<div class="pcard2" style="font-size:22px;font-weight:800;line-height:1.25">' + esc(c.s) + '</div>';
+        if (st.pick) {
+          var ok = st.pick === c.a;
+          h += '<div class="pbanner ' + (ok ? 'ok' : 'no') + '">' + (ok ? 'Right! ' : 'Not quite. ') + esc(label(c.a)) + '</div>';
+          if (c.e) h += '<p class="pnote" style="text-align:left"><b>' + esc(S.proof || 'The text says:') + '</b> <i>' + esc(c.e) + '</i></p>';
+        }
+      }
+      body.innerHTML = h;
+      if (st.phase === 'read') ctx.actions([{ label: "I've read it", on: hide }]);
+      else if (st.phase === 'done') ctx.actions([{ label: 'Next text', on: newText }]);
+      else if (!st.pick) {
+        var opts = [['T', label('T')], ['F', label('F')]]; if (ng()) opts.push(['NG', label('NG')]);
+        ctx.actions(opts.map(function (o) { return { label: o[1], small: opts.length > 2, on: function () { st.pick = o[0]; var ok = o[0] === st.ss[st.k].a; ctx.score(ok); if (ok) WU.sound.ding(); else WU.sound.beep(300); render(); } }; }));
+      } else ctx.actions([{ label: st.k < st.ss.length - 1 ? 'Next' : 'See the text', on: function () { if (st.k < st.ss.length - 1) { st.k++; st.pick = null; } else st.phase = 'done'; render(); } }]);
+    }
+    return { mount: function (b, c) { body = b; ctx = c; newText(); }, unmount: function () { stop(); body = ctx = st = null; } };
   })();
 })();

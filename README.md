@@ -230,6 +230,9 @@ Edit mode: title, unit, up to 6 lines; mark a mistake as [wrong|right]: "He [dri
 **Clue by Clue** (Reading + Vocabulary · Beginner to Intermediate). A word from your last units hides behind five written clues, hardest first ("It's a job." ... "This person grows food."). **Space** shows the next clue and the points drop (5, 4, 3...). The class shouts guesses: **Enter** = guessed (or, with teams, **1–4** = that team guessed and gets the points); **X** = wrong guess, the next clue appears. After the last clue, Space shows the answer. Then everyone writes the word and checks the spelling. **N** other word. Pictures with the answer at Beginner and Elementary.
 On phones: type the word; wrong = another clue.
 
+**Quick Read** (Reading · Elementary to Intermediate). A short text from your last units is on the board while a time bar runs (Space hides it early). Then it vanishes and statements come one by one: 3, 2, 1... SHOW! Thumbs up = TRUE, thumbs down = FALSE, flat hand = NOT GIVEN (the text doesn't say; from Pre-Intermediate; Elementary sees TRUE / FALSE only). **Space** shows the answer and the words from the text that prove it; **Space** again = next statement. After the last one the text comes back: the class reads it again and a picked student reads it aloud. **L** looks at the text again, **N** other text, **P** other student.
+Edit mode: title, unit, the text, up to 5 statements, each with its answer and the proof. On phones: read, tap "I've read it", then tap TRUE / FALSE / NOT GIVEN.
+
 **Teams:** turn them on in Settings. Keys **1–4** add a point, **Shift + 1–4** remove one, **S** shows or hides the board. The small board shows colours and scores; **+** on the board shows the team names.
 
 ## Teacher screen (your laptop)

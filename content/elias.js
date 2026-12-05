@@ -14,8 +14,24 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
     /* ---------- 1. Elementary (A2): not made for this level ---------- */
     { words: [] },
     /* ---------- 2. Pre-Intermediate (A2+): everyday things, places, jobs ---------- */
-    /* Weekly words (2026-11-28): taught units (Unit 13 Mixed Feelings, Unit 14 On Screen). They play first for 14 days. */
+    /* Weekly words (2026-12-05): taught units (Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life). They play first for 14 days. */
     { words: [
+      { id: 'ewk2-1205-hopeful', text: 'hopeful', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
+      { id: 'ewk2-1205-relaxed', text: 'relaxed', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
+      { id: 'ewk2-1205-confused', text: 'confused', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
+      { id: 'ewk2-1205-proud', text: 'proud', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
+      { id: 'ewk2-1205-character', text: 'character', unit: 'Unit 14 · On Screen', added: '2026-12-05' },
+      { id: 'ewk2-1205-soundtrack', text: 'soundtrack', unit: 'Unit 14 · On Screen', added: '2026-12-05' },
+      { id: 'ewk2-1205-trailer', text: 'trailer', unit: 'Unit 14 · On Screen', added: '2026-12-05' },
+      { id: 'ewk2-1205-director', text: 'director', unit: 'Unit 14 · On Screen', added: '2026-12-05' },
+      { id: 'ewk2-1205-plot', text: 'plot', unit: 'Unit 14 · On Screen', added: '2026-12-05' },
+      { id: 'ewk2-1205-password', text: 'password', unit: 'Unit 15 · Digital Life', added: '2026-12-05' },
+      { id: 'ewk2-1205-virus', text: 'virus', unit: 'Unit 15 · Digital Life', added: '2026-12-05' },
+      { id: 'ewk2-1205-podcast', text: 'podcast', unit: 'Unit 15 · Digital Life', added: '2026-12-05' },
+      { id: 'ewk2-1205-upload', text: 'upload', unit: 'Unit 15 · Digital Life', added: '2026-12-05' },
+      { id: 'ewk2-1205-look-up', text: 'look up', unit: 'Unit 15 · Digital Life', added: '2026-12-05' },
+      { id: 'ewk2-1205-shut-down', text: 'shut down', unit: 'Unit 15 · Digital Life', added: '2026-12-05' },
+      /* Weekly words (2026-11-28): taught units (Unit 13 Mixed Feelings, Unit 14 On Screen). */
       { id: 'ewk2-1128-exhausted', text: 'exhausted', unit: 'Unit 13 · Mixed Feelings', added: '2026-11-28' },
       { id: 'ewk2-1128-grateful', text: 'grateful', unit: 'Unit 13 · Mixed Feelings', added: '2026-11-28' },
       { id: 'ewk2-1128-embarrassed', text: 'embarrassed', unit: 'Unit 13 · Mixed Feelings', added: '2026-11-28' },
@@ -79,8 +95,24 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
       ['tired', 'tired'], ['hungry', 'hungry'], ['angry', 'angry'], ['bored', 'bored'], ['scared', 'scared']
     ])) },
     /* ---------- 3. Intermediate (B1): work, travel, media, life events ---------- */
-    /* Weekly words (2026-11-28): taught units (Unit 13 #NoFilter, Unit 14 Let's Cook!). They play first for 14 days. */
+    /* Weekly words (2026-12-05): taught units (Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country?). They play first for 14 days. */
     { words: [
+      { id: 'ewk3-1205-wildlife', text: 'wildlife', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-valley', text: 'valley', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-ruins', text: 'ruins', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-street-lights', text: 'street lights', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-air-conditioning', text: 'air conditioning', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-facilities', text: 'facilities', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-the-outback', text: 'the outback', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-open-spaces', text: 'open spaces', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-move-out', text: 'move out', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-stay-in', text: 'stay in', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-show-around', text: 'show around', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
+      { id: 'ewk3-1205-barbecue', text: 'barbecue', unit: "Unit 14 · Let's Cook!", added: '2026-12-05' },
+      { id: 'ewk3-1205-grill', text: 'grill', unit: "Unit 14 · Let's Cook!", added: '2026-12-05' },
+      { id: 'ewk3-1205-boil', text: 'boil', unit: "Unit 14 · Let's Cook!", added: '2026-12-05' },
+      { id: 'ewk3-1205-comment', text: 'comment', unit: 'Unit 13 · #NoFilter', added: '2026-12-05' },
+      /* Weekly words (2026-11-28): taught units (Unit 13 #NoFilter, Unit 14 Let's Cook!). */
       { id: 'ewk3-1128-tag', text: 'tag', unit: 'Unit 13 · #NoFilter', added: '2026-11-28' },
       { id: 'ewk3-1128-block', text: 'block', unit: 'Unit 13 · #NoFilter', added: '2026-11-28' },
       { id: 'ewk3-1128-take-down', text: 'take down', unit: 'Unit 13 · #NoFilter', added: '2026-11-28' },

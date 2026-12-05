@@ -8,7 +8,8 @@
 window.WU = window.WU || {};
 WU.GROUPS = [
   { id: 'e-odd2', name: 'Elementary 10:30', level: 1, days: 'odd', start: '10:30', end: '11:50', from: '2026-10-14', noClass: [] },
-  { id: 'b-even', name: 'Beginner 14:00', level: 0, days: 'even', start: '14:00', end: '15:20', from: '2026-10-06', noClass: [] },
+  { id: 'b-even', name: 'Beginner 14:00 (Tue/Thu/Sat)', level: 0, days: 'even', start: '14:00', end: '15:20', from: '2026-10-06', noClass: [] },
+  { id: 'b-odd2', name: 'Beginner 14:00 (Mon/Wed/Fri)', level: 0, days: 'odd', start: '14:00', end: '15:20', from: '2026-12-04', noClass: [] },
   { id: 'b-odd', name: 'Beginner 15:30', level: 0, days: 'odd', start: '15:30', end: '16:50', from: '2026-10-07', noClass: [] },
   { id: 'e-even', name: 'Elementary 15:30', level: 1, days: 'even', start: '15:30', end: '16:50', from: '2026-10-06', noClass: [] },
   { id: 'e-odd', name: 'Elementary 17:00', level: 1, days: 'odd', start: '17:00', end: '18:20', from: '2026-10-07', noClass: [] },

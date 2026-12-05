@@ -1,6 +1,6 @@
 /* Warm Up: content for CLUE BY CLUE (reading + vocabulary). A word from the taught units hides behind five written
    clues, from vague to easy. The clues appear one by one; the fewer clues the class needs, the more points (5, 4, 3...).
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-28).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-28; topped up 2026-12-05).
    cards[level]: { id, word, unit, pic, c1 ... c5 }
      word = the answer. pic = optional picture (library id), shown with the answer where the level shows pictures.
      c1 ... c5 = the clues, hardest first (empty = not used; at least 2). unit = the taught unit (tag).
@@ -28,9 +28,12 @@ WU.content.clues = [
         c1: "It's entertainment.", c2: 'There are a lot of people.', c3: 'Fans love it.', c4: 'A band plays songs.', c5: 'You go to it and see people making music.' }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology (Part 1) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies (added 2026-12-05) ---------- */
   {
     cards: [
+      { id: "a2-cb-hospital", word: "hospital", unit: "Unit 13 · Healthy Bodies", pic: "hospital", c1: "It's a place.", c2: "It's open day and night.", c3: "There are a lot of beds in it.", c4: "Doctors and nurses work there.", c5: "You go there when you've got a broken arm." },
+      { id: "a2-cb-trainers", word: "trainers", unit: "Unit 13 · Healthy Bodies", pic: "shoes", c1: "You wear them.", c2: "There are two of them.", c3: "They are good for sport.", c4: "You should get good ones before you go running.", c5: "They are shoes for sport." },
+      { id: "a2-cb-temperature", word: "temperature", unit: "Unit 13 · Healthy Bodies", pic: "thermometer", c1: "You can have it when you are ill.", c2: "It's a number.", c3: "You should go to bed and drink a lot of water.", c4: "Your body is very hot.", c5: "I've got a ___. I'm very hot." },
       { id: 'a2-cb-dessert', word: 'dessert', unit: 'Unit 11 · Eating Out', pic: 'cake',
         c1: "It's a word about food.", c2: 'You usually have it at the end of a meal.', c3: 'It comes after the main course.', c4: "It's often sweet.", c5: 'Ice cream and cake are examples.' },
       { id: 'a2-cb-lemonade', word: 'lemonade', unit: 'Unit 11 · Eating Out', pic: 'lemon',
@@ -49,9 +52,12 @@ WU.content.clues = [
         c1: "It's technology.", c2: "It's smaller than a laptop.", c3: "It's lighter than a book.", c4: 'You can have hundreds of books in it.', c5: 'You read books on it.' }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen (Part 1) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life (added 2026-12-05) ---------- */
   {
     cards: [
+      { id: "a2p-cb-password", word: "password", unit: "Unit 15 · Digital Life", pic: "", c1: "You need it every day, but nobody can see it.", c2: "It's a secret.", c3: "Some people use 123456, but that's a bad idea.", c4: "You shouldn't share it with anyone.", c5: "You type it to open your email or your phone." },
+      { id: "a2p-cb-virus", word: "virus", unit: "Unit 15 · Digital Life", pic: "", c1: "Nobody wants one.", c2: "It can get into your phone or computer.", c3: "It can delete your photos and files.", c4: "You can get it from a bad website or email.", c5: "It's a program that makes your computer 'ill'." },
+      { id: "a2p-cb-podcast", word: "podcast", unit: "Unit 15 · Digital Life", pic: "", c1: "You don't watch it.", c2: "Some people listen to it in the car or on the bus.", c3: "You can download it to your phone.", c4: "There are new episodes every week.", c5: "It's like a radio show that you can download." },
       { id: 'a2p-cb-exhausted', word: 'exhausted', unit: 'Unit 13 · Mixed Feelings', pic: '',
         c1: "It's an adjective.", c2: "It's a feeling.", c3: 'You might feel like this after a long day.', c4: 'You feel like this after a lot of sport.', c5: 'It means very, very tired.' },
       { id: 'a2p-cb-grateful', word: 'grateful', unit: 'Unit 13 · Mixed Feelings', pic: '',
@@ -72,9 +78,12 @@ WU.content.clues = [
         c1: "It's a person.", c2: 'You can see this person in films.', c3: "This person doesn't usually speak.", c4: 'You often see this person behind the main actors.', c5: "It's a person in a film who isn't a main actor." }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook! (Part 1) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country? (added 2026-12-05) ---------- */
   {
     cards: [
+      { id: "b1-cb-pollution", word: "pollution", unit: "Unit 15 · City or Country?", pic: "", c1: "It's a problem in many places.", c2: "Cars and factories cause it.", c3: "It can make people ill.", c4: "There's usually more of it in the city than in the country.", c5: "It's dirty air, water or land." },
+      { id: "b1-cb-valley", word: "valley", unit: "Unit 15 · City or Country?", pic: "", c1: "It's part of the natural world.", c2: "You often find a river in it.", c3: "Farmers often grow crops there.", c4: "There are hills or mountains on both sides.", c5: "It's the low land between mountains." },
+      { id: "b1-cb-street-lights", word: "street lights", unit: "Unit 15 · City or Country?", pic: "", c1: "They're part of the artificial world.", c2: "You see them in every city.", c3: "They're tall and made of metal.", c4: "They're turned on when it gets dark.", c5: "They light the roads at night." },
       { id: 'b1-cb-tag', word: 'tag', unit: 'Unit 13 · #NoFilter', pic: '',
         c1: "It's a social media verb.", c2: 'You usually do it to a friend.', c3: "Your friend's name appears on your post.", c4: 'You use @ to do it.', c5: 'It means include someone with @ or their name.' },
       { id: 'b1-cb-block', word: 'block', unit: 'Unit 13 · #NoFilter', pic: '',

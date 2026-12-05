@@ -36,6 +36,11 @@ WU.content.partners = [
   ] },
   /* 1. Elementary (A2): picture partners too. */
   { words: [
+    /* Weekly words (2026-12-05): taught units (Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies). */
+    { id: 'wk1-1205-glass', word: 'glass', unit: 'Unit 11 · Eating Out', added: '2026-12-05', p: [['a glass of [water]', 'water'], ['a glass of [milk]', 'milk'], ['a glass of [cola]', 'cola'], ['a glass of [lemonade]', 'lemon'], ['a glass of [apple juice]', 'apple'], ['a glass of [orange juice]', 'orange']], question: 'What do you drink with your lunch?', trap: 'a glass of tea' },
+    { id: 'wk1-1205-download', word: 'download', unit: 'Unit 12 · The Latest Technology', added: '2026-12-05', p: [['download games', 'a-games'], ['download music', 'guitar'], ['download videos', 'TV'], ['download photos', 'camera'], ['download books', 'book'], ['download an app', 'phone']], question: 'What do you download on your phone?', trap: 'download in internet' },
+    { id: 'wk1-1205-hurt', word: 'hurt', unit: 'Unit 13 · Healthy Bodies', added: '2026-12-05', p: [['hurt my leg', 'leg'], ['hurt my arm', 'arm'], ['hurt my foot', 'foot'], ['hurt my hand', 'hand'], ['hurt my eye', 'eye'], ['hurt my ear', 'ear']], question: 'Did you hurt your leg or arm when you were small? What happened?', trap: 'hurted my leg' },
+    { id: 'wk1-1205-feel', word: 'feel', unit: 'Unit 13 · Healthy Bodies', added: '2026-12-05', p: [['feel sick', 'thermometer'], ['feel tired', 'bed'], ['feel hungry', 'sandwich'], ['feel hot', 'sun'], ['feel cold', 'snow'], ['feel bored', 'TV']], question: 'What should you do when you feel tired?', trap: 'feel myself sick' },
     /* Weekly words (2026-11-28): taught units (Unit 11 Eating Out, Unit 12 The Latest Technology). */
     { id: 'wk1-1128-eat', word: 'eat', unit: 'Unit 11 · Eating Out', added: '2026-11-28', p: [['eat out', 'chef'], ['eat fast food', 'burger'], ['eat fresh vegetables', 'carrot'], ['eat street food', 'hot dog'], ['eat healthy food', 'apple'], ['eat dessert', 'cake']], question: 'How often do you eat out? Where do you go?', trap: 'eat a fast food' },
     { id: 'wk1-1128-order', word: 'order', unit: 'Unit 11 · Eating Out', added: '2026-11-28', p: [['order a pizza', 'pizza'], ['order a drink', 'cola'], ['order a dessert', 'ice cream'], ['order noodles', 'noodles'], ['order soup', 'soup'], ['order a sandwich', 'sandwich']], question: 'What do you usually order in a café?', trap: 'order pizza to home' },
@@ -62,6 +67,11 @@ WU.content.partners = [
   ] },
   /* 2. Pre-Intermediate (A2+) */
   { words: [
+    /* Weekly words (2026-12-05): taught units (Unit 13 Mixed Feelings, Unit 15 Digital Life). */
+    { id: 'wk2-1205-mood', word: 'mood', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05', p: ['in a good mood', 'in a bad mood', 'put me in a good mood', 'put me in a bad mood', 'change my mood', 'not in the mood'], question: 'What puts you in a bad mood? And a good mood?', trap: 'in good mood' },
+    { id: 'wk2-1205-password', word: 'password', unit: 'Unit 15 · Digital Life', added: '2026-12-05', p: ['a strong password', 'change your password', 'forget your password', 'share your password', 'enter your password', 'a secret password'], question: 'How often do you change your passwords? Why?', trap: 'put a password' },
+    { id: 'wk2-1205-app', word: 'app', unit: 'Unit 15 · Digital Life', added: '2026-12-05', p: ['install an app', 'download an app', 'delete an app', 'a language app', 'a free app', 'use an app'], question: 'Which apps do you use to study English?', trap: 'put an app' },
+    { id: 'wk2-1205-turn', word: 'turn', unit: 'Unit 15 · Digital Life', added: '2026-12-05', p: ['turn on the TV', 'turn off the light', 'turn up the music', 'turn down the radio', 'turn off your phone', 'turn on the computer'], question: 'What do you turn off before you go to bed?', trap: 'close the light' },
     /* Weekly words (2026-11-28): taught units (Unit 13 Mixed Feelings, Unit 14 On Screen). */
     { id: 'wk2-1128-scared', word: 'scared', unit: 'Unit 13 · Mixed Feelings', added: '2026-11-28', p: ['scared of spiders', 'scared of the dark', 'feel scared', 'too scared to move', 'get scared', 'really scared'], question: 'What are you scared of? Why?', trap: 'scared from spiders' },
     { id: 'wk2-1128-proud', word: 'proud', unit: 'Unit 13 · Mixed Feelings', added: '2026-11-28', p: ['proud of myself', 'proud of you', 'feel proud', 'make your parents proud', 'really proud', 'proud of my team'], question: 'When did you last feel proud of yourself?', trap: 'proud with you' },
@@ -88,6 +98,11 @@ WU.content.partners = [
   ] },
   /* 3. Intermediate (B1) */
   { words: [
+    /* Weekly words (2026-12-05): taught units (Unit 14 Let's Cook!, Unit 15 City or Country?). */
+    { id: 'wk3-1205-city', word: 'city', unit: 'Unit 15 · City or Country?', added: '2026-12-05', p: ['the city centre', 'city life', 'a busy city', 'a historic city', 'live in the city', 'a capital city'], question: 'What do you like and dislike about city life?', trap: 'live in city' },
+    { id: 'wk3-1205-pollution', word: 'pollution', unit: 'Unit 15 · City or Country?', added: '2026-12-05', p: ['air pollution', 'noise pollution', 'cause pollution', 'reduce pollution', 'too much pollution', 'pollution in the city'], question: 'What can people do to reduce pollution in your city?', trap: 'many pollution' },
+    { id: 'wk3-1205-move', word: 'move', unit: 'Unit 15 · City or Country?', added: '2026-12-05', p: ['move out', 'move in', 'move house', 'move abroad', 'move to the country', 'move back home'], question: 'Would you like to move to the country one day? Why? / Why not?', trap: 'move to abroad' },
+    { id: 'wk3-1205-recipe', word: 'recipe', unit: "Unit 14 · Let's Cook!", added: '2026-12-05', p: ['follow a recipe', 'write a recipe', 'a family recipe', 'an easy recipe', 'try a new recipe', 'a recipe for plov'], question: 'Have you got a family recipe? How do you make it?', trap: 'a recipe of plov' },
     /* Weekly words (2026-11-28): taught units (Unit 13 #NoFilter, Unit 14 Let's Cook!). */
     { id: 'wk3-1128-photo', word: 'photo', unit: 'Unit 13 · #NoFilter', added: '2026-11-28', p: ['post a photo', 'share a photo', 'take a photo down', 'edit a photo', 'an airbrushed photo', 'tag someone in a photo'], question: 'Have you ever asked someone to take a photo down? Why?', trap: 'make a photo' },
     { id: 'wk3-1128-post', word: 'post', unit: 'Unit 13 · #NoFilter', added: '2026-11-28', p: ['comment on a post', 'like a post', 'share a post', 'delete a post', 'a funny post', 'write a post'], question: 'What kind of posts do you like or share?', trap: 'comment a post' },

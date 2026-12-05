@@ -31,6 +31,7 @@
     vowels: 'The vowels are gone. Type the whole word.',
     detective: 'The text has mistakes. Tap the lines with a mistake.',
     clues: 'Read the clues. Type the word with as few clues as you can.',
+    quickread: 'Read the text before it vanishes. Then true or false?',
     sentence: 'Tap the words in the right order. Then the twist.',
     partners: 'One word. Type as many partners as you can before time runs out.',
     elias: 'With friends: pass the phone. One explains, the team guesses.',

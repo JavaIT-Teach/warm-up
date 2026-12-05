@@ -97,6 +97,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 1. Elementary (A2) ---------- */
   { words: [
+      { id: "a2-h-keyboard-u12", text: "keyboard" },
+      { id: "a2-h-games-console-u12", text: "games console" },
+      { id: "a2-h-headache-u13", text: "headache" },
+      { id: "a2-h-toothache-u13", text: "toothache" },
+      { id: "a2-h-stomach-ache-u13", text: "stomach ache" },
+      { id: "a2-h-temperature-u13", text: "temperature" },
       { id: "a2-h-kitchen", text: "kitchen" },
       { id: "a2-h-bedroom", text: "bedroom" },
       { id: "a2-h-bathroom", text: "bathroom" },
@@ -184,6 +190,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   { words: [
+      { id: "a2p-h-password-u15", text: "password", banned: "secret, letters, numbers" },
+      { id: "a2p-h-virus-u15", text: "virus", banned: "computer, ill, delete" },
+      { id: "a2p-h-podcast-u15", text: "podcast", banned: "listen, radio, download" },
+      { id: "a2p-h-upload-u15", text: "upload", banned: "photos, internet, share" },
+      { id: "a2p-h-soundtrack-u14", text: "soundtrack", banned: "music, film, songs" },
+      { id: "a2p-h-trailer-u14", text: "trailer", banned: "short, video, new film" },
       { id: "a2p-h-passport", text: "passport", banned: "travel, country, airport" },
       { id: "a2p-h-wallet", text: "wallet", banned: "money, pocket, cards" },
       { id: "a2p-h-neighbour", text: "neighbour", banned: "next, house, door" },
@@ -269,6 +281,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 3. Intermediate (B1) ---------- */
   { words: [
+      { id: "b1-h-wildlife-u15", text: "wildlife", banned: "animals, plants, nature" },
+      { id: "b1-h-valley-u15", text: "valley", banned: "mountains, river, low" },
+      { id: "b1-h-ruins-u15", text: "ruins", banned: "old, buildings, castle" },
+      { id: "b1-h-air-conditioning-u15", text: "air conditioning", banned: "cool, hot, summer" },
+      { id: "b1-h-street-lights-u15", text: "street lights", banned: "night, road, dark" },
+      { id: "b1-h-barbecue-u14", text: "barbecue", banned: "meat, outside, fire" },
       { id: "b1-h-job-interview", text: "job interview", banned: "job, questions, company" },
       { id: "b1-h-wedding", text: "wedding", banned: "marry, bride, ring" },
       { id: "b1-h-festival", text: "festival", banned: "music, celebrate, people" },

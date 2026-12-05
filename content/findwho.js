@@ -39,6 +39,9 @@ WU.content.findwho = [
   /* ---------- 1. Elementary (A2) ---------- */
   {
     tasks: [
+      { id: "a2-w-had-cold-this-month-u13", task: "Find someone who had a cold this month.", ask: "Did you have a cold this month?", yes: "Yes, I did.", no: "No, I didn't.", report: "___ had a cold this month. ___ didn't have a cold this month.", pic: "cold", follow: "What did you do?" },
+      { id: "a2-w-goes-running-u13", task: "Find someone who goes running.", ask: "Do you go running?", yes: "Yes, I do.", no: "No, I don't.", report: "___ goes running. ___ doesn't go running.", pic: "a-run", follow: "How often do you go running?" },
+      { id: "a2-w-downloads-music-u12", task: "Find someone who downloads music.", ask: "Do you download music?", yes: "Yes, I do.", no: "No, I don't.", report: "___ downloads music. ___ doesn't download music.", pic: "guitar", follow: "What's your favourite song?" },
       { id: "a2-w-find-someone-who-got-up-before", task: "Find someone who got up before seven today.", ask: "Did you get up before seven?", yes: "Yes, I did.", no: "No, I didn't.", report: "___ got up before seven. ___ got up at ___.", pic: "clock" },
       { id: "a2-w-find-someone-who-can-cook-a", task: "Find someone who can cook a cake.", ask: "Can you cook a cake?", yes: "Yes, I can.", no: "No, I can't.", report: "___ can cook a cake. ___ can't.", pic: "cake" },
       { id: "a2-w-find-someone-who-watched-a-film", task: "Find someone who watched a film yesterday.", ask: "Did you watch a film yesterday?", yes: "Yes, I did.", no: "No, I didn't.", report: "___ watched ___. ___ didn't watch a film.", pic: "TV" },
@@ -68,6 +71,9 @@ WU.content.findwho = [
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   {
     tasks: [
+      { id: "a2p-w-installed-app-week-u15", task: "Find someone who has installed a new app this week.", ask: "Have you installed a new app this week?", yes: "Yes, I have.", no: "No, I haven't.", report: "___ has installed ___ this week. ___ hasn't installed a new app.", pic: "phone", follow: "Which app? Is it good?" },
+      { id: "a2p-w-listens-podcasts-u15", task: "Find someone who listens to podcasts.", ask: "Do you listen to podcasts?", yes: "Yes, I do.", no: "No, I don't.", report: "___ listens to podcasts. ___ doesn't listen to podcasts.", pic: "microphone", follow: "What's your favourite podcast about?" },
+      { id: "a2p-w-done-homework-yet-u13", task: "Find someone who has already done their homework for the next lesson.", ask: "Have you done your homework yet?", yes: "Yes, I've already done it.", no: "No, not yet.", report: "___ has already done their homework. ___ hasn't done it yet.", pic: "book", follow: "Was it difficult?" },
       { id: "a2p-w-find-someone-who-has-been-on", task: "Find someone who has been on a plane.", ask: "Have you ever been on a plane?", yes: "Yes, I have.", no: "No, I haven't.", report: "___ has been to ___. ___ has never flown.", pic: "plane", follow: "Where did you go?" },
       { id: "a2p-w-find-someone-who-has-met-a", task: "Find someone who has met a famous person.", ask: "Have you ever met a famous person?", yes: "Yes, I have.", no: "No, I haven't.", report: "___ met ___. ___ hasn't met anyone famous.", pic: "star", follow: "Who did you meet?" },
       { id: "a2p-w-find-someone-who-is-going-to", task: "Find someone who is going to travel this year.", ask: "Are you going to travel this year?", yes: "Yes, I am.", no: "No, I'm not.", report: "___ is going to ___. ___ isn't travelling.", pic: "plane", follow: "Where are you going?" },
@@ -95,6 +101,9 @@ WU.content.findwho = [
   /* ---------- 3. Intermediate (B1) ---------- */
   {
     tasks: [
+      { id: "b1-w-grew-up-countryside-u15", task: "Find someone who grew up in the countryside.", ask: "Did you grow up in the countryside?", yes: "Yes, I did.", no: "No, I didn't.", report: "___ grew up in the countryside. ___ grew up in a town or a city.", pic: "farm", follow: "What was it like?" },
+      { id: "b1-w-moved-house-u15", task: "Find someone who has moved house.", ask: "Have you ever moved house?", yes: "Yes, I have.", no: "No, I haven't.", report: "___ has moved house. ___ has never moved house.", pic: "house", follow: "Where did you move from?" },
+      { id: "b1-w-follows-recipe-u14", task: "Find someone who follows a recipe when they cook.", ask: "Do you follow a recipe when you cook?", yes: "Yes, I do.", no: "No, I don't.", report: "___ follows a recipe. ___ doesn't follow a recipe.", pic: "a-cook", follow: "What do you usually cook?" },
       { id: "b1-w-find-someone-who-has-taught-someone", task: "Find someone who has taught someone a skill.", ask: "Have you ever taught someone a skill?", yes: "Yes, I have.", no: "No, I haven't.", report: "___ taught ___ how to ___.", pic: "teacher", follow: "What did you teach?" },
       { id: "b1-w-find-someone-who-used-to-be", task: "Find someone who used to be afraid of something.", ask: "Were you afraid of anything as a child?", yes: "Yes, I was.", no: "No, I wasn't.", report: "___ used to be afraid of ___.", pic: "snake", follow: "Are you still afraid?" },
       { id: "b1-w-find-someone-who-would-like-to", task: "Find someone who would like to start a business.", ask: "Would you like to start a business?", yes: "Yes, I would.", no: "No, I wouldn't.", report: "___ would like to open ___.", pic: "shop", follow: "What kind of business?" },

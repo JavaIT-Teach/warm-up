@@ -55,6 +55,9 @@ WU.content.tug = [
     ] },
   /* ---------- 1. Elementary (A2) ---------- */
   { topics: [
+      { id: "a2-t-street-food-vs-restaurant-u11", left: "street food", leftPic: "hot dog", right: "a restaurant", rightPic: "chef" },
+      { id: "a2-t-laptop-vs-smartphone-u12", left: "a laptop", leftPic: "computer", right: "a smartphone", rightPic: "phone" },
+      { id: "a2-t-running-vs-swimming-u13", left: "running", leftPic: "a-run", right: "swimming", rightPic: "a-swim" },
       { id: "a2-t-summer-vs-winter", left: "summer", leftPic: "sun", right: "winter", rightPic: "snow" },
       { id: "a2-t-cats-vs-dogs", left: "cats", leftPic: "cat", right: "dogs", rightPic: "dog" },
       { id: "a2-t-books-vs-films", left: "books", leftPic: "book", right: "films", rightPic: "TV" },
@@ -102,6 +105,9 @@ WU.content.tug = [
     ] },
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   { topics: [
+      { id: "a2p-t-comedy-vs-horror-u14", left: "comedies", leftPic: "balloon", right: "horror films", rightPic: "moon" },
+      { id: "a2p-t-podcasts-vs-videos-u15", left: "podcasts", leftPic: "microphone", right: "videos", rightPic: "TV" },
+      { id: "a2p-t-free-apps-vs-paid-apps-u15", left: "free apps", leftPic: "phone", right: "apps you pay for", rightPic: "money" },
       { id: "a2p-t-living-in-the-city-vs-living", left: "living in the city", leftPic: "city", right: "living in the countryside", rightPic: "farm" },
       { id: "a2p-t-travelling-alone-vs-travelling-with-friends", left: "travelling alone", leftPic: "bag", right: "travelling with friends", rightPic: "family" },
       { id: "a2p-t-e-books-vs-paper-books", left: "e-books", leftPic: "phone", right: "paper books", rightPic: "book" },
@@ -149,6 +155,9 @@ WU.content.tug = [
     ] },
   /* ---------- 3. Intermediate (B1) ---------- */
   { topics: [
+      { id: "b1-t-historic-vs-modern-city-u15", left: "a historic city", leftPic: "city", right: "a modern city", rightPic: "traffic lights" },
+      { id: "b1-t-cooking-at-home-vs-eating-out-u14", left: "cooking at home", leftPic: "a-cook", right: "eating out", rightPic: "chef" },
+      { id: "b1-t-open-spaces-vs-facilities-u15", left: "open spaces and wildlife", leftPic: "tree", right: "shops and facilities nearby", rightPic: "shop" },
       { id: "b1-t-learning-online-vs-learning-in-a", left: "learning online", leftPic: "computer", right: "learning in a classroom", rightPic: "school" },
       { id: "b1-t-public-transport-vs-driving-a-car", left: "public transport", leftPic: "bus", right: "driving a car", rightPic: "car" },
       { id: "b1-t-living-alone-vs-living-with-friends", left: "living alone", leftPic: "house", right: "living with friends", rightPic: "family" },

@@ -100,6 +100,9 @@ WU.content.bomb = [
     rule: "Say one word. Pass it on. Don't get caught holding it.",
     tickRule: "One word each. Keep it moving!",
     cats: [
+      { id: "a2-health-problems-u13", name: "Health problems (a headache...)" },
+      { id: "a2-advice-for-a-cold-u13", name: "Advice for someone with a cold (You should...)" },
+      { id: "a2-things-you-download-u12", name: "Things you download (games...)" },
       { id: "a2-things-in-a-kitchen", name: "Things in a kitchen" },
       { id: "a2-things-in-a-supermarket", name: "Things in a supermarket" },
       { id: "a2-things-you-do-every-day", name: "Things you do every day" },
@@ -187,6 +190,9 @@ WU.content.bomb = [
     rule: "One word or a short phrase. Pass it on.",
     tickRule: "Keep it moving!",
     cats: [
+      { id: "a2p-computer-phrases-u15", name: "Things you do on a computer (upload photos...)" },
+      { id: "a2p-things-you-turn-on-off-u15", name: "Things you turn on or turn off" },
+      { id: "a2p-already-done-today-u13", name: "Things you've already done today" },
       { id: "a2p-things-you-have-never-done", name: "Things you have never done" },
       { id: "a2p-things-you-have-done-this-week", name: "Things you have done this week" },
       { id: "a2p-places-you-have-been", name: "Places you have been" },
@@ -272,6 +278,9 @@ WU.content.bomb = [
     rule: "Say a full sentence. Then pass it on.",
     tickRule: "Full sentences. Keep it moving!",
     cats: [
+      { id: "b1-city-not-country-u15", name: "Things you find in a city, not in the country" },
+      { id: "b1-natural-world-u15", name: "Things in the natural world (a valley...)" },
+      { id: "b1-ingredients-favourite-dish-u14", name: "Ingredients for your favourite dish" },
       { id: "b1-what-you-would-do-if-you", name: "What you would do if you won the lottery" },
       { id: "b1-things-you-used-to-do-as", name: "Things you used to do as a child" },
       { id: "b1-reasons-people-move-to-another-city", name: "Reasons people move to another city" },
