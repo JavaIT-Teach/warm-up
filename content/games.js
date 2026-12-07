@@ -59,6 +59,10 @@ WU.content.games = [
     unit: ['Unit 12 · Working Life', 'Unit 12 · The Latest Technology', 'Unit 14 · On Screen', "Unit 14 · Let's Cook!"], levels: [0, 3], preview: ['CLUE 1', 'CLUE 2', '5 POINTS', '?'] },
   { id: 'quickread', skills: ['reading'], name: 'Quick Read', hook: 'Read it fast. It vanishes. True or false?', trains: 'Reading for detail · true / false / not given', color: '#00e5c7', added: '2026-12-05',
     unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['READ!', 'TRUE', 'FALSE', 'NOT GIVEN'] },
+  { id: 'oddone', skills: ['vocab', 'reading'], name: 'Odd One Out', hook: 'Four words. One does not belong. Which one, and why?', trains: 'Word groups · reading carefully · giving reasons', color: '#c6ff00', added: '2026-12-07',
+    unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['1', '2', '3', '4', 'WHY?'] },
+  { id: 'qmaker', skills: ['writing', 'grammar'], name: 'Question Maker', hook: 'Here is the answer. Write the question!', trains: 'Writing questions · question words · helping verbs', color: '#00e5c7', added: '2026-12-07',
+    unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['ANSWER', 'QUESTION?', 'WHEN DID...?'] },
   /* ---------- Grammar games: one grammar point each (in the Grammar menu) ---------- */
   { id: 'articles', skills: ['grammar'], grammar: true, name: 'Article Showdown', hook: '3, 2, 1... fingers up: a, an, the or nothing?', trains: 'Articles: a / an / the / no article', color: '#c6ff00' },
   { id: 'flash', skills: ['grammar'], grammar: true, name: 'Flash Room', hook: "Look fast. It's gone. What was there?", trains: 'There is / There are · was / were', color: '#00e5c7', levels: [0, 3] },

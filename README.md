@@ -233,6 +233,12 @@ On phones: type the word; wrong = another clue.
 **Quick Read** (Reading · Elementary to Intermediate). A short text from your last units is on the board while a time bar runs (Space hides it early). Then it vanishes and statements come one by one: 3, 2, 1... SHOW! Thumbs up = TRUE, thumbs down = FALSE, flat hand = NOT GIVEN (the text doesn't say; from Pre-Intermediate; Elementary sees TRUE / FALSE only). **Space** shows the answer and the words from the text that prove it; **Space** again = next statement. After the last one the text comes back: the class reads it again and a picked student reads it aloud. **L** looks at the text again, **N** other text, **P** other student.
 Edit mode: title, unit, the text, up to 5 statements, each with its answer and the proof. On phones: read, tap "I've read it", then tap TRUE / FALSE / NOT GIVEN.
 
+**Odd One Out** (Vocabulary + Reading · Elementary to Intermediate). Four words or phrases from your last units; one does not belong ("noodles · curry · lemonade · omelette"). Teams read and talk while a time bar runs. **Space** (or time up): 3, 2, 1... everyone shows 1, 2, 3 or 4 fingers. **Space** shows the odd one out and why ("Lemonade is a drink. The others are food."). Then the class looks for a different odd one out with its own reason; **P** picks a student. **N** other set.
+Edit mode: the four words, which one is odd, the reason. On phones: tap the odd one, then read why.
+
+**Question Maker** (Writing + Grammar · Elementary to Intermediate). The board shows an answer with one part marked: "I got my new computer **last weekend**." Everyone writes the question on paper before the time bar runs out ("When did you get your new computer?"). **H** shows the first word as a hint. **Space** shows the model question and picks a student to read theirs; the checklist reminds them: question word, helping verb, question mark. **N** other answer, **P** other student.
+Edit mode: the answer (put [brackets] round the marked part), the question (other right questions after " | "), the grammar tag. On phones: type the question; the phone accepts every right version (short forms like what's / what is both count).
+
 **Teams:** turn them on in Settings. Keys **1–4** add a point, **Shift + 1–4** remove one, **S** shows or hides the board. The small board shows colours and scores; **+** on the board shows the team names.
 
 ## Teacher screen (your laptop)

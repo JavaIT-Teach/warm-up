@@ -1,4 +1,4 @@
-/* Warm Up on a phone: Story Shuffle, Lost Vowels, Mistake Detective, Clue by Clue and Quick Read (weekly games, see js/phone/shell.js).
+/* Warm Up on a phone: Story Shuffle, Lost Vowels, Mistake Detective, Clue by Clue, Quick Read, Odd One Out and Question Maker (weekly games, see js/phone/shell.js).
    Content and screen texts come from the board games through the edit layer (WU.list), so teacher edits show here too. */
 (function () {
   'use strict';
@@ -248,5 +248,76 @@
       } else ctx.actions([{ label: st.k < st.ss.length - 1 ? 'Next' : 'See the text', on: function () { if (st.k < st.ss.length - 1) { st.k++; st.pick = null; } else st.phase = 'done'; render(); } }]);
     }
     return { mount: function (b, c) { body = b; ctx = c; newText(); }, unmount: function () { stop(); body = ctx = st = null; } };
+  })();
+
+  /* ======================= ODD ONE OUT ======================= */
+  // Four words: tap the one that does not belong. The phone shows the right one and why.
+  P.games.oddone = (function () {
+    var body, ctx, st, deck = WU.kit.deck(), COL = ['#ff4fc3', '#3d6bff', '#33c24d', '#ff9a1f'];
+    function pool() { return WU.list('oddone', 'sets', ctx.level).filter(WU.engines.oddone.ok); }
+    function newSet() { var s = deck(pool()); if (!s) { ctx.empty(); return; } st = { s: s, pick: 0 }; render(); }
+    function render() {
+      var S = ctx.S, s = st.s, odd = +s.odd, h = '';
+      h += '<div class="prow">' + (s.unit && S.unitShow ? '<span class="ptag" style="background:#c6ff00">' + esc(s.unit) + '</span>' : '') + '</div>';
+      h += '<p class="pnote big">' + esc(st.pick ? (S.whyLabel || 'WHY?') : (S.task || 'Which one does not belong?')) + '</p><div class="oop-grid">';
+      for (var i = 1; i <= 4; i++) {
+        var cls = st.pick ? (i === odd ? ' right' : i === st.pick ? ' wrong' : ' dim') : '';
+        h += '<button class="oop-card' + cls + '" data-i="' + i + '" style="--c:' + COL[i - 1] + '"' + (st.pick ? ' disabled' : '') + '><b>' + i + '</b><span>' + esc(s['w' + i]) + '</span></button>';
+      }
+      h += '</div>';
+      if (st.pick) h += '<div class="pbanner ' + (st.pick === odd ? 'ok' : 'no') + '">' + (st.pick === odd ? 'Right! ' : 'Not quite. ') + esc(s['w' + odd]) + '</div>' +
+        (s.why ? '<p class="pnote" style="text-align:left">' + esc(s.why) + '</p>' : '') + (S.more ? '<p class="pnote">' + esc(S.more) + '</p>' : '');
+      body.innerHTML = h;
+      body.querySelectorAll('.oop-card[data-i]').forEach(function (b) {
+        b.onclick = function () { if (st.pick) return; st.pick = +b.getAttribute('data-i'); var ok = st.pick === odd; ctx.score(ok); if (ok) WU.sound.ding(); else WU.sound.beep(300); render(); };
+      });
+      ctx.actions(st.pick ? [{ label: 'Next', on: newSet }] : []);
+    }
+    return { mount: function (b, c) { body = b; ctx = c; newSet(); }, unmount: function () { body = ctx = st = null; } };
+  })();
+
+  /* ======================= QUESTION MAKER ======================= */
+  // The answer is shown; type the question. The phone checks it against the model questions
+  // (capitals, punctuation and short forms like what's / what is do not count) and shows the model.
+  P.games.qmaker = (function () {
+    var body, ctx, st, deck = WU.kit.deck(), E = function () { return WU.engines.qmaker; };
+    function full(s) {
+      return ' ' + P.norm(s).replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not')
+        .replace(/n't\b/g, ' not').replace(/'s\b/g, ' is').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'m\b/g, ' am').replace(/'d\b/g, ' would')
+        .replace(/'/g, '').replace(/\s+/g, ' ').trim() + ' ';
+    }
+    function pool() { return WU.list('qmaker', 'items', ctx.level).filter(E().ok); }
+    function newItem() { var it = deck(pool()); if (!it) { ctx.empty(); return; } st = { it: it, typed: '', done: false, ok: false, hint: false }; render(); }
+    function render() {
+      var S = ctx.S, it = st.it, qs = E().qs(it), h = '';
+      h += '<div class="prow">' + (it.unit && S.unitShow ? '<span class="ptag" style="background:#00e5c7">' + esc(it.unit) + '</span>' : '') +
+        (it.focus && S.focusShow ? '<span class="ptag" style="background:#0d0d0d;color:#fff">' + esc(it.focus) + '</span>' : '') + '</div>';
+      h += '<p class="pnote">' + esc(S.ansLabel || 'THE ANSWER') + '</p><div class="pcard2 qmp-ans">' + E().ansHtml(it.ans) + '</div>';
+      if (!st.done) {
+        h += '<p class="pnote big">' + esc(S.task || 'What is the question? Write it!') + '</p>' +
+          '<input class="pinput big" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="Type the question" value="' + esc(st.typed) + '">' +
+          (st.hint ? '<p class="pnote">' + esc(S.hint || 'It starts with:') + ' <b>' + esc(qs[0].split(/\s+/)[0]) + '...</b></p>' : '');
+      } else {
+        h += '<div class="pbanner ' + (st.ok ? 'ok' : 'no') + '">' + (st.ok ? 'Right!' : 'Compare with the model:') + '</div>' +
+          (st.typed ? '<p class="pnote" style="text-align:left">You wrote: <i>' + esc(st.typed) + '</i></p>' : '') +
+          '<p class="pnote">' + esc(S.qLabel || 'THE QUESTION') + '</p><div class="pcard2 lit" style="font-size:22px;font-weight:800">' + esc(qs[0]) + '</div>' +
+          (qs.length > 1 ? '<p class="pnote" style="text-align:left">Also right: ' + qs.slice(1).map(esc).join(' · ') + '</p>' : '');
+      }
+      body.innerHTML = h;
+      var inp = body.querySelector('input');
+      function check() {
+        if (!P.norm(st.typed)) { P.toast('Type your question first.'); return; }
+        var mine = full(st.typed);
+        st.ok = qs.some(function (q) { return full(q) === mine; }); st.done = true; ctx.score(st.ok);
+        if (st.ok) WU.sound.ding(); else WU.sound.beep(300); render();
+      }
+      if (inp) {
+        inp.oninput = function () { st.typed = inp.value; };
+        inp.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); st.typed = inp.value; check(); } };
+        setTimeout(function () { inp.focus(); }, 50);
+      }
+      ctx.actions(st.done ? [{ label: 'Next', on: newItem }] : [{ label: st.hint ? 'Hint shown' : 'Hint', alt: true, small: true, disabled: st.hint, on: function () { st.hint = true; render(); } }, { label: 'Check', on: check }]);
+    }
+    return { mount: function (b, c) { body = b; ctx = c; newItem(); }, unmount: function () { body = ctx = st = null; } };
   })();
 })();

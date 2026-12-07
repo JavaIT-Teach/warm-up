@@ -1716,3 +1716,45 @@ body.editing .home .tile .fit { transform: rotate(-1.5deg); }
 @keyframes qr-in { from { opacity: 0; transform: translateY(24px); } }
 @keyframes qr-fade { from { opacity: 1; background: #fff; } }
 .calm .qrg .qrst, .calm .qrg .qrstamp, .calm .qrg .qrgone i { animation: none; }
+
+/* Odd One Out (vocabulary + reading): four cards in a 2 x 2 grid, the odd one pops out on reveal */
+.oog .oounit { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 30px; }
+.oog .ooempty, .qmg .qmempty { position: absolute; left: 70px; right: 70px; top: 400px; text-align: center; font-family: var(--display); font-size: 56px; }
+.oog .oogrid { position: absolute; left: 70px; right: 70px; top: 256px; height: 560px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 30px; }
+.oog .oocard { position: relative; min-width: 0; min-height: 0; display: flex; align-items: center; gap: 26px; padding: 0 30px 0 0; background: #fff; border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--c); transition: opacity .35s, transform .35s, background .35s; }
+.oog .oonum { flex: none; align-self: stretch; width: 110px; display: flex; align-items: center; justify-content: center; background: var(--c); border-right: 5px solid var(--ink); font-family: var(--display); font-size: 80px; }
+.oog .ooword { flex: 1 1 auto; min-width: 0; max-height: 100%; font-size: 86px; font-weight: 800; line-height: 1.05; overflow: hidden; overflow-wrap: anywhere; }
+.oog .oocard.same { opacity: .38; transform: scale(.96); }
+.oog .oocard.odd { background: var(--yellow); transform: scale(1.04) rotate(-1.2deg); box-shadow: 14px 14px 0 var(--ink); animation: oo-pop .45s cubic-bezier(.2, .9, .3, 1.3) both; }
+.oog .oostamp { position: absolute; right: -14px; top: -26px; padding: 4px 16px; background: #ff3b3b; color: #fff; border: 4px solid var(--ink); font-family: var(--display); font-size: 30px; transform: rotate(5deg); }
+.oog .oobottom { position: absolute; left: 70px; right: 70px; top: 846px; bottom: 96px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+.oog .oobig { font-family: var(--display); font-size: 50px; line-height: 1.05; letter-spacing: -0.02em; }
+.oog .oobig.hot { color: var(--blue); }
+.oog .oowhy { max-width: 100%; display: flex; align-items: center; gap: 18px; text-align: left; }
+.oog .oowl { flex: none; padding: 4px 16px; background: var(--ink); color: var(--yellow); font-family: var(--display); font-size: 34px; }
+.oog .oowt { min-width: 0; max-height: 104px; overflow: hidden; font-size: 44px; font-weight: 800; line-height: 1.12; }
+.oog .oomore { font-size: 32px; font-weight: 700; }
+.oog .oomore b { color: var(--blue); }
+@keyframes oo-pop { from { transform: scale(.8); } }
+.calm .oog .oocard.odd { animation: none; }
+
+/* Question Maker (writing + grammar): the answer on top, the hidden question below */
+.qmg .qmfocus, .qmg .qmunit { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.qmg .qmunit { font-size: 30px; }
+.qmg .qml { align-self: flex-start; padding: 2px 16px; background: var(--ink); color: var(--yellow); font-family: var(--display); font-size: 32px; }
+.qmg .qmans { position: absolute; left: 70px; right: 70px; top: 256px; height: 280px; display: flex; flex-direction: column; gap: 14px; padding: 22px 40px; background: #fff; border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--blue); overflow: hidden; }
+.qmg .qmat { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; font-size: 76px; font-weight: 800; line-height: 1.12; overflow: hidden; }
+.qmg .qmat mark { background: var(--yellow); color: inherit; padding: 0 10px; box-shadow: inset 0 -8px 0 #ff9a1f; }
+.qmg .qmq { position: absolute; left: 70px; right: 70px; top: 574px; height: 260px; display: flex; flex-direction: column; gap: 14px; padding: 22px 40px; background: rgba(255, 255, 255, .5); border: 5px dashed #9a968c; overflow: hidden; }
+.qmg .qmq.open { background: var(--lime); border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--ink); }
+.qmg .qmqt { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; font-size: 76px; font-weight: 800; line-height: 1.12; overflow: hidden; animation: qr-in .4s cubic-bezier(.2, .9, .3, 1.2) both; }
+.qmg .qmlines { flex: 1 1 auto; display: flex; align-items: flex-end; gap: 18px; padding-bottom: 30px; }
+.qmg .qmlines i { flex: 1 1 auto; height: 6px; background: #9a968c; }
+.qmg .qmlines b { font-family: var(--display); font-size: 90px; line-height: .8; color: #9a968c; }
+.qmg .qmhint { font-size: 40px; font-weight: 700; }
+.qmg .qmhint b { padding: 0 12px; background: var(--yellow); border: 4px solid var(--ink); }
+.qmg .qmbottom { position: absolute; left: 70px; right: 70px; top: 856px; bottom: 96px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; }
+.qmg .qmbig { font-family: var(--display); font-size: 50px; line-height: 1.05; letter-spacing: -0.02em; }
+.qmg .qmbottom .gwho { font-size: 40px; }
+.qmg .qmcheck { font-size: 30px; font-weight: 700; }
+.calm .qmg .qmqt { animation: none; }

@@ -418,3 +418,13 @@ body.phone button { color: var(--ink); }
 /* Mistake Detective */
 .shp-line .mdw { color: #c4122f; text-decoration-thickness: 3px; }
 .shp-line .mdr { padding: 0 5px; background: var(--lime); border: 2px solid var(--ink); font-weight: 900; }
+/* Odd One Out and Question Maker (weekly games) */
+.oop-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.oop-card { min-height: 96px; display: flex; align-items: center; gap: 10px; padding: 8px 10px 8px 0; background: #fff; border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--c); font: inherit; font-size: 19px; font-weight: 800; text-align: left; color: var(--ink); }
+.oop-card b { flex: none; align-self: stretch; width: 38px; display: flex; align-items: center; justify-content: center; background: var(--c); border-right: 3px solid var(--ink); font-size: 24px; }
+.oop-card span { min-width: 0; overflow-wrap: anywhere; }
+.oop-card.right { background: var(--lime); }
+.oop-card.wrong { background: #ff8a8a; }
+.oop-card.dim { opacity: .45; }
+.qmp-ans { font-size: 22px; font-weight: 800; line-height: 1.3; text-align: left; }
+.qmp-ans mark { background: #ffe600; color: inherit; padding: 0 4px; }
