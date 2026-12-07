@@ -1,4 +1,4 @@
-/* Warm Up on a phone: Story Shuffle, Lost Vowels, Mistake Detective, Clue by Clue, Quick Read, Odd One Out and Question Maker (weekly games, see js/phone/shell.js).
+/* Warm Up on a phone: Story Shuffle, Lost Vowels, Mistake Detective, Clue by Clue, Quick Read, Odd One Out, Question Maker, Sort It! and Match Up (weekly games, see js/phone/shell.js).
    Content and screen texts come from the board games through the edit layer (WU.list), so teacher edits show here too. */
 (function () {
   'use strict';
@@ -319,5 +319,66 @@
       ctx.actions(st.done ? [{ label: 'Next', on: newItem }] : [{ label: st.hint ? 'Hint shown' : 'Hint', alt: true, small: true, disabled: st.hint, on: function () { st.hint = true; render(); } }, { label: 'Check', on: check }]);
     }
     return { mount: function (b, c) { body = b; ctx = c; newItem(); }, unmount: function () { body = ctx = st = null; } };
+  })();
+
+  /* ======================= SORT IT! ======================= */
+  // One word at a time: tap its group. The phone says right or wrong; the round shows every word in its group.
+  P.games.sortit = (function () {
+    var body, ctx, st, deck = WU.kit.deck(), E = function () { return WU.engines.sortit; };
+    function pool() { return WU.list('sortit', 'sets', ctx.level).filter(E().ok); }
+    function newSet() { var s = deck(pool()); if (!s) { ctx.empty(); return; } st = { s: s, words: E().round(s, +ctx.S.perRound || 8), i: 0, pick: null, done: [] }; render(); }
+    function render() {
+      var S = ctx.S, s = st.s, n = st.words.length, h = '';
+      h += '<div class="prow">' + (s.unit && S.unitShow ? '<span class="ptag" style="background:#ff4fc3">' + esc(s.unit) + '</span>' : '') +
+        '<span class="ptag" style="background:#0d0d0d;color:#ffe600">' + Math.min(st.i + 1, n) + ' / ' + n + '</span></div>';
+      if (st.i < n) {
+        var w = st.words[st.i];
+        h += '<p class="pnote big">' + esc(S.task || 'Left or right?') + '</p><div class="pcard2 lit" style="font-size:28px;font-weight:800">' + esc(w.w) + '</div>';
+        if (st.pick) h += '<div class="pbanner ' + (st.pick === w.side ? 'ok' : 'no') + '">' + (st.pick === w.side ? 'Right! ' : 'Not quite: ') + esc(w.side === 'L' ? s.left : s.right) + '</div>';
+      } else {
+        h += '<p class="pnote big">' + esc(S.done || 'All sorted!') + '</p>';
+        [['L', s.left], ['R', s.right]].forEach(function (g) {
+          h += '<div class="pcard2" style="text-align:left"><b>' + esc(g[1]) + '</b><br>' + st.words.filter(function (x) { return x.side === g[0]; }).map(function (x) { return esc(x.w); }).join(' · ') + '</div>';
+        });
+      }
+      body.innerHTML = h;
+      if (st.i >= n) { ctx.actions([{ label: 'Next set', on: newSet }]); return; }
+      if (st.pick) { ctx.actions([{ label: 'Next', on: function () { st.i++; st.pick = null; render(); } }]); return; }
+      ctx.actions([['L', '◀ ' + s.left], ['R', s.right + ' ▶']].map(function (o) {
+        return { label: o[1], small: true, on: function () { st.pick = o[0]; var ok = o[0] === st.words[st.i].side; ctx.score(ok); if (ok) WU.sound.ding(); else WU.sound.beep(300); render(); } };
+      }));
+    }
+    return { mount: function (b, c) { body = b; ctx = c; newSet(); }, unmount: function () { body = ctx = st = null; } };
+  })();
+
+  /* ======================= MATCH UP ======================= */
+  // For each beginning, tap its ending (A-E). Right = a point; wrong = the phone shows the right one.
+  P.games.matchup = (function () {
+    var body, ctx, st, deck = WU.kit.deck(), E = function () { return WU.engines.matchup; }, LET = 'ABCDE';
+    function pool() { return WU.list('matchup', 'sets', ctx.level).filter(E().ok); }
+    function newSet() { var s = deck(pool()); if (!s) { ctx.empty(); return; } var ps = E().pairsOf(s); st = { s: s, ps: ps, perm: E().mix(ps.length), i: 0, pick: null }; render(); }
+    function render() {
+      var S = ctx.S, s = st.s, ps = st.ps, n = ps.length, h = '';
+      h += '<div class="prow">' + (s.unit && S.unitShow ? '<span class="ptag" style="background:#ffe600">' + esc(s.unit) + '</span>' : '') +
+        '<span class="ptag" style="background:#0d0d0d;color:#ffe600">' + Math.min(st.i + 1, n) + ' / ' + n + '</span></div>';
+      if (s.title) h += '<div class="pbig">' + esc(s.title) + '</div>';
+      if (st.i < n) {
+        h += '<div class="pcard2 lit" style="font-size:22px;font-weight:800;text-align:left">' + (st.i + 1) + '. ' + esc(ps[st.i].b) + ' ...</div><div class="mup-list">';
+        st.perm.forEach(function (pi, r) {
+          var cls = st.pick != null ? (pi === st.i ? ' right' : r === st.pick ? ' wrong' : ' dim') : '';
+          h += '<button class="mup-e' + cls + '" data-r="' + r + '"' + (st.pick != null ? ' disabled' : '') + '><b>' + LET.charAt(r) + '</b><span>' + esc(ps[pi].e) + '</span></button>';
+        });
+        h += '</div>';
+      } else {
+        h += '<p class="pnote big">' + esc(S.done || 'Check your answers!') + '</p>' + ps.map(function (p, i) { return '<div class="pcard2" style="text-align:left;font-size:18px"><b>' + (i + 1) + LET.charAt(st.perm.indexOf(i)) + '</b> ' + esc(p.b + ' ' + p.e) + '</div>'; }).join('');
+      }
+      body.innerHTML = h;
+      body.querySelectorAll('.mup-e[data-r]').forEach(function (b) {
+        b.onclick = function () { if (st.pick != null) return; st.pick = +b.getAttribute('data-r'); var ok = st.perm[st.pick] === st.i; ctx.score(ok); if (ok) WU.sound.ding(); else WU.sound.beep(300); render(); };
+      });
+      if (st.i >= n) ctx.actions([{ label: 'Next set', on: newSet }]);
+      else ctx.actions(st.pick != null ? [{ label: st.i < n - 1 ? 'Next' : 'See all', on: function () { st.i++; st.pick = null; render(); } }] : []);
+    }
+    return { mount: function (b, c) { body = b; ctx = c; newSet(); }, unmount: function () { body = ctx = st = null; } };
   })();
 })();

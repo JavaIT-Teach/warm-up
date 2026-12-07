@@ -34,6 +34,8 @@
     quickread: 'Read the text before it vanishes. Then true or false?',
     oddone: 'Four words. Tap the one that does not belong.',
     qmaker: 'Here is the answer. Type the question.',
+    sortit: 'Left or right? Put every word in its group.',
+    matchup: 'Match each beginning with its ending.',
     sentence: 'Tap the words in the right order. Then the twist.',
     partners: 'One word. Type as many partners as you can before time runs out.',
     elias: 'With friends: pass the phone. One explains, the team guesses.',

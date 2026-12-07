@@ -63,6 +63,10 @@ WU.content.games = [
     unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['1', '2', '3', '4', 'WHY?'] },
   { id: 'qmaker', skills: ['writing', 'grammar'], name: 'Question Maker', hook: 'Here is the answer. Write the question!', trains: 'Writing questions · question words · helping verbs', color: '#00e5c7', added: '2026-12-07',
     unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['ANSWER', 'QUESTION?', 'WHEN DID...?'] },
+  { id: 'sortit', skills: ['vocab', 'grammar'], name: 'Sort It!', hook: 'Left or right? Point fast and put every word in its group.', trains: 'Word groups · grammar forms · quick decisions', color: '#ff4fc3', added: '2026-12-07',
+    unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['◀ LEFT', 'RIGHT ▶', 'POINT!'] },
+  { id: 'matchup', skills: ['reading'], name: 'Match Up', hook: 'Five beginnings, five endings. Match the halves!', trains: 'Reading for meaning · grammar in context', color: '#ffe600', added: '2026-12-07',
+    unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['1 ...', '... C', '1C 2A'] },
   /* ---------- Grammar games: one grammar point each (in the Grammar menu) ---------- */
   { id: 'articles', skills: ['grammar'], grammar: true, name: 'Article Showdown', hook: '3, 2, 1... fingers up: a, an, the or nothing?', trains: 'Articles: a / an / the / no article', color: '#c6ff00' },
   { id: 'flash', skills: ['grammar'], grammar: true, name: 'Flash Room', hook: "Look fast. It's gone. What was there?", trains: 'There is / There are · was / were', color: '#00e5c7', levels: [0, 3] },

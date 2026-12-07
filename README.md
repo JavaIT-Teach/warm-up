@@ -239,6 +239,12 @@ Edit mode: the four words, which one is odd, the reason. On phones: tap the odd 
 **Question Maker** (Writing + Grammar · Elementary to Intermediate). The board shows an answer with one part marked: "I got my new computer **last weekend**." Everyone writes the question on paper before the time bar runs out ("When did you get your new computer?"). **H** shows the first word as a hint. **Space** shows the model question and picks a student to read theirs; the checklist reminds them: question word, helping verb, question mark. **N** other answer, **P** other student.
 Edit mode: the answer (put [brackets] round the marked part), the question (other right questions after " | "), the grammar tag. On phones: type the question; the phone accepts every right version (short forms like what's / what is both count).
 
+**Sort It!** (Vocabulary + Grammar · Elementary to Intermediate). Two groups, one on each side of the board (FOOD / DRINK, -ed / -ing, ACTIVE / PASSIVE, NATURAL / ARTIFICIAL...). A word from your last units appears in the middle; a short bar runs, then 3, 2, 1... everyone points LEFT or RIGHT. **Space** (or the end of the bar) sends the word to its group; **Space** again = next word. 8 words a round. **N** other set.
+Edit mode: the two group names and their words (comma between). On phones: tap the group for each word.
+
+**Match Up** (Reading · Elementary to Intermediate). Five sentence beginnings (1-5) and their endings mixed up (A-E), from your last units. Pairs write the matches on paper (1C 2A ...) while the time bar runs. **Space**: the endings glide next to their beginnings one by one; at the end the answer (1C 2A ...) and a picked student reads the sentences. **A** all at once, **N** other set, **P** other student.
+Edit mode: title, unit, up to 5 beginnings and endings (each ending must fit only one beginning). On phones: tap the ending for each beginning.
+
 **Teams:** turn them on in Settings. Keys **1–4** add a point, **Shift + 1–4** remove one, **S** shows or hides the board. The small board shows colours and scores; **+** on the board shows the team names.
 
 ## Teacher screen (your laptop)
