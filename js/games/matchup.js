@@ -98,6 +98,7 @@
     });
     box.querySelectorAll('.mut').forEach(function (el) { kit.fit(el, Math.min(40, rowH - 44), 20); });
     if (ph === 'read') bar.redraw(box);
+    kit.tap(box.querySelectorAll('.mub, .mue'), function () { keyAction('SPACE'); });
     renderHints();
   }
   function renderHints() {
@@ -106,6 +107,7 @@
     else if (ph === 'match') hs = [['SPACE', 'next match'], ['A', 'all matches'], ['N', 'other set'], ['Esc', 'home']];
     else hs = [['SPACE', 'next set'], ['P', 'other student'], ['Esc', 'home']];
     kit.hints(sh.root, hs.concat(sc), keyAction);
+    kit.go(box, hs[0][1], function () { keyAction('SPACE'); });
   }
 
   /* ---------- flow ---------- */

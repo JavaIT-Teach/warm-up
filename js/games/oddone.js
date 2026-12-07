@@ -74,6 +74,7 @@
     box.querySelectorAll('.ooword').forEach(function (el) { kit.fit(el, 86, 30); });
     kit.fit(box.querySelector('.oowt'), 44, 24);
     if (ph === 'think') bar.redraw(box);
+    kit.tap(box.querySelectorAll('.oocard, .oobottom'), function () { keyAction('SPACE'); });
     renderHints();
   }
   function renderHints() {
@@ -82,6 +83,7 @@
     else if (ph === 'show') hs = [['SPACE', 'show the answer'], ['N', 'other set'], ['Esc', 'home']];
     else hs = [['SPACE', 'next set'], ['P', 'pick a student'], ['Esc', 'home']];
     kit.hints(sh.root, hs.concat(sc), keyAction);
+    kit.go(box, hs[0][1], function () { keyAction('SPACE'); });
   }
 
   /* ---------- flow ---------- */

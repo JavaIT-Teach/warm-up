@@ -48,6 +48,13 @@ Every game entry needs `skills: [...]` (one or more skill ids). Optional: `added
 Weekly games built from the lesson plans follow every rule in this file: content in `content/<id>.js`, view in `js/games/<id>.js`,
 both added to `index.html`, entry in `content/games.js`, all content editable, a default at every level.
 
+## Touch screens (every new game)
+The board is often a touch screen. Every new game must be playable by tapping alone, without a keyboard: call
+`kit.go(box, label, fn)` after each render (a big GO button, bottom right, doing what Space does; label = the Space hint),
+make the main cards tappable with `kit.tap(elements, fn)`, and keep every key in `kit.hints` (the hint chips are tap buttons).
+Taps do nothing in Edit mode. Test it with Playwright `hasTouch: true` and `locator.tap()`: open the game from its skill menu,
+play a full round, use N and Esc, all by tapping.
+
 ## Occasion themes and groups
 `content/themes.js` lists the occasions (date, which week, colours, decorations, theme words); `js/themes.js` decides which one
 is live and whether it is ON (a group's first lesson in the occasion week; T toggles it for today). `content/groups.js` is the

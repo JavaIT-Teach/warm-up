@@ -120,6 +120,8 @@
     kit.fit(box.querySelector('.qrst'), 72, 32);
     kit.fit(box.querySelector('.qrproof'), 38, 22);
     if (ph === 'read') bar.redraw(box);
+    kit.tap(box.querySelectorAll('.qrpage, .qrst, .qrans, .qrres'), function () { keyAction('SPACE'); });
+    kit.tap(box.querySelectorAll('.qrside'), function () { keyAction('L'); });
     renderHints();
   }
   function renderHints() {
@@ -128,6 +130,7 @@
     else if (ph === 'q') hs = [['SPACE', !st.rev ? 'answer' : st.k >= n - 1 ? 'text back' : 'next statement'], ['L', st.look ? 'hide the text' : 'look again'], ['N', 'other text'], ['Esc', 'home']];
     else hs = [['SPACE', 'next text'], ['P', 'other student'], ['Esc', 'home']];
     kit.hints(sh.root, hs.concat(sc), keyAction);
+    kit.go(box, hs[0][1], function () { keyAction('SPACE'); });
   }
 
   /* ---------- flow ---------- */

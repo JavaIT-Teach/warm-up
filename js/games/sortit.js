@@ -82,6 +82,7 @@
     box.querySelector('.layer').innerHTML = h;
     kit.fit(box.querySelector('.socard'), 84, 30);
     if (!done && !st.placed) bar.redraw(box);
+    kit.tap(box.querySelectorAll('.socard, .sodone, .sobin'), function () { keyAction('SPACE'); });
     renderHints();
   }
   function renderHints() {
@@ -89,6 +90,7 @@
     if (done) hs = [['SPACE', 'next set'], ['N', 'other set'], ['Esc', 'home']];
     else hs = [['SPACE', st.placed ? 'next word' : 'send it'], ['N', 'other set'], ['Esc', 'home']];
     kit.hints(sh.root, hs.concat(sc), keyAction);
+    kit.go(box, hs[0][1], function () { keyAction('SPACE'); });
   }
 
   /* ---------- flow ---------- */

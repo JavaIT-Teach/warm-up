@@ -1800,3 +1800,14 @@ body.editing .home .tile .fit { transform: rotate(-1.5deg); }
 .mug .muans { padding: 4px 22px; background: var(--yellow); border: 5px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); font-family: var(--display); font-size: 48px; white-space: nowrap; }
 .mug .mudone { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; }
 .mug .mudone .gwho { font-size: 34px; }
+
+/* Touch screens (weekly games): a big GO button bottom right + bigger tappable key buttons */
+.gg .gotap { position: absolute; right: 48px; bottom: 18px; z-index: 5; min-width: 300px; max-width: 520px; height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 0 14px 0 26px; background: var(--ink); color: #fff; border: 4px solid var(--ink); box-shadow: 6px 6px 0 var(--blue); font: inherit; font-size: 28px; font-weight: 800; cursor: pointer; touch-action: manipulation; }
+.gg .gotap span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gg .gotap b { flex: none; width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: var(--lime); color: var(--ink); font-size: 30px; }
+.gg .gotap:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--blue); }
+.qrg .hints, .oog .hints, .qmg .hints, .sog .hints, .mug .hints { right: 600px; gap: 12px; }
+.qrg .hint, .oog .hint, .qmg .hint, .sog .hint, .mug .hint { padding: 4px 12px 4px 4px; min-height: 60px; background: #fff; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); cursor: pointer; touch-action: manipulation; }
+.qrg .hint:active, .oog .hint:active, .qmg .hint:active, .sog .hint:active, .mug .hint:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.qrg .hint .k, .oog .hint .k, .qmg .hint .k, .sog .hint .k, .mug .hint .k { height: 48px; }
+.tapme { cursor: pointer; touch-action: manipulation; }

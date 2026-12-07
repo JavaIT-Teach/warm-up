@@ -23,6 +23,22 @@
     el.innerHTML = list.map(function (x) { return '<div class="hint" data-k="' + x[0] + '"><span class="k">' + x[0] + '</span><span class="l">' + x[1] + '</span></div>'; }).join('');
     el.querySelectorAll('.hint').forEach(function (b) { b.onclick = function () { onPress(b.getAttribute('data-k')); }; });
   };
+  // Touch screens: a big GO button (bottom right) that does what Space does now. label = the Space hint text.
+  // Call it after every render (it lives outside .layer). Taps do nothing in Edit mode.
+  kit.go = function (box, label, fn) {
+    if (!box) return;
+    var b = box.querySelector(':scope > .gotap');
+    if (!b) { b = document.createElement('button'); b.className = 'gotap'; b.setAttribute('data-ctrl', ''); b.type = 'button'; box.appendChild(b); }
+    b.innerHTML = '<span>' + WU.esc(label || 'next') + '</span><b>▶</b>';
+    b.onclick = function (e) { e.stopPropagation(); if (!WU.editing) fn(); };
+  };
+  // Touch screens: tapping these elements does fn (not in Edit mode, where a tap opens the editor).
+  kit.tap = function (els, fn) {
+    Array.prototype.forEach.call(els || [], function (el) {
+      el.classList.add('tapme');
+      el.addEventListener('click', function (e) { if (WU.editing) return; e.stopPropagation(); fn(el, e); });
+    });
+  };
   // A sentence frame box: "I like ___." with drawn gaps. attr = data-edit attribute string.
   kit.frame = function (f, attr, cls) {
     if (!f) return '';

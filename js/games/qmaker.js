@@ -73,6 +73,7 @@
     kit.fit(box.querySelector('.qmat'), 76, 34);
     kit.fit(box.querySelector('.qmqt'), 76, 34);
     if (ph === 'write') bar.redraw(box);
+    kit.tap(box.querySelectorAll('.qmans, .qmq'), function () { keyAction('SPACE'); });
     renderHints();
   }
   function renderHints() {
@@ -80,6 +81,7 @@
     if (ph === 'write') hs = [['SPACE', 'show the question'], ['H', st.hint ? 'hide the hint' : 'first word'], ['N', 'other answer'], ['Esc', 'home']];
     else hs = [['SPACE', 'next answer'], ['P', 'other student'], ['Esc', 'home']];
     kit.hints(sh.root, hs.concat(sc), keyAction);
+    kit.go(box, hs[0][1], function () { keyAction('SPACE'); });
   }
 
   /* ---------- flow ---------- */
