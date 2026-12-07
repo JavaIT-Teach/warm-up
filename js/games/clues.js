@@ -99,7 +99,7 @@
     var sc = WU.state.teams ? [['S', 'scores']] : [], hs, n = cluesOf(card()).length;
     if (st.phase === 'clue') hs = [['SPACE', st.k >= n ? 'show the answer' : 'next clue'], ['ENTER', 'guessed!'], ['X', 'wrong guess'], ['N', 'other word'], ['Esc', 'home']];
     else hs = [['SPACE', 'next word'], ['N', 'other word'], ['Esc', 'home']];
-    if (WU.state.teams && st.phase === 'clue') hs.splice(2, 0, ['1-4', 'team guessed']);
+    if (WU.state.teams && st.phase === 'clue') hs.splice(2, 0, ['1-' + WU.state.teams, 'team guessed']);
     kit.hints(sh.root, hs.concat(sc), keyAction);
   }
 

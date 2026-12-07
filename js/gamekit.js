@@ -17,11 +17,32 @@
       '<div class="ibtn" data-act="help">' + WU.icons.help + '</div></div>';
   };
   // Key hints at the bottom (controls). list: [[key, label], ...]; onPress(key) for touch.
+  // Every hint is a button. Composite hints ("1-4", "1 / 2", "UP / DOWN", "H / D / R", "↑↓") become one button per key,
+  // so a mouse can do everything the keyboard does: digits and arrows go through the real key handler (WU.pressKey).
+  var ARROWS = { '↑': 'UP', '↓': 'DOWN', '←': 'LEFT', '→': 'RIGHT' };
+  function hintParts(k) {
+    var m = /^(Shift \+ )?(\d)\s*-\s*(\d)$/.exec(k), out = [], i;
+    if (m) { for (i = +m[2]; i <= +m[3]; i++) out.push({ k: String(i), shift: !!m[1] }); return out; }
+    if (/^[↑↓←→](\s*[↑↓←→])+$/.test(k)) return k.replace(/\s/g, '').split('').map(function (c) { return { k: c }; });
+    if (/ \/ /.test(k) && !/[a-z]/.test(k)) return k.split(/\s*\/\s*/).map(function (p) { return { k: p }; });
+    return null;
+  }
+  function pressPart(p, onPress) {
+    if (/^\d$/.test(p.k)) WU.pressKey({ key: p.k, code: 'Digit' + p.k, shift: p.shift });
+    else if (ARROWS[p.k] || p.k === 'UP' || p.k === 'DOWN' || p.k === 'LEFT' || p.k === 'RIGHT') WU.pressKey({ key: 'Arrow' + (ARROWS[p.k] || p.k).charAt(0) + (ARROWS[p.k] || p.k).slice(1).toLowerCase() });
+    else onPress(p.k);
+  }
   kit.hints = function (root, list, onPress) {
     var el = root.querySelector('.hints'); if (!el) return;
     el.setAttribute('data-ctrl', '');
-    el.innerHTML = list.map(function (x) { return '<div class="hint" data-k="' + x[0] + '"><span class="k">' + x[0] + '</span><span class="l">' + x[1] + '</span></div>'; }).join('');
-    el.querySelectorAll('.hint').forEach(function (b) { b.onclick = function () { onPress(b.getAttribute('data-k')); }; });
+    var acts = [];
+    var one = function (k, l, act, cls) { acts.push(act); return '<div class="hint' + (cls || '') + '" data-k="' + k + '" data-hi="' + (acts.length - 1) + '"><span class="k">' + k + '</span><span class="l">' + l + '</span></div>'; };
+    el.innerHTML = list.map(function (x) {
+      var ps = hintParts(x[0]);
+      if (!ps) return one(x[0], x[1], function () { onPress(x[0]); });
+      return '<div class="hgrp">' + ps.map(function (p, i) { return one(p.k, x[1], function () { pressPart(p, onPress); }, i < ps.length - 1 ? ' nl' : ''); }).join('') + '</div>';
+    }).join('');
+    el.querySelectorAll('.hint').forEach(function (b) { b.onclick = acts[+b.getAttribute('data-hi')]; });
   };
   // A sentence frame box: "I like ___." with drawn gaps. attr = data-edit attribute string.
   kit.frame = function (f, attr, cls) {

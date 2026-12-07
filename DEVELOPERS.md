@@ -26,6 +26,13 @@ Use `WU.kit` so every game looks and behaves the same:
 `kit.deck` (no repeats until the list is used up; items from `WU.list` rotate per group across lessons and are logged in `WU.shown`, so always pick content through a deck, not `WU.pick`; several different items at once: `kit.drawN(deck, list, n)`; `js/sync.js` syncs the log to `data/shown.json` on the branch `warm-up-data`, merged with `WU.shown.merge`), `kit.student` (a random student, avoiding some names), `kit.normWord` (word + a / an from the picture library).
 Every field listed in a screen record needs a default at every level; the automated check fails otherwise.
 
+## Mouse first
+Everything must work with clicks alone. Show every action in `kit.hints` (never draw your own hint bar): each hint is a button,
+and composite keys (`'1-4'`, `'1 / 2'`, `'UP / DOWN'`, `'H / D / R'`, `'↑↓'`) become one button per key; digits and arrows go through
+the real key handler (`WU.pressKey`), so `onKey` must handle them. A click on an empty part of a game screen presses the SPACE hint
+(`WU.onScreenClick` in `js/core.js`): it ignores anything with its own `onclick`, `cursor: pointer`, `[data-b]`, `[data-h]`, `[data-ctrl]`, the timer and the scoreboard.
+A game whose Space must not fire on a stray click sets `screenClick: false` on its view.
+
 ## Teacher screen (`js/teacher.js`)
 Opened with V on the board: `index.html?teacher` in a second window. The board runs the game; the teacher window only draws
 what the board sends and sends key presses back (postMessage between the two windows, BroadcastChannel as a backup).

@@ -39,6 +39,7 @@ Speaking games for the first 5–10 minutes of an English lesson. One screen at 
 - The grammar games are in the **Grammar** menu (press **G**).
 - Some games are made for some levels only. At other levels their card is **grey** with a label ("From Pre-Intermediate") and does not open. Change the level and it opens.
 - Every game works with the keyboard alone. Press **?** in any game to see its keys.
+- **Every game also works with the mouse alone.** Click any empty part of the game screen = **Space** (the next step), whenever Space is in the key strip at the bottom. Every key in that strip is a button: click it. Grouped keys are separate buttons (**1 2 3 4** for teams, **UP DOWN**, **H D R**, **Y N**). Tiles, lines, cards, the timer ring and the scoreboard (+ / −) are clickable as before. Edit mode switches screen clicks off. Only typing (Name Wall names, optional words in Word Chain) needs the keyboard.
 - Nothing needs to be set up. With no class list, the picker uses "Student 1, 2, 3...".
 
 ## How to play each game

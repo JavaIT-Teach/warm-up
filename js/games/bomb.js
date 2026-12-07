@@ -311,9 +311,7 @@
       : ph === 'boomed' ? [['SPACE', 'spin the wheel'], ['R', 'reset'], ['Esc', 'home']].concat(sc)
       : ph === 'spinning' ? [['R', 'reset'], ['Esc', 'home']]
       : [['SPACE', 'next round']].concat(res && res.timer ? [['T', 'timer']] : [], [['R', 'reset'], ['Esc', 'home']], sc);
-    var el = root.querySelector('.hints'); el.setAttribute('data-ctrl', '');
-    el.innerHTML = hs.map(function (x) { return '<div class="hint" data-k="' + x[0] + '"><span class="k">' + x[0] + '</span><span class="l">' + x[1] + '</span></div>'; }).join('');
-    el.querySelectorAll('.hint').forEach(function (b) { b.onclick = function () { keyAction(b.getAttribute('data-k')); }; });
+    WU.kit.hints(root, hs, keyAction);
   }
 
   /* ---------- flow ---------- */

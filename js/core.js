@@ -203,7 +203,7 @@
     if (ov.el.parentNode) ov.el.parentNode.removeChild(ov.el);
   };
 
-  var GLOBAL_KEYS = [['V', 'teacher screen (for your laptop)'], ['E', 'edit mode (teacher)'], ['Tab + Enter', 'choose a button'], ['Esc', 'home / close'], ['M', 'mute'], ['F', 'fullscreen'], ['?', 'this help']];
+  var GLOBAL_KEYS = [['Click', 'click any empty part of the screen = SPACE; every key below the game is a button too'], ['V', 'teacher screen (for your laptop)'], ['E', 'edit mode (teacher)'], ['Tab + Enter', 'choose a button'], ['Esc', 'home / close'], ['M', 'mute'], ['F', 'fullscreen'], ['?', 'this help']];
   WU.showHelp = function () {
     var v = WU.current && WU.views[WU.current];
     var keys = (v && v.help ? v.help() : []).concat(GLOBAL_KEYS);
@@ -307,6 +307,31 @@
     else if ((k === 'v' || k === 'V') && WU.teacher && !e.forwarded) WU.teacher.open();
   };
 
+  // A key pressed by a click (hint buttons for digits and arrows): goes through the same path as the real key.
+  WU.pressKey = function (k) {
+    WU.onKeyDown({ key: k.key, code: k.code || '', shiftKey: !!k.shift, ctrlKey: false, metaKey: false, altKey: false,
+      target: document.body, preventDefault: function () {}, stopPropagation: function () {} });
+  };
+
+  /* ---------- mouse first: a click on an empty part of a game screen = the SPACE hint ----------
+     Only when the game shows a SPACE hint right now, and never on something that has its own click
+     (buttons, tiles, the timer, the scoreboard, the top bar, the hints) or in Edit mode. A game can opt out with screenClick: false. */
+  var lastScreenClick = 0;
+  var OWN_CLICK = 'input,textarea,select,button,a,label,[contenteditable],.gh,.hints,.sb,.wut,[data-b],[data-h],[data-act],[data-ctrl]';
+  WU.onScreenClick = function (e) {
+    if (e.button !== 0 || WU.editing || WU.overlay || WU.current === 'home') return;
+    var v = WU.views[WU.current], screen = document.getElementById('screen');
+    if (!v || v.screenClick === false || !screen.contains(e.target)) return;
+    for (var n = e.target; n && n !== screen; n = n.parentNode) {
+      if (n.onclick || (n.matches && n.matches(OWN_CLICK))) return;
+      if (n.nodeType === 1 && getComputedStyle(n).cursor === 'pointer') return;
+    }
+    var sel = window.getSelection ? String(window.getSelection()) : ''; if (sel) return;
+    var now = Date.now(); if (now - lastScreenClick < 400) return; lastScreenClick = now;
+    var h = screen.querySelector('.hints .hint[data-k="SPACE"]');
+    if (h && h.onclick) h.onclick();
+  };
+
   /* ---------- boot ---------- */
   WU.boot = function () {
     WU.loadState();
@@ -315,6 +340,7 @@
     WU.fit();
     window.addEventListener('resize', WU.fit);
     document.addEventListener('keydown', WU.onKeyDown);
+    document.getElementById('stage').addEventListener('click', WU.onScreenClick);
     // Browsers only allow audio after a user gesture.
     document.addEventListener('pointerdown', function () { WU.sound.unlock(); }, { once: true });
     document.addEventListener('keydown', function () { WU.sound.unlock(); }, { once: true });

@@ -95,7 +95,8 @@
   /* ---------- teacher window ---------- */
   var ICON_KEYS = {
     SPACE: { key: ' ', code: 'Space' }, ENTER: { key: 'Enter', code: 'Enter' }, Esc: { key: 'Escape', code: 'Escape' },
-    LEFT: { key: 'ArrowLeft' }, RIGHT: { key: 'ArrowRight' }, UP: { key: 'ArrowUp' }, DOWN: { key: 'ArrowDown' }
+    LEFT: { key: 'ArrowLeft' }, RIGHT: { key: 'ArrowRight' }, UP: { key: 'ArrowUp' }, DOWN: { key: 'ArrowDown' },
+    '←': { key: 'ArrowLeft' }, '→': { key: 'ArrowRight' }, '↑': { key: 'ArrowUp' }, '↓': { key: 'ArrowDown' }
   };
   function keyFor(label) {
     if (ICON_KEYS[label]) return ICON_KEYS[label];
