@@ -1,6 +1,8 @@
 /* Warm Up: the games on the home screen (the first nine in a 3 x 3 grid, the rest in rows below).
    first: true = highlighted in "First lesson" mode (good with strangers). sticker = a label always shown on the card.
    trains: what the game practises (a small note on its card).
+   hidden: true = not in any menu (home, phone, teacher screen); the game, its lists and direct links still work
+     (Article Showdown, Pin It! and Now or Always? are played through Grammar Gym, which uses their lists).
    grammar: true = in the GRAMMAR GAMES section (numbered G1, G2...; key G then the number, G then 0 = G10).
    levels: [from, to] = level numbers the game is made for (0 = Beginner ... 6 = IELTS 3). Outside them the card is grey and does not open.
    skills: which skill menus the game appears in (ids from WU.SKILLS below). Every game needs at least one.
@@ -68,16 +70,16 @@ WU.content.games = [
   { id: 'matchup', skills: ['reading'], name: 'Match Up', hook: 'Five beginnings, five endings. Match the halves!', trains: 'Reading for meaning · grammar in context', color: '#ffe600', added: '2026-12-07',
     unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['1 ...', '... C', '1C 2A'] },
   /* ---------- Grammar games: one grammar point each (in the Grammar menu) ---------- */
-  { id: 'articles', skills: ['grammar'], grammar: true, name: 'Article Showdown', hook: '3, 2, 1... fingers up: a, an, the or nothing?', trains: 'Articles: a / an / the / no article', color: '#c6ff00' },
+  { id: 'articles', skills: ['grammar'], grammar: true, hidden: true, name: 'Article Showdown', hook: '3, 2, 1... fingers up: a, an, the or nothing?', trains: 'Articles: a / an / the / no article', color: '#c6ff00' },
   { id: 'flash', skills: ['grammar'], grammar: true, name: 'Flash Room', hook: "Look fast. It's gone. What was there?", trains: 'There is / There are · was / were', color: '#00e5c7', levels: [0, 3] },
   { id: 'nearfar', skills: ['grammar'], grammar: true, name: 'Near & Far', hook: 'Close or far? One or many? Say it right.', trains: 'this / that / these / those', color: '#ffe600', levels: [0, 2] },
   { id: 'where', skills: ['grammar'], grammar: true, name: 'Hide & Seek Cat', hook: 'The cat moves. Where is it now?', trains: 'Prepositions of place & movement', color: '#ff4fc3', levels: [0, 3] },
   { id: 'volcano', skills: ['grammar'], grammar: true, name: 'Verb Volcano', hook: 'Say the forms before it erupts!', trains: 'Irregular verbs: past simple · past participle', color: '#ff5a1f', levels: [1, 6] },
   { id: 'timemachine', skills: ['grammar'], grammar: true, name: 'Time Machine', hook: 'Who? Do what? When? Build the sentence.', trains: 'Tenses, one family at a time', color: '#3d6bff' },
   { id: 'domino', skills: ['grammar'], grammar: true, name: 'Domino Effect', hook: 'Every result starts the next "If..."', trains: 'Conditionals: 1st, 2nd, 3rd, mixed (by level)', color: '#c6ff00', levels: [2, 6] },
-  { id: 'pinit', skills: ['grammar'], grammar: true, name: 'Pin It!', hook: 'At, on or in? 3, 2, 1... fingers up!', trains: 'Prepositions of time & place: at / on / in', color: '#33c24d', levels: [0, 3] },
+  { id: 'pinit', skills: ['grammar'], grammar: true, hidden: true, name: 'Pin It!', hook: 'At, on or in? 3, 2, 1... fingers up!', trains: 'Prepositions of time & place: at / on / in', color: '#33c24d', levels: [0, 3] },
   { id: 'sticky', skills: ['grammar'], grammar: true, name: 'Sticky Words', hook: 'Team race: the right preposition, fast!', trains: 'Dependent prepositions · fixed phrases', color: '#ffe600', levels: [3, 6] },
   { id: 'phrasal', skills: ['grammar'], grammar: true, name: 'Phrasal Roulette', hook: 'Spin a phrasal verb. Explain it. Use it.', trains: 'Phrasal verbs: meaning and use', color: '#ff5a1f', levels: [2, 6] },
-  { id: 'nowing', skills: ['grammar'], grammar: true, name: 'Now or Always?', hook: 'Happening now or every day? Show me!', trains: 'Present continuous vs simple · -ing traps', color: '#ff4fc3', levels: [0, 2], added: '2026-12-11' },
+  { id: 'nowing', skills: ['grammar'], grammar: true, hidden: true, name: 'Now or Always?', hook: 'Happening now or every day? Show me!', trains: 'Present continuous vs simple · -ing traps', color: '#ff4fc3', levels: [0, 2], added: '2026-12-11' },
   { id: 'ggym', skills: ['grammar'], grammar: true, name: 'Grammar Gym', hook: 'Pick the grammar. Then 3, 2, 1... fingers up!', trains: 'Every small grammar point in one game: you choose', color: '#3d6bff', added: '2026-12-11' }
 ];

@@ -9,7 +9,7 @@
   var P = WU.phone = { games: {} };
   // Elias is the one group game: pass the phone (2+ players).
   // Every board game has a phone screen: the menu follows the board's order (content/games.js).
-  P.order = function () { return (WU.content.games || []).map(function (g) { return g.id; }).filter(function (id) { return P.games[id]; }); };
+  P.order = function () { return (WU.content.games || []).filter(function (g) { return !g.hidden; }).map(function (g) { return g.id; }).filter(function (id) { return P.games[id]; }); };
   // What the student does on the phone (the board text says what the class does).
   P.HOW = {
     articles: 'a, an, the or nothing? Tap the right one.',

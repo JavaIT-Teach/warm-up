@@ -140,7 +140,7 @@
   function skillOf(id) { return (WU.SKILLS || []).filter(function (k) { return k.id === id; })[0]; }
   // The games in a skill menu: new ones first (newest first), then the rest in list order. 'new' = every new game.
   function catGames(c) {
-    var all = WU.content.games, list = c === 'new' ? all.filter(isNew) : all.filter(function (g) { return (g.skills || []).indexOf(c) >= 0; });
+    var all = WU.content.games.filter(function (g) { return !g.hidden; }), list = c === 'new' ? all.filter(isNew) : all.filter(function (g) { return (g.skills || []).indexOf(c) >= 0; });
     var fresh = list.filter(isNew).sort(function (x, y) { return Date.parse(y.added) - Date.parse(x.added); });
     return fresh.concat(list.filter(function (g) { return !isNew(g); }));
   }
