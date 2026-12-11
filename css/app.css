@@ -1806,8 +1806,28 @@ body.editing .home .tile .fit { transform: rotate(-1.5deg); }
 .gg .gotap span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .gg .gotap b { flex: none; width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: var(--lime); color: var(--ink); font-size: 30px; }
 .gg .gotap:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--blue); }
-.qrg .hints, .oog .hints, .qmg .hints, .sog .hints, .mug .hints { right: 600px; gap: 12px; }
-.qrg .hint, .oog .hint, .qmg .hint, .sog .hint, .mug .hint { padding: 4px 12px 4px 4px; min-height: 60px; background: #fff; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); cursor: pointer; touch-action: manipulation; }
-.qrg .hint:active, .oog .hint:active, .qmg .hint:active, .sog .hint:active, .mug .hint:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
-.qrg .hint .k, .oog .hint .k, .qmg .hint .k, .sog .hint .k, .mug .hint .k { height: 48px; }
+.qrg .hints, .oog .hints, .qmg .hints, .sog .hints, .mug .hints, .nwg .hints { right: 600px; gap: 12px; }
+.qrg .hint, .oog .hint, .qmg .hint, .sog .hint, .mug .hint, .nwg .hint { padding: 4px 12px 4px 4px; min-height: 60px; background: #fff; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); cursor: pointer; touch-action: manipulation; }
+.qrg .hint:active, .oog .hint:active, .qmg .hint:active, .sog .hint:active, .mug .hint:active, .nwg .hint:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.qrg .hint .k, .oog .hint .k, .qmg .hint .k, .sog .hint .k, .mug .hint .k, .nwg .hint .k { height: 48px; }
 .tapme { cursor: pointer; touch-action: manipulation; }
+/* G11 Now or Always? (reuses the Article Showdown layout: .arg) */
+.nwg .nwmode { background: #ff4fc3; color: var(--ink); border: 4px solid var(--ink); cursor: pointer; }
+.nwg .nwverb { margin-right: 10px; color: var(--blue); font-size: .62em; }
+.nwg mark.nwclue { background: var(--yellow); color: inherit; padding: 0 6px; box-shadow: inset 0 -8px 0 #ff4fc3; }
+.nwg .arcards { gap: 40px; }
+.nwg .arcard { height: 300px; }
+.nwg .arbottom { top: 565px; gap: 16px; }
+.nwg .arc { flex: 0 1 600px; grid-template-columns: 96px 1fr; padding: 8px 22px; }
+.nwg .nwico { grid-row: 1 / 3; width: 96px; height: 96px; }
+.nwg .arw { font-size: 60px; white-space: nowrap; }
+.nwg .arw small { font-family: var(--body, inherit); font-size: 34px; font-weight: 800; vertical-align: middle; padding: 0 10px; border: 4px solid var(--ink); background: #fff; }
+.nwg .nw-now .arw small { background: #ff4fc3; }
+.nwg .nw-always .arw small { background: #8fb0ff; }
+.nwg .arh { font-size: 26px; white-space: nowrap; }
+.nwg .arafter { gap: 14px; }
+.nwg .arwhy { font-size: 36px; }
+.nwg .nwrow { display: flex; align-items: center; gap: 30px; flex-wrap: wrap; justify-content: center; }
+.nwg .nwrow .gwho { font-size: 40px; }
+.nwg .nwflip { padding: 6px 22px; background: #fff; border: 5px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); font-size: 38px; font-weight: 800; }
+.nwg .nwflip b { font-family: var(--display); font-weight: 400; color: var(--blue); }

@@ -1,6 +1,6 @@
 /* Warm Up on a phone: the board games that used to be board-only (see js/phone/shell.js).
    Same lists and screen texts as the board (WU.list, ctx.S), portrait screens, the phone checks or reveals.
-   Grammar (solo, checked): Article Showdown, Pin It!, Sticky Words, Domino Effect.
+   Grammar (solo, checked): Article Showdown, Pin It!, Now or Always?, Sticky Words, Domino Effect.
    Speaking: The Bomb (solo: words before the fuse runs out), Tug of War (solo: argue both sides),
              Hot Seat (with friends: phone on your forehead).
    Room games as solo versions: Name Wall, Stand Up If..., Four Zones, Opinion Line, Find Someone Who, Speed Chat. */
@@ -99,6 +99,54 @@
       body.innerHTML = h;
       if (!st.done) {
         choices(body.querySelector('.popts'), set(it).map(function (w) { return { text: w, ok: w === it.answer }; }), function (o) {
+          st.ok = o.ok; ctx.score(o.ok); setTimeout(function () { if (st) { st.done = true; render(); } }, o.ok ? 350 : 900);
+        });
+        ctx.actions([{ label: 'Skip', alt: true, on: next }]);
+      } else ctx.actions([{ label: 'Next', on: next }]);
+    }
+    return { mount: function (b, c) { body = b; ctx = c; next(); }, unmount: function () { body = ctx = st = null; } };
+  })();
+
+  /* ======================= NOW OR ALWAYS? (solo, checked) ======================= */
+  P.games.nowing = (function () {
+    var body, ctx, st, deck = WU.kit.deck();
+    // The sentence: before the answer the gap shows the verb in brackets; after it, the form fills the gap and the signal words light up.
+    function sent(it, done) {
+      var cs = done ? String(it.clue || '').split(',').map(function (c) { return c.trim(); }).filter(Boolean) : [];
+      var re = cs.length ? new RegExp('(' + cs.map(function (c) { return c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).sort(function (a, b) { return b.length - a.length; })
+        .map(function (c) { return (/^\w/.test(c) ? '\\b' : '') + c + (/\w$/.test(c) ? '\\b' : ''); }).join('|') + ')', 'gi') : null;
+      function lit(t) {
+        if (!re) return esc(t);
+        var out = '', last = 0, m; re.lastIndex = 0;
+        while ((m = re.exec(t))) { out += esc(t.slice(last, m.index)) + '<mark class="pmark">' + esc(m[0]) + '</mark>'; last = m.index + m[0].length; if (!m[0]) re.lastIndex++; }
+        return out + esc(t.slice(last));
+      }
+      var parts = String(it.text).split('___'), h = lit(parts[0]);
+      for (var i = 1; i < parts.length; i++) {
+        h += done ? '<em class="mfill">' + esc(it.form || '') + '</em>' : '<span class="gapw">____</span>' + (it.verb ? ' <i>(' + esc(it.verb) + ')</i>' : '');
+        h += lit(parts[i]);
+      }
+      return h;
+    }
+    function next() {
+      var it = deck(list('nowing', 'items', ctx).filter(function (x) { return x.text; }));
+      if (!it) { ctx.empty(); return; }
+      st = { it: it, done: false }; render();
+    }
+    function render() {
+      var S = ctx.S, it = st.it, h = picHTML(it.pic) + '<div class="msent">' + sent(it, st.done) + '</div>';
+      if (!st.done) h += '<p class="pnote">' + esc(it.text.indexOf('___') >= 0 ? 'Which form goes in the gap?' : 'Is this happening now, or always / every day?') + '</p>';
+      h += '<div class="popts"></div>';
+      if (st.done) {
+        var fk = it.answer === 'now' ? 'flipAlw' : 'flipNow';
+        h += '<div class="pbanner ' + (st.ok ? 'ok' : 'no') + '">' + (st.ok ? 'RIGHT!' : 'NOT QUITE') + '</div>' +
+          (S.whyShow !== false && it.why ? '<p class="pnote"><b>' + esc(S.whyLabel || 'WHY?') + '</b> ' + esc(it.why) + '</p>' : '') +
+          '<p class="pnote">Say the whole sentence out loud.' + (S.flipShow !== false && S.flip ? ' ' + esc(S.flip) + ' <b>' + esc(S[fk] || '') + '</b>.' : '') + '</p>';
+      }
+      body.innerHTML = h;
+      if (!st.done) {
+        var opts = [{ v: 'now', text: (S.cNow || 'NOW') + ' (' + (S.sNow || '-ing') + ')' }, { v: 'always', text: (S.cAlw || 'ALWAYS') + ' (' + (S.sAlw || 'no -ing') + ')' }];
+        choices(body.querySelector('.popts'), opts.map(function (o) { return { text: o.text, ok: o.v === it.answer }; }), function (o) {
           st.ok = o.ok; ctx.score(o.ok); setTimeout(function () { if (st) { st.done = true; render(); } }, o.ok ? 350 : 900);
         });
         ctx.actions([{ label: 'Skip', alt: true, on: next }]);

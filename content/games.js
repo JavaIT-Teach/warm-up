@@ -77,5 +77,6 @@ WU.content.games = [
   { id: 'domino', skills: ['grammar'], grammar: true, name: 'Domino Effect', hook: 'Every result starts the next "If..."', trains: 'Conditionals: 1st, 2nd, 3rd, mixed (by level)', color: '#c6ff00', levels: [2, 6] },
   { id: 'pinit', skills: ['grammar'], grammar: true, name: 'Pin It!', hook: 'At, on or in? 3, 2, 1... fingers up!', trains: 'Prepositions of time & place: at / on / in', color: '#33c24d', levels: [0, 3] },
   { id: 'sticky', skills: ['grammar'], grammar: true, name: 'Sticky Words', hook: 'Team race: the right preposition, fast!', trains: 'Dependent prepositions · fixed phrases', color: '#ffe600', levels: [3, 6] },
-  { id: 'phrasal', skills: ['grammar'], grammar: true, name: 'Phrasal Roulette', hook: 'Spin a phrasal verb. Explain it. Use it.', trains: 'Phrasal verbs: meaning and use', color: '#ff5a1f', levels: [2, 6] }
+  { id: 'phrasal', skills: ['grammar'], grammar: true, name: 'Phrasal Roulette', hook: 'Spin a phrasal verb. Explain it. Use it.', trains: 'Phrasal verbs: meaning and use', color: '#ff5a1f', levels: [2, 6] },
+  { id: 'nowing', skills: ['grammar'], grammar: true, name: 'Now or Always?', hook: 'Happening now or every day? Show me!', trains: 'Present continuous vs simple · -ing traps', color: '#ff4fc3', levels: [0, 2], added: '2026-12-11' }
 ];

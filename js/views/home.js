@@ -110,6 +110,9 @@
     if (id === 'pinit') return '<div style="display:flex;align-items:center;gap:16px;padding-left:10px">' + chip('AT', '#fff', K, 'wu-flicker 1.1s steps(1) infinite alternate') +
       chip('ON', K, col, 'wu-pulse .9s ease-in-out infinite') + chip('IN', '#fff', K, 'wu-flicker 1.1s steps(1) .55s infinite alternate') +
       '<div style="font-family:' + F + ';font-size:40px;color:' + K + ';padding-left:10px;line-height:1.05">___ MONDAY<br>___ THE BUS</div></div>';
+    if (id === 'nowing') return '<div style="display:flex;align-items:center;gap:16px;padding-left:10px">' + chip('NOW', '#fff', K, 'wu-flicker 1.1s steps(1) infinite alternate') +
+      chip('ALWAYS', K, col, 'wu-flicker 1.1s steps(1) .55s infinite alternate') +
+      '<div style="font-family:' + F + ';font-size:36px;color:' + K + ';padding-left:10px;line-height:1.05">LOOK! SHE ___<br>EVERY DAY SHE ___</div></div>';
     if (id === 'sticky') return '<div style="display:flex;align-items:center;gap:18px;padding-left:10px">' +
       '<div style="padding:6px 16px;background:#fff;border:4px solid ' + K + ';font-family:' + F + ';font-size:40px;color:' + K + '">INTERESTED ___</div>' +
       chip('1', '#c6ff00', K, 'wu-pulse .8s ease-in-out infinite') + chip('2', '#ff4fc3', K, 'wu-pulse .8s ease-in-out .4s infinite') + '</div>';
