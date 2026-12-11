@@ -1806,10 +1806,10 @@ body.editing .home .tile .fit { transform: rotate(-1.5deg); }
 .gg .gotap span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .gg .gotap b { flex: none; width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: var(--lime); color: var(--ink); font-size: 30px; }
 .gg .gotap:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--blue); }
-.qrg .hints, .oog .hints, .qmg .hints, .sog .hints, .mug .hints, .nwg .hints { right: 600px; gap: 12px; }
-.qrg .hint, .oog .hint, .qmg .hint, .sog .hint, .mug .hint, .nwg .hint { padding: 4px 12px 4px 4px; min-height: 60px; background: #fff; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); cursor: pointer; touch-action: manipulation; }
-.qrg .hint:active, .oog .hint:active, .qmg .hint:active, .sog .hint:active, .mug .hint:active, .nwg .hint:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
-.qrg .hint .k, .oog .hint .k, .qmg .hint .k, .sog .hint .k, .mug .hint .k, .nwg .hint .k { height: 48px; }
+.qrg .hints, .oog .hints, .qmg .hints, .sog .hints, .mug .hints, .nwg .hints, .ggg .hints { right: 600px; gap: 12px; }
+.qrg .hint, .oog .hint, .qmg .hint, .sog .hint, .mug .hint, .nwg .hint, .ggg .hint { padding: 4px 12px 4px 4px; min-height: 60px; background: #fff; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); cursor: pointer; touch-action: manipulation; }
+.qrg .hint:active, .oog .hint:active, .qmg .hint:active, .sog .hint:active, .mug .hint:active, .nwg .hint:active, .ggg .hint:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.qrg .hint .k, .oog .hint .k, .qmg .hint .k, .sog .hint .k, .mug .hint .k, .nwg .hint .k, .ggg .hint .k { height: 48px; }
 .tapme { cursor: pointer; touch-action: manipulation; }
 /* G11 Now or Always? (reuses the Article Showdown layout: .arg) */
 .nwg .nwmode { background: #ff4fc3; color: var(--ink); border: 4px solid var(--ink); cursor: pointer; }
@@ -1831,3 +1831,33 @@ body.editing .home .tile .fit { transform: rotate(-1.5deg); }
 .nwg .nwrow .gwho { font-size: 40px; }
 .nwg .nwflip { padding: 6px 22px; background: #fff; border: 5px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); font-size: 38px; font-weight: 800; }
 .nwg .nwflip b { font-family: var(--display); font-weight: 400; color: var(--blue); }
+/* G12 Grammar Gym (reuses the Article Showdown layout: .arg) */
+.ggg .ggtopic { background: #3d6bff; color: #fff; border: 4px solid var(--ink); cursor: pointer; }
+.ggg .ggpick { position: absolute; left: 70px; right: 70px; top: 230px; bottom: 120px; display: flex; flex-direction: column; gap: 14px; }
+.ggg .ggptitle { font-family: var(--display); font-size: 72px; line-height: 1.05; }
+.ggg .ggpnote { font-size: 30px; font-weight: 700; }
+.ggg .ggtiles { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 30px; }
+.ggg .ggtile { display: flex; align-items: center; gap: 20px; min-height: 92px; padding: 8px 20px 8px 8px; background: #fff; border: 5px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); }
+.ggg .ggtile.on { background: #8fb0ff; }
+.ggg .ggtile.off { opacity: .35; box-shadow: none; }
+.ggg .ggk { flex: none; width: 70px; height: 70px; display: flex; align-items: center; justify-content: center; background: var(--ink); color: #fff; font-family: var(--display); font-size: 44px; }
+.ggg .ggn { flex: 1; min-width: 0; font-family: var(--display); font-size: 40px; line-height: 1.05; }
+.ggg .ggc { flex: none; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border: 5px solid var(--ink); background: #fff; font-size: 44px; font-weight: 900; }
+.ggg .ggtile.on .ggc { background: var(--lime); }
+.ggg .ggx { flex: none; font-size: 24px; font-weight: 800; }
+.ggg .ggask { margin-bottom: 8px; font-family: var(--body); font-size: 34px; font-weight: 800; color: var(--blue); letter-spacing: 0; }
+.ggg .nwverb { margin-right: 10px; color: var(--blue); font-size: .62em; }
+.ggg .ggpic { position: relative; }
+.ggg .ggscene { position: absolute; inset: 0; }
+.ggg .ggme { position: absolute; left: 0; bottom: 0; width: 70px; text-align: center; }
+.ggg .ggme svg { width: 60px; height: 100px; }
+.ggg .ggme b { display: block; font-family: var(--display); font-size: 22px; }
+.ggg .ggobj { position: absolute; display: flex; }
+.ggg .ggscene.near .ggobj { left: 64px; bottom: 6px; }
+.ggg .ggscene.near .ggthing { width: 150px; height: 150px; }
+.ggg .ggscene.near.many .ggthing { width: 92px; height: 92px; margin-left: -18px; }
+.ggg .ggscene.far .ggobj { right: 0; top: 0; }
+.ggg .ggscene.far .ggthing { width: 64px; height: 64px; }
+.ggg .ggscene.far.many .ggthing { width: 48px; height: 48px; }
+.ggg .ggscene.far::after { content: ''; position: absolute; left: 70px; right: 40px; top: 70px; bottom: 50px; background: linear-gradient(to bottom right, transparent calc(50% - 3px), #0d0d0d calc(50% - 3px) calc(50% + 3px), transparent calc(50% + 3px)); opacity: .25; }
+.ggg .ggthing .pic, .ggg .ggthing svg { width: 100%; height: 100%; }

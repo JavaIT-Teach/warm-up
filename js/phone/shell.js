@@ -15,6 +15,7 @@
     articles: 'a, an, the or nothing? Tap the right one.',
     pinit: 'At, on, in (and more)? Tap the right one.',
     nowing: 'Happening now (-ing) or always (no -ing)? Tap the right one.',
+    ggym: 'Pick the grammar you want, then tap the right answer.',
     sticky: 'Which preposition sticks? Beat the clock.',
     domino: 'Finish the If-sentence. Your result starts the next one.',
     bomb: 'Type words for the category before the bomb explodes.',

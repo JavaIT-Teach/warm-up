@@ -78,5 +78,6 @@ WU.content.games = [
   { id: 'pinit', skills: ['grammar'], grammar: true, name: 'Pin It!', hook: 'At, on or in? 3, 2, 1... fingers up!', trains: 'Prepositions of time & place: at / on / in', color: '#33c24d', levels: [0, 3] },
   { id: 'sticky', skills: ['grammar'], grammar: true, name: 'Sticky Words', hook: 'Team race: the right preposition, fast!', trains: 'Dependent prepositions · fixed phrases', color: '#ffe600', levels: [3, 6] },
   { id: 'phrasal', skills: ['grammar'], grammar: true, name: 'Phrasal Roulette', hook: 'Spin a phrasal verb. Explain it. Use it.', trains: 'Phrasal verbs: meaning and use', color: '#ff5a1f', levels: [2, 6] },
-  { id: 'nowing', skills: ['grammar'], grammar: true, name: 'Now or Always?', hook: 'Happening now or every day? Show me!', trains: 'Present continuous vs simple · -ing traps', color: '#ff4fc3', levels: [0, 2], added: '2026-12-11' }
+  { id: 'nowing', skills: ['grammar'], grammar: true, name: 'Now or Always?', hook: 'Happening now or every day? Show me!', trains: 'Present continuous vs simple · -ing traps', color: '#ff4fc3', levels: [0, 2], added: '2026-12-11' },
+  { id: 'ggym', skills: ['grammar'], grammar: true, name: 'Grammar Gym', hook: 'Pick the grammar. Then 3, 2, 1... fingers up!', trains: 'Every small grammar point in one game: you choose', color: '#3d6bff', added: '2026-12-11' }
 ];

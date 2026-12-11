@@ -110,6 +110,9 @@
     if (id === 'pinit') return '<div style="display:flex;align-items:center;gap:16px;padding-left:10px">' + chip('AT', '#fff', K, 'wu-flicker 1.1s steps(1) infinite alternate') +
       chip('ON', K, col, 'wu-pulse .9s ease-in-out infinite') + chip('IN', '#fff', K, 'wu-flicker 1.1s steps(1) .55s infinite alternate') +
       '<div style="font-family:' + F + ';font-size:40px;color:' + K + ';padding-left:10px;line-height:1.05">___ MONDAY<br>___ THE BUS</div></div>';
+    if (id === 'ggym') return '<div style="display:flex;align-items:center;gap:12px;padding-left:10px;flex-wrap:wrap">' + chip('A / AN', '#fff', K, 'wu-flicker 1.1s steps(1) infinite alternate') +
+      chip('AT / ON / IN', K, col, 'wu-flicker 1.1s steps(1) .3s infinite alternate') + chip('-ING?', '#fff', K, 'wu-flicker 1.1s steps(1) .6s infinite alternate') +
+      chip('WENT', K, col, 'wu-flicker 1.1s steps(1) .9s infinite alternate') + '</div>';
     if (id === 'nowing') return '<div style="display:flex;align-items:center;gap:16px;padding-left:10px">' + chip('NOW', '#fff', K, 'wu-flicker 1.1s steps(1) infinite alternate') +
       chip('ALWAYS', K, col, 'wu-flicker 1.1s steps(1) .55s infinite alternate') +
       '<div style="font-family:' + F + ';font-size:36px;color:' + K + ';padding-left:10px;line-height:1.05">LOOK! SHE ___<br>EVERY DAY SHE ___</div></div>';

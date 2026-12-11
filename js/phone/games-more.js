@@ -1,6 +1,6 @@
 /* Warm Up on a phone: the board games that used to be board-only (see js/phone/shell.js).
    Same lists and screen texts as the board (WU.list, ctx.S), portrait screens, the phone checks or reveals.
-   Grammar (solo, checked): Article Showdown, Pin It!, Now or Always?, Sticky Words, Domino Effect.
+   Grammar (solo, checked): Article Showdown, Pin It!, Now or Always?, Grammar Gym, Sticky Words, Domino Effect.
    Speaking: The Bomb (solo: words before the fuse runs out), Tug of War (solo: argue both sides),
              Hot Seat (with friends: phone on your forehead).
    Room games as solo versions: Name Wall, Stand Up If..., Four Zones, Opinion Line, Find Someone Who, Speed Chat. */
@@ -153,6 +153,45 @@
       } else ctx.actions([{ label: 'Next', on: next }]);
     }
     return { mount: function (b, c) { body = b; ctx = c; next(); }, unmount: function () { body = ctx = st = null; } };
+  })();
+
+  /* ======================= GRAMMAR GYM (solo, checked: pick the topics, then tap the answer) ======================= */
+  P.games.ggym = (function () {
+    var body, ctx, st, E, play;
+    function sel() { var av = E.available(ctx.level).map(function (t) { return t.id; }), s = E.saved(ctx.level); return (s || av).filter(function (id) { return av.indexOf(id) >= 0; }); }
+    function pick() {
+      var S = ctx.S, av = E.available(ctx.level).map(function (t) { return t.id; }), on = sel();
+      st = { phase: 'pick' };
+      body.innerHTML = '<div class="msent">' + esc(S.pickTitle || '') + '</div><div class="ggpchips">' + E.topics.filter(function (t) { return av.indexOf(t.id) >= 0; }).map(function (t) {
+        return '<button class="pchoice ggpchip' + (on.indexOf(t.id) >= 0 ? ' ok' : '') + '" data-t="' + t.id + '">' + esc(S[t.k] || t.id) + '</button>';
+      }).join('') + '</div>';
+      body.querySelectorAll('[data-t]').forEach(function (b) {
+        b.onclick = function () { var id = b.getAttribute('data-t'), cur = sel(), i = cur.indexOf(id); if (i >= 0) cur.splice(i, 1); else cur.push(id); E.store(ctx.level, cur); WU.sound.clack(); pick(); };
+      });
+      ctx.actions([{ label: 'Start', on: function () { if (sel().length) next(); } }]);
+    }
+    function next() { var q = play(sel(), ctx.level); if (!q) { ctx.empty(); return; } st = { phase: 'ask', q: q, done: false }; render(); }
+    function sent(q, done) {
+      var parts = String(q.text).split('___'), h = esc(parts[0]);
+      for (var i = 1; i < parts.length; i++) h += (done && q.fill != null ? '<em class="mfill">' + (q.fill === '' ? '&#8709;' : esc(q.fill)) + '</em>' : '<span class="gapw">____</span>' + (q.verb ? ' <i>(' + esc(q.verb) + ')</i>' : '')) + esc(parts[i]);
+      return h;
+    }
+    function render() {
+      var S = ctx.S, q = st.q, t = E.topics.filter(function (x) { return x.id === q.topic; })[0];
+      var pic = q.scene ? '<p class="pnote"><b>' + esc(q.scene.far ? 'far away' : 'near you') + ' \u00b7 ' + esc(q.scene.many ? 'many' : 'one') + '</b></p>' + picHTML(q.scene.pic) : picHTML(q.pic);
+      var h = '<div class="plabel">' + esc(S[t.k] || '') + '</div>' + pic + (q.tag ? '<p class="pnote"><b>' + esc(q.tag) + '</b></p>' : '') + '<div class="msent">' + sent(q, st.done) + '</div><div class="popts"></div>';
+      if (st.done) h += '<div class="pbanner ' + (st.ok ? 'ok' : 'no') + '">' + (st.ok ? 'RIGHT!' : 'NOT QUITE') + '</div>' +
+        (!st.ok ? '<div class="pans small">' + esc(q.opts[q.ans]) + '</div>' : '') +
+        (S.whyShow !== false && q.why ? '<p class="pnote"><b>' + esc(S.whyLabel || 'WHY?') + '</b> ' + esc(q.why) + '</p>' : '') + '<p class="pnote">Say it out loud.</p>';
+      body.innerHTML = h;
+      if (!st.done) {
+        choices(body.querySelector('.popts'), q.opts.map(function (o, i) { return { text: o, ok: i === q.ans }; }), function (o) {
+          st.ok = o.ok; ctx.score(o.ok); setTimeout(function () { if (st && st.q === q) { st.done = true; render(); } }, o.ok ? 350 : 900);
+        });
+        ctx.actions([{ label: 'Topics', alt: true, on: pick }, { label: 'Skip', alt: true, on: next }]);
+      } else ctx.actions([{ label: 'Topics', alt: true, on: pick }, { label: 'Next', on: next }]);
+    }
+    return { mount: function (b, c) { body = b; ctx = c; E = WU.engines.ggym; play = E.player(); pick(); }, unmount: function () { body = ctx = st = null; } };
   })();
 
   /* ======================= STICKY WORDS (solo, checked, against the clock) ======================= */
