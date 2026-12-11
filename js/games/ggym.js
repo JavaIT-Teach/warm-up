@@ -1,14 +1,15 @@
 /* Warm Up: GRAMMAR GYM (grammar game G12, all levels). One game for the small grammar points.
    The teacher picks the topics to train (one, several or all): a / an / the, at / on / in (time, place),
    for / since / by / until, -ing or not, this / that / these / those, sticky prepositions, irregular verbs
-   (past simple, past participle), phrasal verbs (where does "it" go?).
+   (past simple, past participle), phrasal verbs (where does "it" go?), question → answer tense (read the tense in the question,
+   answer in the same tense; its own list ggym:qtense, content/qtense.js).
    Every round: a sentence and 2 to 5 answer cards. Everyone thinks, 3, 2, 1... SHOW! fingers (1 = card 1...).
    Space reveals: the right card lights up, the gap fills, the rule (WHY?), a student says it.
    Content: no lists of its own. It reads the other grammar games' lists through WU.list (content/articles.js, pinit.js,
    nowing.js, nearfar.js, sticky.js, volcano.js, phrasal.js), so teacher edits and the per-group rotation log (WU.shown)
    are shared with those games. Topics with fewer than 3 items at a level are grey.
    Keys: Space countdown / reveal / next, M topics, 1-9 and 0 (topic screen) switch a topic, A all / none,
-   N other sentence, P other student, 1-4 team points (in a round). Phone: js/phone/games-more.js uses WU.engines.ggym. */
+   Q (topic screen) the 11th topic, N other sentence, P other student, 1-4 team points (in a round). Phone: js/phone/games-more.js uses WU.engines.ggym. */
 (function () {
   'use strict';
   var WU = window.WU, kit = WU.kit, gram = WU.gram;
@@ -26,6 +27,7 @@
       { k: 'tNow', label: 'Present continuous / simple', type: 'text', max: 40 }, { k: 'tNear', label: 'this / that / these / those', type: 'text', max: 40 },
       { k: 'tSticky', label: 'Dependent prepositions', type: 'text', max: 40 }, { k: 'tPast', label: 'Irregular verbs: past simple', type: 'text', max: 40 },
       { k: 'tPP', label: 'Irregular verbs: past participle', type: 'text', max: 40 }, { k: 'tSplit', label: 'Phrasal verbs: separable', type: 'text', max: 40 },
+      { k: 'tQt', label: 'Question → answer tense', type: 'text', max: 40 },
       { type: 'head', label: 'In a round' },
       { k: 'rule', label: 'Rule line', type: 'text', max: 90 }, { k: 'ruleShow', label: 'Rule line', type: 'bool' },
       { k: 'count', label: 'Countdown before SHOW (seconds, 0 = none)', type: 'num', min: 0, max: 10 },
@@ -35,6 +37,7 @@
       { k: 'pastAsk', label: 'Verbs: past simple label', type: 'text', max: 24 }, { k: 'ppAsk', label: 'Verbs: past participle label', type: 'text', max: 24 },
       { k: 'splitAsk', label: 'Phrasal verbs: question', type: 'text', max: 40 },
       { k: 'splitYes', label: 'Phrasal verbs: rule when it splits', type: 'text', max: 80 }, { k: 'splitNo', label: 'Phrasal verbs: rule when it does not', type: 'text', max: 80 },
+      { k: 'qtAsk', label: 'Question → answer tense: line above the question', type: 'text', max: 50 },
       { k: 'oneFrame', label: 'this / that sentence ({w} = the thing)', type: 'text', max: 40 }, { k: 'manyFrame', label: 'these / those sentence ({w} = the things)', type: 'text', max: 40 },
       { k: 'nearOne', label: 'Rule: this', type: 'text', max: 40 }, { k: 'farOne', label: 'Rule: that', type: 'text', max: 40 },
       { k: 'nearMany', label: 'Rule: these', type: 'text', max: 40 }, { k: 'farMany', label: 'Rule: those', type: 'text', max: 40 },
@@ -43,6 +46,23 @@
       { k: 'whyLabel', label: 'Label in front of the rule', type: 'text', max: 12 }, { k: 'whyShow', label: 'The rule (WHY?)', type: 'bool' },
       { k: 'say', label: 'Picked student ({name})', type: 'text', max: 50 }
     ]
+  });
+
+  WU.registerList('ggym', 'qtense', {
+    gameTitle: 'Grammar Gym', label: 'Question → answer tense',
+    defaults: function (l) { return WU.content.qtense[l].items; },
+    norm: function (r) { return { q: r.q || '', clue: r.clue || '', answer: r.answer || '', wrong: r.wrong || '', tense: r.tense || '', why: r.why || '' }; },
+    fields: function () {
+      return [
+        { k: 'q', label: 'The question', type: 'text', max: 110 },
+        { k: 'clue', label: 'Tense signal words to light up (comma list)', type: 'text', max: 60 },
+        { k: 'answer', label: 'Right answer (same tense)', type: 'text', max: 80 },
+        { k: 'wrong', label: 'Wrong answers, other tenses (separate with |)', type: 'text', max: 180 },
+        { k: 'tense', label: 'Tense name (shown after the reveal)', type: 'text', max: 40 },
+        { k: 'why', label: 'The rule (shown after the reveal)', type: 'text', max: 140 }
+      ];
+    },
+    blank: function () { return { q: 'What do you do on Sundays?', clue: 'do', answer: 'I visit my family.', wrong: "I'm visiting my family. | I visited my family.", tense: 'present simple', why: 'do + you + verb = present simple. Answer with the verb, no -ing.' }; }
   });
 
   /* ======================= ENGINE (shared with the phone) ======================= */
@@ -98,8 +118,14 @@
         var a = x.verb + ' it ' + x.particle, b = x.verb + ' ' + x.particle + ' it', opts = [a, b];
         return { text: x.verb + ' ' + x.particle + ' (' + x.meaning + '): ___', tag: S.splitAsk, opts: opts, ans: x.sep === 'yes' ? 0 : 1, fill: x.sep === 'yes' ? a : b,
           why: x.sep === 'yes' ? S.splitYes : S.splitNo, whyAttr: scr.ea(x.sep === 'yes' ? 'splitYes' : 'splitNo'), src: 0 };
+      } },
+    { id: 'qtense', k: 'tQt', game: 'ggym', list: 'qtense', ok: function (x) { return x.q && x.answer && wrongs(x).length; },
+      build: function (x, S) {
+        var opts = WU.shuffle([x.answer].concat(wrongs(x)));
+        return { text: x.q, qa: true, clue: x.clue, tense: x.tense, tag: S.qtAsk, tagAttr: scr.ea('qtAsk'), opts: opts, ans: opts.indexOf(x.answer), fill: null, why: x.why, textF: 'q', src: 1 };
       } }
   ];
+  function wrongs(x) { return uniq(String(x.wrong || '').split('|').map(function (w) { return w.trim(); })).filter(function (w) { return low(w) !== low(x.answer); }).slice(0, 4); }
   function verbQ(x, S, f) {
     var right = x[f], opts = uniq([right, f === 'past' ? x.pp : x.past, regular(x.base), x.base]).slice(0, 4);
     if (opts.length > 3 && low(opts[3]) === low(x.base) && low(x.base) !== low(right)) opts = opts.slice(0, 3).concat([x.base]);
@@ -114,7 +140,8 @@
   function question(t, x, level) {
     var S = scr.get(level), q = t.build(x, S, pool(t, level));
     q.topic = t.id; q.item = x;
-    q.textAttr = q.src ? ea(t.game, t.list, x.id, 'text') : ' data-auto';
+    q.textAttr = q.src ? ea(t.game, t.list, x.id, q.textF || 'text') : ' data-auto';
+    if (q.qa) { q.tenseAttr = ea(t.game, t.list, x.id, 'tense'); q.optAttr = ea(t.game, t.list, x.id, 'wrong'); q.ansAttr = ea(t.game, t.list, x.id, 'answer'); }
     if (!q.whyAttr) q.whyAttr = t.game === 'volcano' ? ' data-auto' : ea(t.game, t.list, x.id, q.whyF || 'why');
     q.picAttr = x.pic ? ea(t.game, t.list, x.id, 'pic') : '';
     if (q.verb) q.verbAttr = ea(t.game, t.list, x.id, 'verb');
@@ -135,7 +162,17 @@
     };
   }
   WU.engines = WU.engines || {};
-  WU.engines.ggym = { topics: TOPICS, available: available, player: player, screen: scr, store: storeSel, saved: savedSel };
+  WU.engines.ggym = { topics: TOPICS, available: available, player: player, screen: scr, store: storeSel, saved: savedSel, lightUp: lightUp };
+  // Light up the signal words (whole words / phrases, any case) in plain text; returns escaped HTML.
+  function lightUp(txt, clue, on, cls) {
+    var cs = on ? String(clue || '').split(',').map(function (c) { return c.trim(); }).filter(Boolean) : [];
+    if (!cs.length) return WU.esc(txt);
+    var re = new RegExp('(' + cs.map(function (c) { return c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).sort(function (a, b) { return b.length - a.length; })
+      .map(function (c) { return (/^\w/.test(c) ? '\\b' : '') + c + (/\w$/.test(c) ? '\\b' : ''); }).join('|') + ')', 'gi');
+    var out = '', last = 0, m;
+    while ((m = re.exec(txt))) { out += WU.esc(txt.slice(last, m.index)) + '<mark class="' + (cls || 'ggclue') + '">' + WU.esc(m[0]) + '</mark>'; last = m.index + m[0].length; if (!m[0]) re.lastIndex++; }
+    return out + WU.esc(txt.slice(last));
+  }
   function savedSel(level) { var all = WU.store.get('ggym-topics', {}) || {}, s = all[level]; return Array.isArray(s) ? s : null; }
   function storeSel(level, ids) { var all = WU.store.get('ggym-topics', {}) || {}; all[level] = ids; WU.store.set('ggym-topics', all); }
 
@@ -149,6 +186,7 @@
       : '<rect x="2" y="56" width="24" height="14" rx="7" fill="#f5c9a0" stroke="#0d0d0d" stroke-width="4" transform="rotate(-20 14 63)"></rect>';
     return '<svg viewBox="0 0 100 100" class="arhand"><rect x="14" y="44" width="72" height="48" rx="16" fill="#f5c9a0" stroke="#0d0d0d" stroke-width="4"></rect>' + f + th + '</svg>';
   }
+  function tkey(i) { return i < 10 ? String((i + 1) % 10) : 'Q'; } // topic keys: 1-9, 0, then Q
   function sel() { var lv = WU.state.level, av = available(lv).map(function (t) { return t.id; }), s = savedSel(lv); return (s || av).filter(function (id) { return av.indexOf(id) >= 0; }); }
   function clearT() { timers.forEach(clearTimeout); timers = []; }
   function scene(sc, S) {
@@ -158,6 +196,7 @@
       '<div class="ggobj">' + one + (sc.many ? one + one : '') + '</div></div>';
   }
   function sentence(q, rev) {
+    if (q.qa) return lightUp(q.text, q.clue, rev);
     var parts = String(q.text).split('___'), h = WU.esc(parts[0]);
     for (var i = 1; i < parts.length; i++) {
       if (rev) {
@@ -176,12 +215,12 @@
     h += '<div class="ggpick"><div class="ggptitle"' + scr.ea('pickTitle') + '>' + WU.esc(S.pickTitle) + '</div><div class="ggpnote"' + scr.ea('pickNote') + '>' + WU.esc(S.pickNote) + '</div><div class="ggtiles">';
     h += TOPICS.map(function (t, i) {
       var ok = av.indexOf(t.id) >= 0, isOn = ok && on.indexOf(t.id) >= 0;
-      return '<div class="ggtile' + (isOn ? ' on' : '') + (ok ? '' : ' off') + '" data-t="' + t.id + '"><span class="ggk" data-ctrl>' + (i + 1) % 10 + '</span><span class="ggn"' + scr.ea(t.k) + '>' + WU.esc(S[t.k]) + '</span>' +
+      return '<div class="ggtile' + (isOn ? ' on' : '') + (ok ? '' : ' off') + '" data-t="' + t.id + '"><span class="ggk" data-ctrl>' + tkey(i) + '</span><span class="ggn"' + scr.ea(t.k) + '>' + WU.esc(S[t.k]) + '</span>' +
         (ok ? '<span class="ggc" data-auto>' + (isOn ? '✓' : '') + '</span>' : '<span class="ggx"' + scr.ea('notHere') + '>' + WU.esc(S.notHere) + '</span>') + '</div>';
     }).join('') + '</div></div>';
     box.querySelector('.layer').innerHTML = h;
     kit.tap(box.querySelectorAll('.ggtile:not(.off)'), function (el) { toggle(el.getAttribute('data-t')); });
-    var hs = [['SPACE', 'start'], ['1-0', 'topic on / off'], ['A', 'all / none'], ['Esc', 'home']];
+    var hs = [['SPACE', 'start'], ['1-0, Q', 'topic on / off'], ['A', 'all / none'], ['Esc', 'home']];
     kit.hints(sh.root, hs, keyAction);
     kit.go(box, hs[0][1], function () { keyAction('SPACE'); });
   }
@@ -191,24 +230,26 @@
     h += '<div class="ghead">' + kit.chip(S.tag, scr.ea('tag'), '#3d6bff') + (t ? '<div class="gpill ggtopic" data-h="topics"' + scr.ea(t.k) + '>' + WU.esc(S[t.k]) + '</div>' : '') +
       (n > 1 ? '<div class="gpill alt"' + scr.ea('mixed') + '>' + WU.esc(S.mixed) + '</div>' : '') + '</div>';
     var pic = q ? (q.scene ? '<div class="arpic ggpic">' + scene(q.scene, S) + '</div>' : q.pic ? '<div class="arpic"' + q.picAttr + '>' + WU.pic(q.pic) + '</div>' : '') : '';
-    h += '<div class="arcard' + (rev ? ' lit' : '') + '">' + pic + '<div class="artext"' + (q ? q.textAttr : '') + '>' +
+    h += '<div class="arcard' + (rev ? ' lit' : '') + (q && q.qa ? ' ggqa' : '') + '">' + pic + '<div class="artext"' + (q ? q.textAttr : '') + '>' +
       (q && q.tag ? '<div class="ggask"' + (q.tagAttr || scr.ea('splitAsk')) + '>' + WU.esc(q.tag) + '</div>' : '') + (q ? sentence(q, rev) : '') + '</div></div>';
     h += '<div class="arbottom">';
     if (ph === 'count') h += '<div class="gnum" data-auto>' + st.left + '</div>';
     else if (q) {
       if (ph === 'show') h += '<div class="gshow arshow"' + scr.ea('show') + '>' + WU.esc(S.show) + '</div>';
-      h += '<div class="arcards' + (q.opts.length > 3 ? ' five' : '') + '">' + q.opts.map(function (o, i) {
-        return '<div class="arc' + (rev ? (q.ans === i ? ' ok' : ' dim') : '') + '">' + hand(i + 1) + '<div class="arw" data-auto>' + WU.esc(o) + '</div></div>';
+      h += '<div class="arcards' + (q.qa ? ' ggqa' : q.opts.length > 3 ? ' five' : '') + '">' + q.opts.map(function (o, i) {
+        var at = q.qa ? (i === q.ans ? q.ansAttr : q.optAttr) : ' data-auto';
+        return '<div class="arc' + (rev ? (q.ans === i ? ' ok' : ' dim') : '') + '">' + hand(i + 1) + '<div class="arw"' + at + '>' + WU.esc(o) + '</div></div>';
       }).join('') + '</div>';
       if (rev) {
         h += '<div class="arafter">';
-        if (S.whyShow && q.why) h += '<div class="arwhy">' + (S.whyLabel ? '<b' + scr.ea('whyLabel') + '>' + WU.esc(S.whyLabel) + '</b>' : '') + '<span' + q.whyAttr + '>' + WU.esc(q.why) + '</span></div>';
+        if (S.whyShow && q.why) h += '<div class="arwhy">' + (q.qa && q.tense ? '<b class="ggtense"' + q.tenseAttr + '>' + WU.esc(q.tense) + '</b>' : S.whyLabel ? '<b' + scr.ea('whyLabel') + '>' + WU.esc(S.whyLabel) + '</b>' : '') + '<span' + q.whyAttr + '>' + WU.esc(q.why) + '</span></div>';
         h += gram.who(S.say, scr.ea('say'), st.who) + '</div>';
       } else if (ph === 'ask' && S.ruleShow && S.rule) h += '<div class="rule"' + scr.ea('rule') + '>' + WU.esc(S.rule) + '</div>';
     }
     h += '</div>';
     box.querySelector('.layer').innerHTML = h;
-    kit.fit(box.querySelector('.artext'), q && (q.pic || q.scene) ? 100 : 108, 44);
+    kit.fit(box.querySelector('.artext'), q && q.qa ? 96 : q && (q.pic || q.scene) ? 100 : 108, 44);
+    if (q && q.qa) box.querySelectorAll('.arcards.ggqa .arw').forEach(function (el) { kit.fit(el, 50, 26); });
     var tb = box.querySelector('[data-h="topics"]'); if (tb) tb.onclick = function (e) { if (!WU.editing) { e.stopPropagation(); keyAction('M'); } };
     kit.tap(box.querySelectorAll('.arcard'), function () { keyAction('SPACE'); });
     var sc = WU.state.teams ? [['S', 'scores']] : [];
@@ -252,7 +293,7 @@
     var ph = st.phase;
     if (ph === 'pick') {
       if (k === 'SPACE') start();
-      else if (/^[0-9]$/.test(k)) { var t = TOPICS[(+k + 9) % 10]; if (t && available(WU.state.level).indexOf(t) >= 0) toggle(t.id); }
+      else if (/^[0-9Q]$/.test(k)) { var t = TOPICS[k === 'Q' ? 10 : (+k + 9) % 10]; if (t && available(WU.state.level).indexOf(t) >= 0) toggle(t.id); }
       else if (k === 'A') { var av = available(WU.state.level).map(function (x) { return x.id; }); storeSel(WU.state.level, sel().length === av.length ? [] : av); WU.sound.clack(); render(); }
       else if (k === 'Esc') WU.go('home');
       return;
@@ -278,13 +319,14 @@
       if (st.phase === 'pick') { info.push({ label: 'Topics on', text: sel().map(function (id) { return S[topic(id).k]; }).join(' · ') || '-' }); return { secret: [], info: info }; }
       if (q) {
         sec.push({ label: 'Answer', text: (q.ans + 1) + ' = ' + q.opts[q.ans], big: true });
+        if (q.tense) sec.push({ label: 'Tense', text: q.tense });
         if (q.why) sec.push({ label: 'Why', text: q.why });
         info.push({ label: 'Topic', text: S[topic(q.topic).k] }); info.push({ label: 'Sentence', text: q.text });
       }
       if (st.who && st.phase === 'reveal') info.push({ label: 'Says it', text: st.who });
       return { secret: sec, info: info };
     },
-    help: function () { return [['Space', 'start / countdown / reveal / next'], ['M', 'back to the topics'], ['1 - 9, 0', 'topic on / off (topic screen)'], ['A', 'all topics / none (topic screen)'], ['N', 'other sentence'], ['P', 'other student (after the reveal)'], ['1 - 4', 'team point (in a round)'], ['S', 'show / hide scores']]; },
+    help: function () { return [['Space', 'start / countdown / reveal / next'], ['M', 'back to the topics'], ['1 - 9, 0, Q', 'topic on / off (topic screen)'], ['A', 'all topics / none (topic screen)'], ['N', 'other sentence'], ['P', 'other student (after the reveal)'], ['1 - 4', 'team point (in a round)'], ['S', 'show / hide scores']]; },
     mount: function (el) {
       sh = gram.shell(el, 'arg ggg', 'Grammar Gym', 'ggym-sb'); box = sh.box;
       st = { phase: 'pick', q: null, who: null };
@@ -297,6 +339,7 @@
       if (st.phase !== 'pick' && sh.sb && sh.sb.onKey(e)) return true;
       if (e.code === 'Space') { e.preventDefault(); keyAction('SPACE'); return true; }
       if (st.phase === 'pick' && /^[0-9]$/.test(e.key)) { keyAction(e.key); return true; }
+      if (st.phase === 'pick' && e.key.toLowerCase() === 'q') { keyAction('Q'); return true; }
       var map = { m: 'M', n: 'N', p: 'P', s: 'S', a: 'A' }, k = map[e.key.toLowerCase()];
       if (k) { keyAction(k); return true; }
     }

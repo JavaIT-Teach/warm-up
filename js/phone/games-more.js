@@ -172,6 +172,7 @@
     }
     function next() { var q = play(sel(), ctx.level); if (!q) { ctx.empty(); return; } st = { phase: 'ask', q: q, done: false }; render(); }
     function sent(q, done) {
+      if (q.qa) return E.lightUp(q.text, q.clue, done, 'mclue');
       var parts = String(q.text).split('___'), h = esc(parts[0]);
       for (var i = 1; i < parts.length; i++) h += (done && q.fill != null ? '<em class="mfill">' + (q.fill === '' ? '&#8709;' : esc(q.fill)) + '</em>' : '<span class="gapw">____</span>' + (q.verb ? ' <i>(' + esc(q.verb) + ')</i>' : '')) + esc(parts[i]);
       return h;
@@ -182,7 +183,7 @@
       var h = '<div class="plabel">' + esc(S[t.k] || '') + '</div>' + pic + (q.tag ? '<p class="pnote"><b>' + esc(q.tag) + '</b></p>' : '') + '<div class="msent">' + sent(q, st.done) + '</div><div class="popts"></div>';
       if (st.done) h += '<div class="pbanner ' + (st.ok ? 'ok' : 'no') + '">' + (st.ok ? 'RIGHT!' : 'NOT QUITE') + '</div>' +
         (!st.ok ? '<div class="pans small">' + esc(q.opts[q.ans]) + '</div>' : '') +
-        (S.whyShow !== false && q.why ? '<p class="pnote"><b>' + esc(S.whyLabel || 'WHY?') + '</b> ' + esc(q.why) + '</p>' : '') + '<p class="pnote">Say it out loud.</p>';
+        (q.tense ? '<div class="plabel">' + esc(q.tense) + '</div>' : '') + (S.whyShow !== false && q.why ? '<p class="pnote"><b>' + esc(S.whyLabel || 'WHY?') + '</b> ' + esc(q.why) + '</p>' : '') + '<p class="pnote">Say it out loud.</p>';
       body.innerHTML = h;
       if (!st.done) {
         choices(body.querySelector('.popts'), q.opts.map(function (o, i) { return { text: o, ok: i === q.ans }; }), function (o) {
