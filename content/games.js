@@ -69,6 +69,12 @@ WU.content.games = [
     unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['◀ LEFT', 'RIGHT ▶', 'POINT!'] },
   { id: 'matchup', skills: ['reading'], name: 'Match Up', hook: 'Five beginnings, five endings. Match the halves!', trains: 'Reading for meaning · grammar in context', color: '#ffe600', added: '2026-12-07',
     unit: ['', 'Unit 13 · Healthy Bodies', 'Unit 15 · Digital Life', 'Unit 15 · City or Country?'], levels: [1, 3], preview: ['1 ...', '... C', '1C 2A'] },
+  { id: 'snowman', skills: ['writing', 'vocab'], name: 'Melting Snowman', hook: 'Guess the letters before the snowman melts!', trains: 'Spelling · words from your units', color: '#8fdcff', added: '2026-12-12',
+    unit: ['Unit 4 · My Things', 'Unit 16 · Amazing Animals', 'Unit 17 · Talented', 'Unit 17 · Getting the Message'], levels: [0, 3], preview: ['S _ O W M _ N', 'A B C', 'SAVED!'] },
+  { id: 'letters', skills: ['writing', 'vocab'], name: 'Letter Race', hook: 'One letter, five topics. Write a word for each, fast!', trains: 'Writing words from your units · spelling · first letters', color: '#ff9a1f', added: '2026-12-12',
+    unit: ['Unit 4 · My Things', 'Unit 16 · Amazing Animals', 'Unit 17 · Talented', 'Unit 17 · Getting the Message'], levels: [0, 3], preview: ['B', 'COLOURS', 'FAMILY', 'GO!'] },
+  { id: 'dictation', skills: ['reading', 'writing'], name: 'Running Dictation', hook: 'The runner reads and remembers. The writer writes it down!', trains: 'Reading to remember · spelling · whole sentences', color: '#33c24d', added: '2026-12-12',
+    unit: ['Unit 2 · My Family', 'Unit 16 · Amazing Animals', 'Unit 17 · Talented', 'Unit 17 · Getting the Message'], levels: [0, 3], preview: ['PEEK!', 'RUN', 'WRITE', 'SWAP!'] },
   /* ---------- Grammar games: one grammar point each (in the Grammar menu) ---------- */
   { id: 'articles', skills: ['grammar'], grammar: true, hidden: true, name: 'Article Showdown', hook: '3, 2, 1... fingers up: a, an, the or nothing?', trains: 'Articles: a / an / the / no article', color: '#c6ff00' },
   { id: 'flash', skills: ['grammar'], grammar: true, name: 'Flash Room', hook: "Look fast. It's gone. What was there?", trains: 'There is / There are · was / were', color: '#00e5c7', levels: [0, 3] },

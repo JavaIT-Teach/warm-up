@@ -7,6 +7,10 @@ WU.content.chat = [
   /* ---------- 0. Beginner (A1) ---------- */
   {
     questions: [
+      { id: "wk1212-a1-c-how-old-u1", ask: "How old are you?", answer: "I'm ___.", report: "___ is ___.", pic: "cake" },
+      { id: "wk1212-a1-c-got-brother-sister-u4", ask: "Have you got a brother or a sister?", answer: "Yes, I have. / No, I haven't.", report: "___ has got a ___.", pic: "sister" },
+      { id: "wk1212-a1-c-bag-colour-u0", ask: "What colour is your bag?", answer: "My bag is ___.", report: "___'s bag is ___.", pic: "bag" },
+      { id: "wk1212-a1-c-tired-u2", ask: "Are you tired today?", answer: "Yes, I am. / No, I'm not.", report: "___ is tired today.", pic: "bed" },
       { id: "a1-c-like-football", ask: "Do you like football?", answer: "Yes, I do. / No, I don't.", report: "___ likes football.", pic: "football" },
       { id: "a1-c-play-games", ask: "Do you play computer games?", answer: "Yes, I do. / No, I don't.", report: "___ plays computer games.", pic: "a-games" },
       { id: "a1-c-can-drive", ask: "Can you drive?", answer: "Yes, I can. / No, I can't.", report: "___ can drive.", pic: "a-drive" },

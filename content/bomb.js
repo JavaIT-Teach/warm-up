@@ -27,6 +27,10 @@ WU.content.bomb = [
     rule: "One word is OK. Pointing is OK!",
     tickRule: "One word. Pass it on!",
     cats: [
+      { id: "wk1212-a1-things-in-my-bag-u4", name: "My bag", tag: "bag", icon: "wallet", frame: "I've got ___.", examples: ["wallet", { w: "keys", art: "", pic: "key" }, { w: "water bottle", art: "a", pic: "bottle" }, "chocolate"] },
+      { id: "wk1212-a1-cold-day-clothes-u4", name: "Clothes for a cold day", tag: "clothes", icon: "scarf", frame: "I've got ___.", examples: ["scarf", "gloves", "hat", { w: "coat", art: "a", pic: "jacket" }] },
+      { id: "wk1212-a1-people-in-my-family-u2", name: "My family", tag: "family", icon: "family", frame: "This is my ___.", examples: ["mother", "father", "sister", "brother"] },
+      { id: "wk1212-a1-classroom-things-u0", name: "Things in the classroom", tag: "school", icon: "book", frame: "This is ___.", examples: [{ w: "rubber", art: "a", pic: "eraser" }, "ruler", "pencil", "desk"] },
       { id: "a1-animals", name: "Animals", tag: "animal", icon: "cat" },
       { id: "a1-pets", name: "Pets", tag: "pet", icon: "dog" },
       { id: "a1-farm-animals", name: "Farm animals", tag: "farm", icon: "cow" },
@@ -100,6 +104,10 @@ WU.content.bomb = [
     rule: "Say one word. Pass it on. Don't get caught holding it.",
     tickRule: "One word each. Keep it moving!",
     cats: [
+      { id: "wk1212-a2-nature-places-u15", name: "Places in nature (a lake, a cliff...)" },
+      { id: "wk1212-a2-wild-and-farm-animals-u16", name: "Wild animals and farm animals" },
+      { id: "wk1212-a2-weather-words-u15", name: "Weather words (foggy, icy...)" },
+      { id: "wk1212-a2-what-you-were-doing-u15", name: "What you were doing at 8 o'clock last night" },
       { id: "a2-health-problems-u13", name: "Health problems (a headache...)" },
       { id: "a2-advice-for-a-cold-u13", name: "Advice for someone with a cold (You should...)" },
       { id: "a2-things-you-download-u12", name: "Things you download (games...)" },
@@ -190,6 +198,10 @@ WU.content.bomb = [
     rule: "One word or a short phrase. Pass it on.",
     tickRule: "Keep it moving!",
     cats: [
+      { id: "wk1212-a2p-experiment-verbs-u16", name: "Verbs for experiments (stir, pour...)" },
+      { id: "wk1212-a2p-people-in-the-arts-u17", name: "People in the arts (an actor, a poet...)" },
+      { id: "wk1212-a2p-pour-peel-wrap-u16", name: "Things you can pour, peel or wrap" },
+      { id: "wk1212-a2p-famous-inventions-u16", name: "Famous inventions and inventors" },
       { id: "a2p-computer-phrases-u15", name: "Things you do on a computer (upload photos...)" },
       { id: "a2p-things-you-turn-on-off-u15", name: "Things you turn on or turn off" },
       { id: "a2p-already-done-today-u13", name: "Things you've already done today" },
@@ -278,6 +290,10 @@ WU.content.bomb = [
     rule: "Say a full sentence. Then pass it on.",
     tickRule: "Full sentences. Keep it moving!",
     cats: [
+      { id: "wk1212-b1-things-people-complain-about-u17", name: "Things people complain about" },
+      { id: "wk1212-b1-ways-to-keep-in-touch-u17", name: "Ways to keep in touch with friends" },
+      { id: "wk1212-b1-red-carpet-u16", name: "People and things on the red carpet" },
+      { id: "wk1212-b1-someone-told-me-u16", name: "Things people told you this week (She said...)" },
       { id: "b1-city-not-country-u15", name: "Things you find in a city, not in the country" },
       { id: "b1-natural-world-u15", name: "Things in the natural world (a valley...)" },
       { id: "b1-ingredients-favourite-dish-u14", name: "Ingredients for your favourite dish" },

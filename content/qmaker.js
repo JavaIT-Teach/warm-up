@@ -1,7 +1,7 @@
 /* Warm Up: content for QUESTION MAKER (writing + grammar). The board shows an ANSWER with one part marked
    ("I got my new computer [last weekend]."). Everyone writes the question that the answer answers, on paper, before the time
    bar runs out. Space shows the model question; a picked student reads theirs.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-12-07).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-12-07; topped up 2026-12-12).
    items[level]: { id, unit, ans, q, focus }
      ans = the answer; put [brackets] round the part the question asks about (it is highlighted). q = the model question;
      other right questions after " | " (the first one is shown on the board, all of them on the teacher screen and phone).
@@ -11,7 +11,7 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.qmaker = [
   /* ---------- 0. Beginner (A1): no material yet (the newest Beginner group started on Dec 4) ---------- */
   { items: [] },
-  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies ---------- */
+  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies, Unit 15 Mysteries in Nature, Unit 16 Amazing Animals (Part 1) ---------- */
   {
     items: [
       { id: "a2-qm-noodles", unit: "Unit 11 · Eating Out", ans: "I had [noodles] for lunch.", q: "What did you have for lunch?", focus: "past simple questions" },
@@ -21,10 +21,16 @@ WU.content.qmaker = [
       { id: "a2-qm-my-sister", unit: "Unit 12 · The Latest Technology", ans: "[My sister] has got the newest phone in our family.", q: "Who has got the newest phone in your family?", focus: "superlatives" },
       { id: "a2-qm-headache", unit: "Unit 13 · Healthy Bodies", ans: "I've got [a headache].", q: "What's the matter? | What's wrong? | What's the matter with you?", focus: "illness" },
       { id: "a2-qm-go-to-bed", unit: "Unit 13 · Healthy Bodies", ans: "You should [go to bed and rest].", q: "What should I do?", focus: "should / shouldn't" },
-      { id: "a2-qm-three-times", unit: "Unit 13 · Healthy Bodies", ans: "I go running [three times a week].", q: "How often do you go running?", focus: "how often" }
+      { id: "a2-qm-three-times", unit: "Unit 13 · Healthy Bodies", ans: "I go running [three times a week].", q: "How often do you go running?", focus: "how often" },
+      { id: "a2-qm-at-eight", unit: "Unit 15 · Mysteries in Nature", ans: "I was [watching TV] at 8 o'clock last night.", q: "What were you doing at 8 o'clock last night? | What were you doing at 8 o'clock?", focus: "past continuous questions" },
+      { id: "a2-qm-footprints", unit: "Unit 15 · Mysteries in Nature", ans: "The explorers saw [footprints] in the snow.", q: "What did the explorers see in the snow? | What did the explorers see?", focus: "past simple questions" },
+      { id: "a2-qm-foggy", unit: "Unit 15 · Mysteries in Nature", ans: "It was [foggy] at Loch Ness.", q: "What was the weather like at Loch Ness? | What was the weather like?", focus: "weather" },
+      { id: "a2-qm-jack-walking", unit: "Unit 16 · Amazing Animals", ans: "Jack was [walking in the mountains] when he saw the bears.", q: "What was Jack doing when he saw the bears?", focus: "past simple and past continuous" },
+      { id: "a2-qm-in-may", unit: "Unit 16 · Amazing Animals", ans: "Jack was walking in the mountains [in May].", q: "When was Jack walking in the mountains?", focus: "past continuous questions" },
+      { id: "a2-qm-mountain-lion", unit: "Unit 16 · Amazing Animals", ans: "A [mountain lion] jumped onto Jack's back.", q: "What jumped onto Jack's back?", focus: "past simple questions" }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life, Unit 16 Amazing Science, Unit 17 Talented (Part 1) ---------- */
   {
     items: [
       { id: "a2p-qm-finished-yet", unit: "Unit 13 · Mixed Feelings", ans: "[Yes,] I've already finished my homework.", q: "Have you finished your homework yet?", focus: "present perfect: just, already, yet" },
@@ -34,10 +40,16 @@ WU.content.qmaker = [
       { id: "a2p-qm-who-appeared", unit: "Unit 14 · On Screen", ans: "[Jennifer Lawrence] is the actress who appeared in that film.", q: "Who is the actress who appeared in that film? | Who appeared in that film?", focus: "relative clauses" },
       { id: "a2p-qm-owned-by", unit: "Unit 15 · Digital Life", ans: "Instagram is owned by [Meta].", q: "Who is Instagram owned by? | Who owns Instagram?", focus: "present simple passive" },
       { id: "a2p-qm-made-in", unit: "Unit 15 · Digital Life", ans: "Most smartphones are made [in Asia].", q: "Where are most smartphones made?", focus: "present simple passive" },
-      { id: "a2p-qm-podcasts", unit: "Unit 15 · Digital Life", ans: "I use my phone [to listen to podcasts].", q: "What do you use your phone for?", focus: "computer phrases" }
+      { id: "a2p-qm-podcasts", unit: "Unit 15 · Digital Life", ans: "I use my phone [to listen to podcasts].", q: "What do you use your phone for?", focus: "computer phrases" },
+      { id: "a2p-qm-water-boils", unit: "Unit 16 · Amazing Science", ans: "If you heat water to 100°C, [it boils].", q: "What happens if you heat water to 100°C? | What happens when you heat water to 100°C?", focus: "zero conditional" },
+      { id: "a2p-qm-if-it-rains", unit: "Unit 16 · Amazing Science", ans: "If it rains, [we'll stay at home].", q: "What will you do if it rains?", focus: "first conditional" },
+      { id: "a2p-qm-taylor", unit: "Unit 16 · Amazing Science", ans: "Taylor Wilson invented [a nuclear fusion reactor].", q: "What did Taylor Wilson invent?", focus: "past simple questions" },
+      { id: "a2p-qm-gallery", unit: "Unit 17 · Talented", ans: "Her paintings are shown [in a gallery].", q: "Where are her paintings shown?", focus: "present simple passive" },
+      { id: "a2p-qm-ghostwriter", unit: "Unit 17 · Talented", ans: "Her novels are written [by a ghostwriter].", q: "Who are her novels written by? | Who writes her novels?", focus: "present simple passive" },
+      { id: "a2p-qm-stunt-double", unit: "Unit 17 · Talented", ans: "[A stunt double] does the dangerous actions in the film.", q: "Who does the dangerous actions in the film?", focus: "present simple questions" }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country? ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country?, Unit 16 Lights, Camera, Action!, Unit 17 Getting the Message (Part 1) ---------- */
   {
     items: [
       { id: "b1-qm-photo-taken", unit: "Unit 13 · #NoFilter", ans: "The photo was taken [at the Oscars].", q: "Where was the photo taken?", focus: "past simple passive" },
@@ -47,7 +59,13 @@ WU.content.qmaker = [
       { id: "b1-qm-grandmother", unit: "Unit 14 · Let's Cook!", ans: "[My grandmother], who lives in Samarkand, makes the best plov.", q: "Who makes the best plov?", focus: "non-defining relative clauses" },
       { id: "b1-qm-rather-live", unit: "Unit 15 · City or Country?", ans: "I'd rather live [in the country] because there's less pollution.", q: "Where would you rather live? | Would you rather live in the city or in the country?", focus: "would rather" },
       { id: "b1-qm-moved-out", unit: "Unit 15 · City or Country?", ans: "We moved out of the city [two years ago].", q: "When did you move out of the city?", focus: "phrasal verbs" },
-      { id: "b1-qm-catch-up", unit: "Unit 15 · City or Country?", ans: "I usually catch up with my friends [at the weekend].", q: "When do you usually catch up with your friends?", focus: "phrasal verbs" }
+      { id: "b1-qm-catch-up", unit: "Unit 15 · City or Country?", ans: "I usually catch up with my friends [at the weekend].", q: "When do you usually catch up with your friends?", focus: "phrasal verbs" },
+      { id: "b1-qm-comes-out", unit: "Unit 16 · Lights, Camera, Action!", ans: "The film comes out [next Friday].", q: "When does the film come out? | When is the film coming out?", focus: "phrasal verbs" },
+      { id: "b1-qm-lead-role", unit: "Unit 16 · Lights, Camera, Action!", ans: "Evan took the lead role [in Round of your Life].", q: "Which film did Evan take the lead role in? | What film did Evan take the lead role in?", focus: "past simple questions" },
+      { id: "b1-qm-dad-said", unit: "Unit 16 · Lights, Camera, Action!", ans: "My dad said [he had really enjoyed the performance].", q: "What did your dad say? | What did your dad say about the performance?", focus: "reported speech" },
+      { id: "b1-qm-apologised", unit: "Unit 17 · Getting the Message", ans: "I apologised [for being late].", q: "What did you apologise for?", focus: "verb + preposition" },
+      { id: "b1-qm-complained", unit: "Unit 17 · Getting the Message", ans: "She complained [about the food].", q: "What did she complain about?", focus: "verb + preposition" },
+      { id: "b1-qm-keep-in-touch", unit: "Unit 17 · Getting the Message", ans: "I keep in touch with my friends [by sending messages].", q: "How do you keep in touch with your friends?", focus: "present simple questions" }
     ]
   },
   /* ---------- 4. IELTS 1: no groups at this level yet ---------- */

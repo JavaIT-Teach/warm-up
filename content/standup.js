@@ -7,6 +7,10 @@ WU.content.standup = [
   /* ---------- 0. Beginner (A1) ---------- */
   {
     sentences: [
+      { id: "wk1212-a1-s-got-a-brother-u4", text: "Stand up if you've got a brother.", pic: "brother", follow: "His name is ___." },
+      { id: "wk1212-a1-s-keys-in-bag-u4", text: "Stand up if you've got keys in your bag.", pic: "key", follow: "I've got ___ keys." },
+      { id: "wk1212-a1-s-got-a-scarf-u4", text: "Stand up if you've got a scarf.", pic: "scarf", follow: "My scarf is ___." },
+      { id: "wk1212-a1-s-hungry-u2", text: "Stand up if you're hungry.", pic: "banana", follow: "I've got ___ in my bag." },
       { id: "a1-s-stand-up-if-you-have-a", text: "Stand up if you have a cat.", pic: "cat", follow: "My cat is ___." },
       { id: "a1-s-stand-up-if-you-have-a-2", text: "Stand up if you have a dog.", pic: "dog", follow: "My dog is ___." },
       { id: "a1-s-stand-up-if-you-like-pizza", text: "Stand up if you like pizza.", pic: "pizza", follow: "I like pizza with ___." },

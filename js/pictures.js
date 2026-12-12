@@ -484,7 +484,10 @@
     ['signpost', 'signpost', 'road choice', 'r 46 30 8 66 N|g Y 12,22 24,10 52,10 52,34 24,34|g B 88,50 76,38 48,38 48,62 76,62'],
     ['puzzle', 'puzzle', 'toy', 'p B M10 32 L36 32 Q30 16 44 16 Q58 16 52 32 L78 32 L78 56 Q94 50 94 64 Q94 78 78 72 L78 94 L10 94 Z'],
     ['traffic lights', 'traffic lights', 'road city', 'r 46 84 8 14 Z|r 32 4 36 82 K 6|c 50 20 9 R|c 50 44 9 Y|c 50 68 9 G'],
-    ['fire', 'fire', 'hot scienceday', 'l 24 92 76 80 s=M w=8|l 24 80 76 92 s=M w=8|p O M50 4 Q72 28 72 46 Q80 38 80 28 Q96 54 84 76 Q72 92 50 92 Q28 92 16 76 Q6 54 22 36 Q24 48 32 52 Q28 28 50 4 Z|p Y* M50 48 Q64 64 62 78 Q58 88 50 88 Q40 88 38 78 Q36 64 50 48 Z']
+    ['fire', 'fire', 'hot scienceday', 'l 24 92 76 80 s=M w=8|l 24 80 76 92 s=M w=8|p O M50 4 Q72 28 72 46 Q80 38 80 28 Q96 54 84 76 Q72 92 50 92 Q28 92 16 76 Q6 54 22 36 Q24 48 32 52 Q28 28 50 4 Z|p Y* M50 48 Q64 64 62 78 Q58 88 50 88 Q40 88 38 78 Q36 64 50 48 Z'],
+    ['fog', 'fog', 'nature grey', 'p E M22 56 Q6 56 8 42 Q10 28 26 30 Q28 10 50 12 Q66 2 76 20 Q94 20 92 38 Q92 56 74 56 Z|p - M6 52 Q28 44 50 52 Q72 60 94 52 s=A w=9|p - M10 70 Q32 62 54 70 Q76 78 94 70 s=A w=9|p - M6 88 Q28 80 50 88 Q72 96 90 88 s=A w=9'],
+    ['forest', 'forest', 'place nature green', 'r 16 70 8 22 N|r 46 66 8 26 N|r 76 70 8 22 N|g D 20,18 38,72 2,72|g G 50,6 72,68 28,68|g D 80,18 98,72 62,72'],
+    ['lake', 'lake', 'place nature water', 'g A 4,54 26,20 48,54|g Z 36,54 62,14 88,54|p G M2 50 L98 50 L98 98 L2 98 Z|e 50 72 42 18 U|p - M28 70 Q34 66 40 70 M56 78 Q62 74 68 78 s=B w=3']
   ];
 
   /* ---------- grammar: article and plural for every picture name ----------

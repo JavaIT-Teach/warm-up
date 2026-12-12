@@ -11,6 +11,10 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.partners = [
   /* 0. Beginner (A1): verb + picture partners. [phrase, picture id] = the tile shows that picture. */
   { words: [
+    /* Weekly words (2026-12-12): taught units for the new group (Unit 2 My Family, Unit 4 My Things p.28-29). Only be / have got. */
+    { id: 'wk0-1212-got', word: 'got', unit: 'Unit 4 · My Things', added: '2026-12-12', p: [['have got a [phone]', 'phone'], ['has got a [watch]', 'watch'], ['have got [keys]', 'key'], ['has got a [hat]', 'hat'], ['have got a [wallet]', 'wallet'], ['has got a [camera]', 'camera']], question: 'What have you got in your bag today?', trap: 'she have got' },
+    { id: 'wk0-1212-nice', word: 'nice', unit: 'Unit 2 · My Family', added: '2026-12-12', p: [['a nice hat', 'hat'], ['a nice scarf', 'scarf'], ['nice gloves', 'gloves'], ['a nice bag', 'bag'], ['a nice teacher', 'teacher'], ['nice friends', 'friends']], question: 'Have you got a nice bag? What colour is it?', trap: 'a nice gloves' },
+    { id: 'wk0-1212-happy', word: 'happy', unit: 'Unit 2 · My Family', added: '2026-12-12', p: [['a happy baby', 'baby'], ['a happy family', 'family'], ['Happy birthday!', 'cake'], ['a happy mum', 'mother'], ['a happy dad', 'father'], ['happy friends', 'friends']], question: 'Are you happy today? Is your family happy?', trap: 'I happy' },
     /* Weekly words (2026-11-28): taught units (Unit 11 My Digital Life, Unit 12 Working Life). */
     { id: 'wk0-1128-work', word: 'work', unit: 'Unit 12 · Working Life', added: '2026-11-28', p: [['work in a hospital', 'hospital'], ['work on a farm', 'farm'], ['work in a café', 'coffee'], ['work in a shop', 'shop'], ['work at home', 'house'], ['work in a school', 'school']], question: 'Where do people in your family work?', trap: 'work in a farm' },
     { id: 'wk0-1128-drive', word: 'drive', unit: 'Unit 12 · Working Life', added: '2026-11-28', p: [['drive a lorry', 'truck'], ['drive a taxi', 'taxi'], ['drive a bus', 'bus'], ['drive a car', 'car'], ['drive to the beach', 'beach'], ['drive home', 'house']], question: 'Can you drive? Who drives in your family?', trap: 'drive a bike' },
@@ -36,6 +40,10 @@ WU.content.partners = [
   ] },
   /* 1. Elementary (A2): picture partners too. */
   { words: [
+    /* Weekly words (2026-12-12): taught units (Unit 15 Mysteries in Nature, Unit 16 Amazing Animals Part 1). */
+    { id: 'wk1-1212-day', word: 'day', unit: 'Unit 15 · Mysteries in Nature', added: '2026-12-12', p: [['a sunny day', 'sun'], ['a rainy day', 'rain'], ['a windy day', 'wind'], ['a snowy day', 'snow'], ['a cloudy day', 'cloud'], ['a foggy day', 'fog']], question: 'What do you like doing on a rainy day? And on a sunny day?', trap: 'in a rainy day' },
+    { id: 'wk1-1212-walk', word: 'walk', unit: 'Unit 15 · Mysteries in Nature', added: '2026-12-12', p: [['walk in the mountains', 'mountain'], ['walk on the beach', 'beach'], ['walk in the forest', 'forest'], ['walk round the lake', 'lake'], ['walk in the snow', 'snow'], ['walk in the rain', 'rain']], question: 'Where do you like walking? Who were you with last time?', trap: 'walk in mountains' },
+    { id: 'wk1-1212-animal', word: 'animal', unit: 'Unit 16 · Amazing Animals', added: '2026-12-12', p: [['a wild animal', 'lion'], ['a farm animal', 'chicken'], ['a big animal', 'elephant'], ['a small animal', 'mouse'], ['animals in the mountains', 'mountain'], ['animals in the forest', 'forest']], question: 'Which wild animals and farm animals live in Uzbekistan?', trap: 'a home animal' },
     /* Weekly words (2026-12-05): taught units (Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies). */
     { id: 'wk1-1205-glass', word: 'glass', unit: 'Unit 11 · Eating Out', added: '2026-12-05', p: [['a glass of [water]', 'water'], ['a glass of [milk]', 'milk'], ['a glass of [cola]', 'cola'], ['a glass of [lemonade]', 'lemon'], ['a glass of [apple juice]', 'apple'], ['a glass of [orange juice]', 'orange']], question: 'What do you drink with your lunch?', trap: 'a glass of tea' },
     { id: 'wk1-1205-download', word: 'download', unit: 'Unit 12 · The Latest Technology', added: '2026-12-05', p: [['download games', 'a-games'], ['download music', 'guitar'], ['download videos', 'TV'], ['download photos', 'camera'], ['download books', 'book'], ['download an app', 'phone']], question: 'What do you download on your phone?', trap: 'download in internet' },
@@ -67,6 +75,11 @@ WU.content.partners = [
   ] },
   /* 2. Pre-Intermediate (A2+) */
   { words: [
+    /* Weekly words (2026-12-12): taught units (Unit 16 Amazing Science, Unit 17 Talented Part 1). */
+    { id: 'wk2-1212-experiment', word: 'experiment', unit: 'Unit 16 · Amazing Science', added: '2026-12-12', p: ['do an experiment', 'carry out an experiment', 'a science experiment', 'a simple experiment', 'the results of the experiment', 'a dangerous experiment'], question: 'What experiment do you remember from school? Why?', trap: 'make an experiment' },
+    { id: 'wk2-1212-water', word: 'water', unit: 'Unit 16 · Amazing Science', added: '2026-12-12', p: ['boil water', 'pour water', 'fill a bottle with water', 'float on water', 'stir the water', 'cover it with water'], question: 'How do you make tea or coffee? Explain the steps.', trap: 'cook water' },
+    { id: 'wk2-1212-talented', word: 'talented', unit: 'Unit 17 · Talented', added: '2026-12-12', p: ['a talented actor', 'a talented artist', 'a talented writer', 'a talented painter', 'young and talented', 'a talented performer'], question: 'Do you know someone young and talented? What can they do?', trap: 'a talent actor' },
+    { id: 'wk2-1212-perform', word: 'perform', unit: 'Unit 17 · Talented', added: '2026-12-12', p: ['perform on stage', 'perform in front of an audience', 'perform a song', 'perform live', 'perform a dance', 'perform on tour'], question: 'Have you ever performed on stage? How did you feel?', trap: 'perform on the scene' },
     /* Weekly words (2026-12-05): taught units (Unit 13 Mixed Feelings, Unit 15 Digital Life). */
     { id: 'wk2-1205-mood', word: 'mood', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05', p: ['in a good mood', 'in a bad mood', 'put me in a good mood', 'put me in a bad mood', 'change my mood', 'not in the mood'], question: 'What puts you in a bad mood? And a good mood?', trap: 'in good mood' },
     { id: 'wk2-1205-password', word: 'password', unit: 'Unit 15 · Digital Life', added: '2026-12-05', p: ['a strong password', 'change your password', 'forget your password', 'share your password', 'enter your password', 'a secret password'], question: 'How often do you change your passwords? Why?', trap: 'put a password' },
@@ -98,6 +111,11 @@ WU.content.partners = [
   ] },
   /* 3. Intermediate (B1) */
   { words: [
+    /* Weekly words (2026-12-12): taught units (Unit 16 Lights, Camera, Action!, Unit 17 Getting the Message Part 1). */
+    { id: 'wk3-1212-film', word: 'film', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12', p: ['an animated film', 'a feature film', 'direct a film', 'appear in a film', 'the film comes out', 'a film director'], question: 'What is the best animated film you have seen? When did it come out?', trap: 'take off a film' },
+    { id: 'wk3-1212-performance', word: 'performance', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12', p: ['a great performance', 'a live performance', 'give a performance', 'an amazing performance', 'enjoy the performance', 'a performance in a musical'], question: 'Tell us about a great performance you saw, live or on screen.', trap: 'make a performance' },
+    { id: 'wk3-1212-message', word: 'message', unit: 'Unit 17 · Getting the Message', added: '2026-12-12', p: ['send a message', 'a text message', 'a message in a bottle', 'leave a message', 'reply to a message', 'get a message'], question: 'What was the last message you got? Did you reply?', trap: 'answer on a message' },
+    { id: 'wk3-1212-call', word: 'call', unit: 'Unit 17 · Getting the Message', added: '2026-12-12', p: ['give someone a call', 'make a call', 'a phone call', 'a video call', 'miss a call', 'return a call'], question: 'Who do you give a call to every week? Do you prefer calls or messages?', trap: 'call to my mum' },
     /* Weekly words (2026-12-05): taught units (Unit 14 Let's Cook!, Unit 15 City or Country?). */
     { id: 'wk3-1205-city', word: 'city', unit: 'Unit 15 · City or Country?', added: '2026-12-05', p: ['the city centre', 'city life', 'a busy city', 'a historic city', 'live in the city', 'a capital city'], question: 'What do you like and dislike about city life?', trap: 'live in city' },
     { id: 'wk3-1205-pollution', word: 'pollution', unit: 'Unit 15 · City or Country?', added: '2026-12-05', p: ['air pollution', 'noise pollution', 'cause pollution', 'reduce pollution', 'too much pollution', 'pollution in the city'], question: 'What can people do to reduce pollution in your city?', trap: 'many pollution' },

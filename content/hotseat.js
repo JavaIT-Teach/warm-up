@@ -7,6 +7,11 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.hotseat = [
   /* ---------- 0. Beginner (A1) ---------- */
   { words: [
+      { id: "wk1212-a1-h-wallet-u4", pic: "wallet" },
+      { id: "wk1212-a1-h-scarf-u4", pic: "scarf" },
+      { id: "wk1212-a1-h-gloves-u4", pic: "gloves" },
+      { id: "wk1212-a1-h-watch-u1", pic: "watch" },
+      { id: "wk1212-a1-h-coat-u4", text: "coat", pic: "jacket" },
       { id: "a1-h-cat", pic: "cat" },
       { id: "a1-h-dog", pic: "dog" },
       { id: "a1-h-fish", pic: "fish" },
@@ -97,6 +102,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 1. Elementary (A2) ---------- */
   { words: [
+      { id: "wk1212-a2-h-lake-u15", text: "lake" },
+      { id: "wk1212-a2-h-cliff-u15", text: "cliff" },
+      { id: "wk1212-a2-h-footprint-u15", text: "footprint" },
+      { id: "wk1212-a2-h-insect-u16", text: "insect" },
+      { id: "wk1212-a2-h-bear-u16", text: "bear", pic: "bear" },
+      { id: "wk1212-a2-h-lion-u16", text: "lion", pic: "lion" },
       { id: "a2-h-keyboard-u12", text: "keyboard" },
       { id: "a2-h-games-console-u12", text: "games console" },
       { id: "a2-h-headache-u13", text: "headache" },
@@ -190,6 +201,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   { words: [
+      { id: "wk1212-a2p-h-scientist-u16", text: "scientist", banned: "science, experiment, job" },
+      { id: "wk1212-a2p-h-invention-u16", text: "invention", banned: "invent, new, idea" },
+      { id: "wk1212-a2p-h-gallery-u17", text: "gallery", banned: "paintings, art, museum" },
+      { id: "wk1212-a2p-h-sculpture-u17", text: "sculpture", banned: "art, stone, artist" },
+      { id: "wk1212-a2p-h-stunt-double-u17", text: "stunt double", banned: "actor, film, dangerous" },
+      { id: "wk1212-a2p-h-audience-u17", text: "audience", banned: "people, watch, theatre" },
       { id: "a2p-h-password-u15", text: "password", banned: "secret, letters, numbers" },
       { id: "a2p-h-virus-u15", text: "virus", banned: "computer, ill, delete" },
       { id: "a2p-h-podcast-u15", text: "podcast", banned: "listen, radio, download" },
@@ -281,6 +298,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 3. Intermediate (B1) ---------- */
   { words: [
+      { id: "wk1212-b1-h-red-carpet-u16", text: "red carpet", banned: "film, stars, walk" },
+      { id: "wk1212-b1-h-paparazzi-u16", text: "paparazzi", banned: "photos, famous, cameras" },
+      { id: "wk1212-b1-h-lead-role-u16", text: "lead role", banned: "actor, main, film" },
+      { id: "wk1212-b1-h-animated-film-u16", text: "animated film", banned: "cartoon, drawings, children" },
+      { id: "wk1212-b1-h-message-in-a-bottle-u17", text: "message in a bottle", banned: "sea, write, glass" },
+      { id: "wk1212-b1-h-apologise-u17", text: "apologise", banned: "sorry, mistake, say" },
       { id: "b1-h-wildlife-u15", text: "wildlife", banned: "animals, plants, nature" },
       { id: "b1-h-valley-u15", text: "valley", banned: "mountains, river, low" },
       { id: "b1-h-ruins-u15", text: "ruins", banned: "old, buildings, castle" },

@@ -1,13 +1,13 @@
 /* Warm Up: content for CLUE BY CLUE (reading + vocabulary). A word from the taught units hides behind five written
    clues, from vague to easy. The clues appear one by one; the fewer clues the class needs, the more points (5, 4, 3...).
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-28; topped up 2026-12-05).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-28; topped up 2026-12-12).
    cards[level]: { id, word, unit, pic, c1 ... c5 }
      word = the answer. pic = optional picture (library id), shown with the answer where the level shows pictures.
      c1 ... c5 = the clues, hardest first (empty = not used; at least 2). unit = the taught unit (tag).
    Clues use only words the group has been taught. id is PERMANENT: never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.clues = [
-  /* ---------- 0. Beginner (A1): Unit 11 My Digital Life, Unit 12 Working Life ---------- */
+  /* ---------- 0. Beginner (A1): Unit 11 My Digital Life, Unit 12 Working Life; Unit 0 In the Classroom, Unit 1 All About Me, Unit 2 My Family, Unit 4 My Things p.28-29 (added 2026-12-12) ---------- */
   {
     cards: [
       { id: 'a1-cb-firefighter', word: 'firefighter', unit: 'Unit 12 · Working Life', pic: 'firefighter',
@@ -25,10 +25,20 @@ WU.content.clues = [
       { id: 'a1-cb-fitness-tracker', word: 'fitness tracker', unit: 'Unit 11 · My Digital Life', pic: 'watch',
         c1: "It's technology.", c2: "It's very small.", c3: 'You wear it every day.', c4: "It's good for sport.", c5: 'It counts your steps.' },
       { id: 'a1-cb-concert', word: 'concert', unit: 'Unit 11 · My Digital Life', pic: 'microphone',
-        c1: "It's entertainment.", c2: 'There are a lot of people.', c3: 'Fans love it.', c4: 'A band plays songs.', c5: 'You go to it and see people making music.' }
+        c1: "It's entertainment.", c2: 'There are a lot of people.', c3: 'Fans love it.', c4: 'A band plays songs.', c5: 'You go to it and see people making music.' },
+      { id: "a1-cb-ruler", word: "ruler", unit: "Unit 0 · In the Classroom", pic: "ruler", c1: "It's in the classroom.", c2: "It's on my desk.", c3: "It's in my pencil case.", c4: "It isn't a pen or a pencil.", c5: "R - U - L - E - R" },
+      { id: "a1-cb-apple", word: "apple", unit: "Unit 0 · In the Classroom", pic: "apple", c1: "It's in my bag.", c2: "It's red or green.", c3: "It isn't an orange.", c4: "It's an ... A - P - P ...", c5: "A - P - P - L - E" },
+      { id: "a1-cb-pencil-case", word: "pencil case", unit: "Unit 0 · In the Classroom", pic: "pencil", c1: "It's in my bag.", c2: "It's red, blue or black.", c3: "My pens are in it.", c4: "My pencils are in it too.", c5: "It's a pencil ___." },
+      { id: "a1-cb-camera", word: "camera", unit: "Unit 1 · All About Me", pic: "camera", c1: "I've got one in my bag.", c2: "It's black.", c3: "It isn't a phone.", c4: "It's for photos.", c5: "C - A - M - E - R - A" },
+      { id: "a1-cb-mexico", word: "Mexico", unit: "Unit 1 · All About Me", pic: "", c1: "It's a country.", c2: "It isn't Spain.", c3: "Bella is from this country.", c4: "The nationality is Mexican.", c5: "M - E - X - I - C - O" },
+      { id: "a1-cb-brother", word: "brother", unit: "Unit 2 · My Family", pic: "brother", c1: "He's in my family.", c2: "He isn't my dad.", c3: "He's a boy.", c4: "He's my mum's son, but he isn't me!", c5: "Oscar is Ruby's ___." },
+      { id: "a1-cb-baby", word: "baby", unit: "Unit 2 · My Family", pic: "baby", c1: "He or she is in my family.", c2: "He or she is very hungry!", c3: "He or she is tired too.", c4: "Oscar is one. He's a ___.", c5: "B - A - B - Y" },
+      { id: "a1-cb-cold", word: "cold", unit: "Unit 2 · My Family", pic: "cold", c1: "It's a feeling.", c2: "It's December.", c3: "I've got a coat, a hat and gloves.", c4: "I'm not hot. I'm ___.", c5: "C - O - L - D" },
+      { id: "a1-cb-gloves", word: "gloves", unit: "Unit 4 · My Things", pic: "gloves", c1: "They're clothes.", c2: "They're in my bag.", c3: "They're black or brown.", c4: "I've got a hat, a scarf and ___.", c5: "G - L - O - V - E - S" },
+      { id: "a1-cb-water-bottle", word: "water bottle", unit: "Unit 4 · My Things", pic: "bottle", c1: "It's in my bag.", c2: "It's blue.", c3: "It isn't a banana.", c4: "Water is in it.", c5: "It's a water ___." }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies (added 2026-12-05) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 11 Eating Out, Unit 12 The Latest Technology, Unit 13 Healthy Bodies (added 2026-12-05), Unit 15 Mysteries in Nature, Unit 16 Amazing Animals Part 1 (added 2026-12-12) ---------- */
   {
     cards: [
       { id: "a2-cb-hospital", word: "hospital", unit: "Unit 13 · Healthy Bodies", pic: "hospital", c1: "It's a place.", c2: "It's open day and night.", c3: "There are a lot of beds in it.", c4: "Doctors and nurses work there.", c5: "You go there when you've got a broken arm." },
@@ -49,10 +59,16 @@ WU.content.clues = [
       { id: 'a2-cb-keyboard', word: 'keyboard', unit: 'Unit 12 · The Latest Technology', pic: 'computer',
         c1: "It's technology.", c2: "It's part of a computer.", c3: 'It has a lot of letters.', c4: "It's next to the mouse.", c5: 'You type on it.' },
       { id: 'a2-cb-e-reader', word: 'e-reader', unit: 'Unit 12 · The Latest Technology', pic: 'book',
-        c1: "It's technology.", c2: "It's smaller than a laptop.", c3: "It's lighter than a book.", c4: 'You can have hundreds of books in it.', c5: 'You read books on it.' }
+        c1: "It's technology.", c2: "It's smaller than a laptop.", c3: "It's lighter than a book.", c4: 'You can have hundreds of books in it.', c5: 'You read books on it.' },
+      { id: "a2-cb-island", word: "island", unit: "Unit 15 · Mysteries in Nature", pic: "island", c1: "It's a geographical feature.", c2: "It can be long and wide.", c3: "You often go there by boat.", c4: "There are often beaches on it.", c5: "It's land with water all around it." },
+      { id: "a2-cb-foggy", word: "foggy", unit: "Unit 15 · Mysteries in Nature", pic: "", c1: "It's a weather word.", c2: "It's an adjective.", c3: "When it's like this, you can't see very far.", c4: "Peter couldn't see Nessie because it was ___.", c5: "It's the adjective from fog." },
+      { id: "a2-cb-loch", word: "loch", unit: "Unit 15 · Mysteries in Nature", pic: "", c1: "It's a Scottish word.", c2: "It's long, wide and deep.", c3: "Some people say a monster lives in one.", c4: "The most famous one is Loch Ness.", c5: "It means lake in Scotland." },
+      { id: "a2-cb-bear", word: "bear", unit: "Unit 16 · Amazing Animals", pic: "bear", c1: "It's a wild animal.", c2: "It's big and strong.", c3: "It lives in forests and mountains.", c4: "It's often brown or black.", c5: "In the story, a mother one helped Jack." },
+      { id: "a2-cb-elephant", word: "elephant", unit: "Unit 16 · Amazing Animals", pic: "elephant", c1: "It's a wild animal.", c2: "It's very big and heavy.", c3: "It's grey.", c4: "It can help people move heavy things.", c5: "It's got a very long nose." },
+      { id: "a2-cb-rabbit", word: "rabbit", unit: "Unit 16 · Amazing Animals", pic: "rabbit", c1: "It's an animal.", c2: "It can be wild, a farm animal or a pet.", c3: "It's small and it can run fast.", c4: "It's got long ears.", c5: "It loves carrots." }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life (added 2026-12-05) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life (added 2026-12-05), Unit 16 Amazing Science, Unit 17 Talented Part 1 (added 2026-12-12) ---------- */
   {
     cards: [
       { id: "a2p-cb-password", word: "password", unit: "Unit 15 · Digital Life", pic: "", c1: "You need it every day, but nobody can see it.", c2: "It's a secret.", c3: "Some people use 123456, but that's a bad idea.", c4: "You shouldn't share it with anyone.", c5: "You type it to open your email or your phone." },
@@ -75,10 +91,16 @@ WU.content.clues = [
       { id: 'a2p-cb-put-off', word: 'put off', unit: 'Unit 13 · Mixed Feelings', pic: '',
         c1: "It's a phrasal verb.", c2: 'Lots of students do it with their homework.', c3: "People do it with things they don't want to do.", c4: 'I always ___ my homework until Sunday night.', c5: 'It means: decide to do something later.' },
       { id: 'a2p-cb-extra', word: 'extra', unit: 'Unit 14 · On Screen', pic: '',
-        c1: "It's a person.", c2: 'You can see this person in films.', c3: "This person doesn't usually speak.", c4: 'You often see this person behind the main actors.', c5: "It's a person in a film who isn't a main actor." }
+        c1: "It's a person.", c2: 'You can see this person in films.', c3: "This person doesn't usually speak.", c4: 'You often see this person behind the main actors.', c5: "It's a person in a film who isn't a main actor." },
+      { id: "a2p-cb-scientist", word: "scientist", unit: "Unit 16 · Amazing Science", pic: "", c1: "It's a person.", c2: "This person carries out experiments.", c3: "Marie Curie and Einstein were famous ones.", c4: "Some of them win the Nobel Prize.", c5: "It's the person word from 'science'." },
+      { id: "a2p-cb-stir", word: "stir", unit: "Unit 16 · Amazing Science", pic: "", c1: "It's a verb.", c2: "You do it in the kitchen and in experiments.", c3: "You usually use a spoon.", c4: "You do it to your coffee after you add sugar.", c5: "It means move a spoon round and round in a liquid." },
+      { id: "a2p-cb-inventor", word: "inventor", unit: "Unit 16 · Amazing Science", pic: "", c1: "It's a person.", c2: "Taylor Wilson is a young one.", c3: "This person makes something new.", c4: "This person's new thing is called an invention.", c5: "It's the person word from 'invent'." },
+      { id: "a2p-cb-gallery", word: "gallery", unit: "Unit 17 · Talented", pic: "", c1: "It's a place.", c2: "You can visit one in most big cities.", c3: "It's usually quiet inside.", c4: "Paintings and sculptures are shown there.", c5: "It's where art is shown." },
+      { id: "a2p-cb-ghostwriter", word: "ghostwriter", unit: "Unit 17 · Talented", pic: "", c1: "It's a person.", c2: "This person's work is a secret.", c3: "Famous people sometimes pay this person.", c4: "This person writes a book for someone else.", c5: "Everyone thinks the celebrity wrote the book, but this person did." },
+      { id: "a2p-cb-stunt-double", word: "stunt double", unit: "Unit 17 · Talented", pic: "", c1: "It's a person.", c2: "You see this person in films, but you don't know it.", c3: "This person has to be very brave.", c4: "Daniel Craig has got one.", c5: "This person does the dangerous actions instead of the lead actor." }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country? (added 2026-12-05) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country? (added 2026-12-05), Unit 16 Lights, Camera, Action!, Unit 17 Getting the Message Part 1 (added 2026-12-12) ---------- */
   {
     cards: [
       { id: "b1-cb-pollution", word: "pollution", unit: "Unit 15 · City or Country?", pic: "", c1: "It's a problem in many places.", c2: "Cars and factories cause it.", c3: "It can make people ill.", c4: "There's usually more of it in the city than in the country.", c5: "It's dirty air, water or land." },
@@ -101,7 +123,13 @@ WU.content.clues = [
       { id: 'b1-cb-in-advance', word: 'in advance', unit: 'Unit 13 · #NoFilter', pic: '',
         c1: "It's a phrase with in.", c2: "It's about time.", c3: 'Tickets are often bought this way.', c4: "It's a good idea for flights and concerts.", c5: 'It means before something happens.' },
       { id: 'b1-cb-employee', word: 'employee', unit: "Unit 14 · Let's Cook!", pic: '',
-        c1: "It's a person.", c2: 'This person has a boss.', c3: 'This person is paid every month.', c4: 'This person works for a company.', c5: "It's someone who is paid to work for a person or company." }
+        c1: "It's a person.", c2: 'This person has a boss.', c3: 'This person is paid every month.', c4: 'This person works for a company.', c5: "It's someone who is paid to work for a person or company." },
+      { id: "b1-cb-soundtrack", word: "soundtrack", unit: "Unit 16 · Lights, Camera, Action!", pic: "", c1: "It's a film word.", c2: "You hear it, but you don't see it.", c3: "It's often sold separately from the film.", c4: "Some are more famous than the films.", c5: "It's the music of a film." },
+      { id: "b1-cb-paparazzi", word: "paparazzi", unit: "Unit 16 · Lights, Camera, Action!", pic: "", c1: "They're people.", c2: "They're often found near the red carpet.", c3: "They're usually carrying cameras.", c4: "Celebrities often try to avoid them.", c5: "They're photographers who follow famous people." },
+      { id: "b1-cb-director", word: "director", unit: "Unit 16 · Lights, Camera, Action!", pic: "", c1: "It's a person.", c2: "This person is in charge on the film set.", c3: "This person tells the actors what to do.", c4: "Evan, 16, is one of the youngest people to do this job on a feature film.", c5: "It's the person who directs a film." },
+      { id: "b1-cb-apologise", word: "apologise", unit: "Unit 17 · Getting the Message", pic: "", c1: "It's a verb of communication.", c2: "It's followed by 'for'.", c3: "People do it after they've done something wrong.", c4: "It isn't always easy to do it.", c5: "It means say sorry." },
+      { id: "b1-cb-remind", word: "remind", unit: "Unit 17 · Getting the Message", pic: "", c1: "It's a verb of communication.", c2: "It's followed by a person and 'to'.", c3: "Parents often do it when children forget things.", c4: "Could you ___ me to buy some milk?", c5: "It means help someone remember something." },
+      { id: "b1-cb-message-bottle", word: "message in a bottle", unit: "Unit 17 · Getting the Message", pic: "", c1: "It's an unusual way to communicate.", c2: "It can travel for years.", c3: "It's usually found on a beach.", c4: "Nobody knows who will read it.", c5: "You write a note, put it in a bottle and throw it into the sea." }
     ]
   },
   /* ---------- 4-6. IELTS: not made for these levels ---------- */

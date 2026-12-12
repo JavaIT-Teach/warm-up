@@ -55,6 +55,9 @@ WU.content.tug = [
     ] },
   /* ---------- 1. Elementary (A2) ---------- */
   { topics: [
+      { id: "wk1212-a2-t-mountains-vs-island-u15", left: "a holiday in the mountains", leftPic: "mountain", right: "a holiday on an island", rightPic: "island" },
+      { id: "wk1212-a2-t-sunny-vs-snowy-u15", left: "sunny weather", leftPic: "sun", right: "snowy weather", rightPic: "snow" },
+      { id: "wk1212-a2-t-wild-vs-farm-animals-u16", left: "wild animals", leftPic: "lion", right: "farm animals", rightPic: "chicken" },
       { id: "a2-t-street-food-vs-restaurant-u11", left: "street food", leftPic: "hot dog", right: "a restaurant", rightPic: "chef" },
       { id: "a2-t-laptop-vs-smartphone-u12", left: "a laptop", leftPic: "computer", right: "a smartphone", rightPic: "phone" },
       { id: "a2-t-running-vs-swimming-u13", left: "running", leftPic: "a-run", right: "swimming", rightPic: "a-swim" },
@@ -105,6 +108,9 @@ WU.content.tug = [
     ] },
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   { topics: [
+      { id: "wk1212-a2p-t-science-vs-arts-u16", left: "science subjects", leftPic: "microscope", right: "arts subjects", rightPic: "a-draw" },
+      { id: "wk1212-a2p-t-novel-vs-biography-u17", left: "a novel", leftPic: "book", right: "a biography", rightPic: "a-read" },
+      { id: "wk1212-a2p-t-actor-vs-author-u17", left: "being an actor", leftPic: "camera", right: "being an author", rightPic: "a-write" },
       { id: "a2p-t-comedy-vs-horror-u14", left: "comedies", leftPic: "balloon", right: "horror films", rightPic: "moon" },
       { id: "a2p-t-podcasts-vs-videos-u15", left: "podcasts", leftPic: "microphone", right: "videos", rightPic: "TV" },
       { id: "a2p-t-free-apps-vs-paid-apps-u15", left: "free apps", leftPic: "phone", right: "apps you pay for", rightPic: "money" },
@@ -155,6 +161,9 @@ WU.content.tug = [
     ] },
   /* ---------- 3. Intermediate (B1) ---------- */
   { topics: [
+      { id: "wk1212-b1-t-face-to-face-vs-online-u17", left: "chatting face to face", leftPic: "friends", right: "chatting online", rightPic: "phone" },
+      { id: "wk1212-b1-t-animated-vs-real-actors-u16", left: "animated films", leftPic: "a-draw", right: "films with real actors", rightPic: "camera" },
+      { id: "wk1212-b1-t-director-vs-lead-role-u16", left: "directing a film", leftPic: "camera", right: "playing the lead role", rightPic: "star" },
       { id: "b1-t-historic-vs-modern-city-u15", left: "a historic city", leftPic: "city", right: "a modern city", rightPic: "traffic lights" },
       { id: "b1-t-cooking-at-home-vs-eating-out-u14", left: "cooking at home", leftPic: "a-cook", right: "eating out", rightPic: "chef" },
       { id: "b1-t-open-spaces-vs-facilities-u15", left: "open spaces and wildlife", leftPic: "tree", right: "shops and facilities nearby", rightPic: "shop" },

@@ -14,8 +14,24 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
     /* ---------- 1. Elementary (A2): not made for this level ---------- */
     { words: [] },
     /* ---------- 2. Pre-Intermediate (A2+): everyday things, places, jobs ---------- */
-    /* Weekly words (2026-12-05): taught units (Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life). They play first for 14 days. */
+    /* Weekly words (2026-12-12): taught units (Unit 15 Digital Life, Unit 16 Amazing Science, Unit 17 Talented Part 1). They play first for 14 days. */
     { words: [
+      { id: 'ewk2-1212-experiment', text: 'experiment', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-inventor', text: 'inventor', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-electrician', text: 'electrician', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-achievement', text: 'achievement', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-float', text: 'float', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-peel', text: 'peel', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-blow-up', text: 'blow up', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
+      { id: 'ewk2-1212-audience', text: 'audience', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-gallery', text: 'gallery', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-sculpture', text: 'sculpture', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-biography', text: 'biography', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-poet', text: 'poet', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-stunt-double', text: 'stunt double', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-ghostwriter', text: 'ghostwriter', unit: 'Unit 17 · Talented', added: '2026-12-12' },
+      { id: 'ewk2-1212-plug-in', text: 'plug in', unit: 'Unit 15 · Digital Life', added: '2026-12-12' },
+      /* Weekly words (2026-12-05): taught units (Unit 13 Mixed Feelings, Unit 14 On Screen, Unit 15 Digital Life). They play first for 14 days. */
       { id: 'ewk2-1205-hopeful', text: 'hopeful', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
       { id: 'ewk2-1205-relaxed', text: 'relaxed', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
       { id: 'ewk2-1205-confused', text: 'confused', unit: 'Unit 13 · Mixed Feelings', added: '2026-12-05' },
@@ -95,8 +111,24 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
       ['tired', 'tired'], ['hungry', 'hungry'], ['angry', 'angry'], ['bored', 'bored'], ['scared', 'scared']
     ])) },
     /* ---------- 3. Intermediate (B1): work, travel, media, life events ---------- */
-    /* Weekly words (2026-12-05): taught units (Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country?). They play first for 14 days. */
+    /* Weekly words (2026-12-12): taught units (Unit 15 City or Country?, Unit 16 Lights, Camera, Action!, Unit 17 Getting the Message Part 1). They play first for 14 days. */
     { words: [
+      { id: 'ewk3-1212-soundtrack', text: 'soundtrack', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-red-carpet', text: 'red carpet', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-paparazzi', text: 'paparazzi', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-lead-role', text: 'lead role', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-musical', text: 'musical', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-come-out', text: 'come out', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-animated', text: 'animated', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
+      { id: 'ewk3-1212-apologise', text: 'apologise', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-complain', text: 'complain', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-promise', text: 'promise', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-warn', text: 'warn', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-keep-in-touch', text: 'keep in touch', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-face-to-face', text: 'face to face', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-message-in-a-bottle', text: 'message in a bottle', unit: 'Unit 17 · Getting the Message', added: '2026-12-12' },
+      { id: 'ewk3-1212-crowded', text: 'crowded', unit: 'Unit 15 · City or Country?', added: '2026-12-12' },
+      /* Weekly words (2026-12-05): taught units (Unit 13 #NoFilter, Unit 14 Let's Cook!, Unit 15 City or Country?). They play first for 14 days. */
       { id: 'ewk3-1205-wildlife', text: 'wildlife', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
       { id: 'ewk3-1205-valley', text: 'valley', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },
       { id: 'ewk3-1205-ruins', text: 'ruins', unit: 'Unit 15 · City or Country?', added: '2026-12-05' },

@@ -438,3 +438,39 @@ body.phone button { color: var(--ink); }
 .ggpchips { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
 .ggpchips .pchoice { width: 100%; }
 mark.mclue { background: #ffe600; color: inherit; padding: 0 3px; box-shadow: inset 0 -4px 0 #ff4fc3; }
+/* Melting Snowman, Letter Race, Running Dictation (weekly games of 2026-12-12) */
+.smp-top { display: flex; align-items: center; gap: 12px; }
+.smp-man { flex: none; width: 96px; height: 144px; background: #dff1ff; border: 3px solid var(--ink); }
+.smp-man .smsvg { width: 100%; height: 100%; }
+.smp-man .smpart { transform-box: fill-box; transform-origin: 50% 100%; }
+.smp-man .smpart.gone { opacity: 0; }
+.smp-man .smhead.gone, .smp-man .smmid.gone, .smp-man .smbody.gone { opacity: .9; transform: scale(1.3, .08); }
+.smp-man .smsun { transform-box: fill-box; transform-origin: center; }
+.smp-clue { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.smp-pic { width: 72px; height: 72px; }
+.smp-pic .pic, .smp-pic svg { width: 100%; height: 100%; }
+.smp-word { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }
+.smp-w { display: flex; gap: 4px; }
+.smp-t { width: 28px; height: 36px; display: flex; align-items: center; justify-content: center; background: #fff; border: 3px solid var(--ink); font-family: var(--display); font-size: 22px; }
+.smp-t.on { background: var(--lime); }
+.smp-t.miss { background: #ffd0d0; color: #c4122a; }
+.smp-ch { font-family: var(--display); font-size: 22px; }
+.smp-keys { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.smp-key { height: 44px; background: #fff; border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); font: inherit; font-family: var(--display); font-size: 22px; color: var(--ink); touch-action: manipulation; }
+.smp-key.right { background: var(--lime); opacity: .5; }
+.smp-key.wrong { background: #ff8a8a; opacity: .35; }
+.lrp-bar { min-height: 10px; }
+.lrp-head { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.lrp-letter { width: 72px; height: 72px; display: flex; align-items: center; justify-content: center; background: #fff; border: 4px solid var(--ink); box-shadow: 5px 5px 0 #ff9a1f; font-family: var(--display); font-size: 52px; }
+.lrp-row { display: flex; flex-direction: column; gap: 4px; }
+.lrp-res { padding: 8px 12px; border: 3px solid var(--ink); background: #fff; font-size: 18px; font-weight: 800; }
+.lrp-res i { font-style: normal; font-weight: 700; font-size: 15px; }
+.lrp-res.ok { background: var(--lime); }
+.lrp-res.maybe { background: #fff3b0; }
+.lrp-res.no, .lrp-res.none { background: #ffd2c4; }
+.rdp-line { min-height: 64px; justify-content: center; text-align: center; font-size: 20px; }
+.rdp-cover { color: #999; font-family: var(--display); letter-spacing: .1em; }
+.rdp-res { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.rdp-res span { padding: 2px 8px; border: 2px solid var(--ink); font-weight: 800; }
+.rdp-res .ok { background: var(--lime); }
+.rdp-res .no { background: #ffd2c4; }
