@@ -1,5 +1,5 @@
 /* Warm Up: content for WORD HUNT (reading). A letter grid hides words from the last lessons; the class reads the clues,
-   finds the words and shows where they are. Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-04).
+   finds the words and shows where they are. Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-12).
    sets[level]  : { id, name }  one puzzle per set (N = next set). name is shown above the clues.
    words[level] : { id, set, word, clue, pic }
      set  = the id of its set. word = the hidden word (letters only are used in the grid; max the grid size).
@@ -8,9 +8,13 @@
    id is PERMANENT: teacher edits (Edit mode) point at it. Never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.hunt = [
-  /* ---------- 0. Beginner (A1): Unit 7 My Day to Unit 14 Out and About ---------- */
+  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12) ---------- */
   {
     sets: [
+      { id: "a1-wh-set-u0-classroom", name: "Unit 0 · Classroom" },
+      { id: "a1-wh-set-u1-objects", name: "Unit 1 · Objects" },
+      { id: "a1-wh-set-u2-family", name: "Unit 2 · My family" },
+      { id: "a1-wh-set-u4-things", name: "Unit 4 · My things" },
       { id: "a1-wh-set-u14-transport", name: "Unit 14 · Transport" },
       { id: "a1-wh-set-u12-cafe", name: "Unit 12 · In a café" },
       { id: "a1-wh-set-u12-jobs", name: "Unit 12 · Jobs" },
@@ -22,6 +26,42 @@ WU.content.hunt = [
       { id: "a1-wh-set-day", name: "Unit 7 · My day" }
     ],
     words: [
+      { id: "a1-wh-u0-pen", set: "a1-wh-set-u0-classroom", word: "pen", clue: "a classroom object", pic: "pen" },
+      { id: "a1-wh-u0-pencil", set: "a1-wh-set-u0-classroom", word: "pencil", clue: "a classroom object", pic: "pencil" },
+      { id: "a1-wh-u0-ruler", set: "a1-wh-set-u0-classroom", word: "ruler", clue: "a classroom object", pic: "ruler" },
+      { id: "a1-wh-u0-rubber", set: "a1-wh-set-u0-classroom", word: "rubber", clue: "a classroom object", pic: "eraser" },
+      { id: "a1-wh-u0-book", set: "a1-wh-set-u0-classroom", word: "book", clue: "a classroom object", pic: "book" },
+      { id: "a1-wh-u0-desk", set: "a1-wh-set-u0-classroom", word: "desk", clue: "a classroom object", pic: "desk" },
+      { id: "a1-wh-u0-board", set: "a1-wh-set-u0-classroom", word: "board", clue: "The teacher is at the ___.", pic: "" },
+      { id: "a1-wh-u0-apple", set: "a1-wh-set-u0-classroom", word: "apple", clue: "a fruit: red or green", pic: "apple" },
+      { id: "a1-wh-u0-orange", set: "a1-wh-set-u0-classroom", word: "orange", clue: "a fruit and a colour", pic: "orange" },
+      { id: "a1-wh-u1-phone", set: "a1-wh-set-u1-objects", word: "phone", clue: "What's your ___ number?", pic: "phone" },
+      { id: "a1-wh-u1-photo", set: "a1-wh-set-u1-objects", word: "photo", clue: "This is a ___ of my family.", pic: "camera" },
+      { id: "a1-wh-u1-camera", set: "a1-wh-set-u1-objects", word: "camera", clue: "an object", pic: "camera" },
+      { id: "a1-wh-u1-watch", set: "a1-wh-set-u1-objects", word: "watch", clue: "an object", pic: "watch" },
+      { id: "a1-wh-u1-chair", set: "a1-wh-set-u1-objects", word: "chair", clue: "an object", pic: "chair" },
+      { id: "a1-wh-u1-bag", set: "a1-wh-set-u1-objects", word: "bag", clue: "an object", pic: "bag" },
+      { id: "a1-wh-u1-table", set: "a1-wh-set-u1-objects", word: "table", clue: "an object", pic: "table" },
+      { id: "a1-wh-u1-dad", set: "a1-wh-set-u1-objects", word: "dad", clue: "my mum and my ___", pic: "father" },
+      { id: "a1-wh-u1-friends", set: "a1-wh-set-u1-objects", word: "friends", clue: "They're my ___.", pic: "friends" },
+      { id: "a1-wh-u2-mum", set: "a1-wh-set-u2-family", word: "mum", clue: "my ___ and my dad", pic: "mother" },
+      { id: "a1-wh-u2-brother", set: "a1-wh-set-u2-family", word: "brother", clue: "Oscar is Ruby's ___.", pic: "brother" },
+      { id: "a1-wh-u2-sister", set: "a1-wh-set-u2-family", word: "sister", clue: "Ruby is Oscar's ___.", pic: "sister" },
+      { id: "a1-wh-u2-son", set: "a1-wh-set-u2-family", word: "son", clue: "a boy: mum and dad's ___", pic: "" },
+      { id: "a1-wh-u2-daughter", set: "a1-wh-set-u2-family", word: "daughter", clue: "a girl: mum and dad's ___", pic: "" },
+      { id: "a1-wh-u2-baby", set: "a1-wh-set-u2-family", word: "baby", clue: "Oscar is one. He's a ___.", pic: "baby" },
+      { id: "a1-wh-u2-wife", set: "a1-wh-set-u2-family", word: "wife", clue: "husband and ___", pic: "" },
+      { id: "a1-wh-u2-husband", set: "a1-wh-set-u2-family", word: "husband", clue: "___ and wife", pic: "" },
+      { id: "a1-wh-u2-parents", set: "a1-wh-set-u2-family", word: "parents", clue: "mum and dad", pic: "family" },
+      { id: "a1-wh-u4-wallet", set: "a1-wh-set-u4-things", word: "wallet", clue: "My money is in it.", pic: "wallet" },
+      { id: "a1-wh-u4-keys", set: "a1-wh-set-u4-things", word: "keys", clue: "I've got my ___.", pic: "key" },
+      { id: "a1-wh-u4-chocolate", set: "a1-wh-set-u4-things", word: "chocolate", clue: "Mmm! I've got ___.", pic: "chocolate" },
+      { id: "a1-wh-u4-banana", set: "a1-wh-set-u4-things", word: "banana", clue: "a yellow fruit", pic: "banana" },
+      { id: "a1-wh-u4-gloves", set: "a1-wh-set-u4-things", word: "gloves", clue: "They're on my hands.", pic: "gloves" },
+      { id: "a1-wh-u4-scarf", set: "a1-wh-set-u4-things", word: "scarf", clue: "It's long and it's red.", pic: "scarf" },
+      { id: "a1-wh-u4-hat", set: "a1-wh-set-u4-things", word: "hat", clue: "It's on my head.", pic: "hat" },
+      { id: "a1-wh-u4-coat", set: "a1-wh-set-u4-things", word: "coat", clue: "I'm cold. I haven't got my ___.", pic: "jacket" },
+      { id: "a1-wh-u4-football", set: "a1-wh-set-u4-things", word: "football", clue: "a ball", pic: "football" },
       { id: "a1-wh-u14-car", set: "a1-wh-set-u14-transport", word: "car", clue: "transport", pic: "car" },
       { id: "a1-wh-u14-taxi", set: "a1-wh-set-u14-transport", word: "taxi", clue: "a yellow car: you pay the driver", pic: "taxi" },
       { id: "a1-wh-u14-train", set: "a1-wh-set-u14-transport", word: "train", clue: "transport", pic: "train" },
@@ -97,9 +137,11 @@ WU.content.hunt = [
       { id: "a1-wh-school", set: "a1-wh-set-day", word: "school", clue: "walk to ___", pic: "school" }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 13 Healthy Bodies ---------- */
+  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12) ---------- */
   {
     sets: [
+      { id: "a2-wh-set-u15-places", name: "Unit 15 · Geographical features" },
+      { id: "a2-wh-set-u16-animals", name: "Unit 16 · Animals" },
       { id: "a2-wh-set-u13-ill", name: "Unit 13 · Illness" },
       { id: "a2-wh-set-u12-tech", name: "Unit 12 · Technology" },
       { id: "a2-wh-set-u11-food", name: "Unit 11 · Food" },
@@ -111,6 +153,25 @@ WU.content.hunt = [
       { id: "a2-wh-set-verbs", name: "Unit 7 · Past simple" }
     ],
     words: [
+      { id: "a2-wh-u15-lake", set: "a2-wh-set-u15-places", word: "lake", clue: "Loch Ness is a ___ in Scotland.", pic: "" },
+      { id: "a2-wh-u15-river", set: "a2-wh-set-u15-places", word: "river", clue: "The Amu Darya is a long ___.", pic: "" },
+      { id: "a2-wh-u15-mountain", set: "a2-wh-set-u15-places", word: "mountain", clue: "very high: Chimgan is one", pic: "mountain" },
+      { id: "a2-wh-u15-field", set: "a2-wh-set-u15-places", word: "field", clue: "a farm has got a lot of them", pic: "" },
+      { id: "a2-wh-u15-cliff", set: "a2-wh-set-u15-places", word: "cliff", clue: "very high, next to the sea", pic: "" },
+      { id: "a2-wh-u15-island", set: "a2-wh-set-u15-places", word: "island", clue: "land with water all around it", pic: "island" },
+      { id: "a2-wh-u15-beach", set: "a2-wh-set-u15-places", word: "beach", clue: "sand next to the sea", pic: "beach" },
+      { id: "a2-wh-u15-forest", set: "a2-wh-set-u15-places", word: "forest", clue: "a lot of trees", pic: "tree" },
+      { id: "a2-wh-u15-snow", set: "a2-wh-set-u15-places", word: "snow", clue: "white and cold: the Yeti's footprints were in it", pic: "snow" },
+      { id: "a2-wh-u16-monkey", set: "a2-wh-set-u16-animals", word: "monkey", clue: "a wild animal: it climbs trees", pic: "monkey" },
+      { id: "a2-wh-u16-insect", set: "a2-wh-set-u16-animals", word: "insect", clue: "a very small animal with six legs", pic: "ant" },
+      { id: "a2-wh-u16-chicken", set: "a2-wh-set-u16-animals", word: "chicken", clue: "a farm animal: it gives us eggs", pic: "chicken" },
+      { id: "a2-wh-u16-bear", set: "a2-wh-set-u16-animals", word: "bear", clue: "The mother ___ helped Jack.", pic: "bear" },
+      { id: "a2-wh-u16-elephant", set: "a2-wh-set-u16-animals", word: "elephant", clue: "a big grey wild animal", pic: "elephant" },
+      { id: "a2-wh-u16-duck", set: "a2-wh-set-u16-animals", word: "duck", clue: "a farm animal: it swims", pic: "duck" },
+      { id: "a2-wh-u16-lion", set: "a2-wh-set-u16-animals", word: "lion", clue: "A mountain ___ jumped onto Jack's back.", pic: "lion" },
+      { id: "a2-wh-u16-mouse", set: "a2-wh-set-u16-animals", word: "mouse", clue: "a very small animal: cats like it!", pic: "mouse" },
+      { id: "a2-wh-u16-rabbit", set: "a2-wh-set-u16-animals", word: "rabbit", clue: "a pet with long ears", pic: "rabbit" },
+      { id: "a2-wh-u16-rat", set: "a2-wh-set-u16-animals", word: "rat", clue: "like a mouse, but bigger", pic: "" },
       { id: "a2-wh-u13-headache", set: "a2-wh-set-u13-ill", word: "headache", clue: "I've got a ___. My head hurts.", pic: "" },
       { id: "a2-wh-u13-temperature", set: "a2-wh-set-u13-ill", word: "temperature", clue: "I've got a ___. I'm very hot.", pic: "thermometer" },
       { id: "a2-wh-u13-toothache", set: "a2-wh-set-u13-ill", word: "toothache", clue: "I've got ___.", pic: "toothache" },
@@ -190,9 +251,11 @@ WU.content.hunt = [
       { id: "a2-wh-slept", set: "a2-wh-set-verbs", word: "slept", clue: "sleep → ?", pic: "" }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 15 Digital Life ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 17 Talented Part 1 (16, 17 added 2026-12-12) ---------- */
   {
     sets: [
+      { id: "a2p-wh-set-u16-experiments", name: "Unit 16 · Doing experiments" },
+      { id: "a2p-wh-set-u17-arts", name: "Unit 17 · Arts and entertainment" },
       { id: "a2p-wh-set-u15-computer", name: "Unit 15 · Computer phrases" },
       { id: "a2p-wh-set-u14-screen", name: "Unit 14 · TV and film" },
       { id: "a2p-wh-set-u13-feel", name: "Unit 13 · Moods and feelings" },
@@ -203,6 +266,27 @@ WU.content.hunt = [
       { id: "a2p-wh-set-money", name: "Unit 9 · Money and shopping" }
     ],
     words: [
+      { id: "a2p-wh-u16-blow", set: "a2p-wh-set-u16-experiments", word: "blow", clue: "___ on hot soup to cool it", pic: "" },
+      { id: "a2p-wh-u16-tie", set: "a2p-wh-set-u16-experiments", word: "tie", clue: "___ your hair back", pic: "" },
+      { id: "a2p-wh-u16-rub", set: "a2p-wh-set-u16-experiments", word: "rub", clue: "___ your hands together to warm them", pic: "" },
+      { id: "a2p-wh-u16-fill", set: "a2p-wh-set-u16-experiments", word: "fill", clue: "___ a glass with water", pic: "" },
+      { id: "a2p-wh-u16-stir", set: "a2p-wh-set-u16-experiments", word: "stir", clue: "move it round with a spoon", pic: "" },
+      { id: "a2p-wh-u16-cover", set: "a2p-wh-set-u16-experiments", word: "cover", clue: "___ the food with a plate", pic: "" },
+      { id: "a2p-wh-u16-boil", set: "a2p-wh-set-u16-experiments", word: "boil", clue: "Water does this at 100 degrees.", pic: "" },
+      { id: "a2p-wh-u16-pour", set: "a2p-wh-set-u16-experiments", word: "pour", clue: "___ the hot water into a cup", pic: "" },
+      { id: "a2p-wh-u16-wrap", set: "a2p-wh-set-u16-experiments", word: "wrap", clue: "___ a present in paper", pic: "" },
+      { id: "a2p-wh-u16-shake", set: "a2p-wh-set-u16-experiments", word: "shake", clue: "move it quickly up and down", pic: "" },
+      { id: "a2p-wh-u17-actor", set: "a2p-wh-set-u17-arts", word: "actor", clue: "a person who performs in films and plays", pic: "" },
+      { id: "a2p-wh-u17-author", set: "a2p-wh-set-u17-arts", word: "author", clue: "a person who writes books", pic: "" },
+      { id: "a2p-wh-u17-audience", set: "a2p-wh-set-u17-arts", word: "audience", clue: "the people who watch a show", pic: "" },
+      { id: "a2p-wh-u17-director", set: "a2p-wh-set-u17-arts", word: "director", clue: "the person who tells the actors what to do", pic: "" },
+      { id: "a2p-wh-u17-studio", set: "a2p-wh-set-u17-arts", word: "studio", clue: "where an artist works", pic: "" },
+      { id: "a2p-wh-u17-gallery", set: "a2p-wh-set-u17-arts", word: "gallery", clue: "a place where art is shown", pic: "" },
+      { id: "a2p-wh-u17-painter", set: "a2p-wh-set-u17-arts", word: "painter", clue: "an artist who paints pictures", pic: "" },
+      { id: "a2p-wh-u17-sculpture", set: "a2p-wh-set-u17-arts", word: "sculpture", clue: "art made of stone, metal or wood", pic: "" },
+      { id: "a2p-wh-u17-biography", set: "a2p-wh-set-u17-arts", word: "biography", clue: "the true story of someone's life", pic: "" },
+      { id: "a2p-wh-u17-novel", set: "a2p-wh-set-u17-arts", word: "novel", clue: "a long story about imaginary people", pic: "" },
+      { id: "a2p-wh-u17-poetry", set: "a2p-wh-set-u17-arts", word: "poetry", clue: "what a poet writes", pic: "" },
       { id: "a2p-wh-u15-password", set: "a2p-wh-set-u15-computer", word: "password", clue: "secret letters and numbers", pic: "" },
       { id: "a2p-wh-u15-virus", set: "a2p-wh-set-u15-computer", word: "virus", clue: "It can make your computer stop working.", pic: "" },
       { id: "a2p-wh-u15-upload", set: "a2p-wh-set-u15-computer", word: "upload", clue: "___ photos to the internet", pic: "" },
@@ -280,9 +364,11 @@ WU.content.hunt = [
       { id: "a2p-wh-regret", set: "a2p-wh-set-money", word: "regret", clue: "Feel sorry you did something: I ___ buying it.", pic: "" }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 15 City or Country? ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12) ---------- */
   {
     sets: [
+      { id: "b1-wh-set-u16-film", name: "Unit 16 · Film" },
+      { id: "b1-wh-set-u17-message", name: "Unit 17 · Verbs of communication" },
       { id: "b1-wh-set-u15-world", name: "Unit 15 · Artificial and natural world" },
       { id: "b1-wh-set-u14-cook", name: "Unit 14 · Verbs for cooking" },
       { id: "b1-wh-set-u13-social", name: "Unit 13 · Social media" },
@@ -293,6 +379,24 @@ WU.content.hunt = [
       { id: "b1-wh-set-tech", name: "Unit 9 · Technology" }
     ],
     words: [
+      { id: "b1-wh-u16-animated", set: "b1-wh-set-u16-film", word: "animated", clue: "___ films are made with drawings or computer images.", pic: "" },
+      { id: "b1-wh-u16-recording", set: "b1-wh-set-u16-film", word: "recording", clue: "a film, song or sound that is kept", pic: "" },
+      { id: "b1-wh-u16-appear", set: "b1-wh-set-u16-film", word: "appear", clue: "be seen in a film or on TV", pic: "" },
+      { id: "b1-wh-u16-role", set: "b1-wh-set-u16-film", word: "role", clue: "an actor's part in a film", pic: "" },
+      { id: "b1-wh-u16-director", set: "b1-wh-set-u16-film", word: "director", clue: "the person who directs a film", pic: "" },
+      { id: "b1-wh-u16-soundtrack", set: "b1-wh-set-u16-film", word: "soundtrack", clue: "the music of a film", pic: "" },
+      { id: "b1-wh-u16-musical", set: "b1-wh-set-u16-film", word: "musical", clue: "a film or show with a lot of songs", pic: "" },
+      { id: "b1-wh-u16-paparazzi", set: "b1-wh-set-u16-film", word: "paparazzi", clue: "photographers who follow famous people", pic: "" },
+      { id: "b1-wh-u16-performance", set: "b1-wh-set-u16-film", word: "performance", clue: "how well an actor plays a role", pic: "" },
+      { id: "b1-wh-u17-apologise", set: "b1-wh-set-u17-message", word: "apologise", clue: "say sorry (for something)", pic: "" },
+      { id: "b1-wh-u17-complain", set: "b1-wh-set-u17-message", word: "complain", clue: "say you aren't happy (about something)", pic: "" },
+      { id: "b1-wh-u17-remind", set: "b1-wh-set-u17-message", word: "remind", clue: "help someone remember", pic: "" },
+      { id: "b1-wh-u17-warn", set: "b1-wh-set-u17-message", word: "warn", clue: "tell someone about a danger", pic: "" },
+      { id: "b1-wh-u17-joke", set: "b1-wh-set-u17-message", word: "joke", clue: "say something funny", pic: "" },
+      { id: "b1-wh-u17-wonder", set: "b1-wh-set-u17-message", word: "wonder", clue: "ask yourself", pic: "" },
+      { id: "b1-wh-u17-disagree", set: "b1-wh-set-u17-message", word: "disagree", clue: "have a different opinion", pic: "" },
+      { id: "b1-wh-u17-promise", set: "b1-wh-set-u17-message", word: "promise", clue: "say you will really do it", pic: "" },
+      { id: "b1-wh-u17-tweet", set: "b1-wh-set-u17-message", word: "tweet", clue: "a short post on Twitter", pic: "" },
       { id: "b1-wh-u15-pollution", set: "b1-wh-set-u15-world", word: "pollution", clue: "dirty air and water", pic: "" },
       { id: "b1-wh-u15-wildlife", set: "b1-wh-set-u15-world", word: "wildlife", clue: "animals and plants in nature", pic: "" },
       { id: "b1-wh-u15-valley", set: "b1-wh-set-u15-world", word: "valley", clue: "low land between mountains", pic: "" },

@@ -1,7 +1,7 @@
 /* Warm Up: content for LOST VOWELS (writing). Words from the taught units lose their vowels (a, e, i, o, u):
    "_nt_rt__nm_nt". Students write the whole words on paper before the time runs out; then the vowels drop back in
    one word at a time and students check their spelling.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; new units added 2026-12-04).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; topped up 2026-12-12).
    words[level]: { id, word, clue, pic, unit }
      word = the word or short phrase (letters and spaces). clue = a short help line under it (empty = none).
      pic  = picture (Beginner and Elementary: shows the meaning). unit = the taught unit (teacher screen).
@@ -13,8 +13,28 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
     return list.map(function (x) { return { id: prefix + x[0].toLowerCase().replace(/[^a-z]+/g, '-'), word: x[0], clue: x[1] || '', pic: x[2] || '', unit: unit }; });
   }
   WU.content.vowels = [
-    /* ---------- 0. Beginner (A1): Unit 9 Feeling Good to Unit 14 Out and About ---------- */
+    /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12) ---------- */
     { words: [].concat(
+      W('a1-lv-u0-', 'Unit 0 · In the Classroom', [
+        ['pencil case', 'a classroom object', ''], ['ruler', 'a classroom object', 'ruler'], ['rubber', 'a classroom object', 'eraser'],
+        ['desk', 'a classroom object', 'desk'], ['apple', 'a fruit: red or green', 'apple'], ['fourteen', '13, ___, 15', ''],
+        ['Tuesday', 'Monday, ___, Wednesday', ''], ['February', 'January, ___, March', ''], ['yellow', 'a colour', 'c-yellow']
+      ]),
+      W('a1-lv-u1-', 'Unit 1 · All About Me', [
+        ['phone', "What's your ___ number?", 'phone'], ['camera', 'an object', 'camera'], ['watch', 'an object', 'watch'],
+        ['chair', 'an object', 'chair'], ['friend', "This is my ___, Maya.", 'friends'], ['Turkish', 'Turkey → ___', ''],
+        ['Brazilian', 'Brazil → ___', ''], ['Spanish', 'Spain → ___', ''], ['Russia', '___ → Russian', '']
+      ]),
+      W('a1-lv-u2-', 'Unit 2 · My Family', [
+        ['parents', 'mum and dad', 'family'], ['daughter', 'son and ___', ''], ['brother', "Oscar is Ruby's ___.", 'brother'],
+        ['sister', "Ruby is Oscar's ___.", 'sister'], ['husband', '___ and wife', ''], ['children', 'one child, two ___', ''],
+        ['happy', 'a feeling: not sad', ''], ['tired', 'a feeling: bed, please!', 'bed'], ['hungry', 'a feeling: an apple, please!', 'apple']
+      ]),
+      W('a1-lv-u4-', 'Unit 4 · My Things', [
+        ['wallet', "I've got a ___. My money is in it.", 'wallet'], ['keys', "I've got my ___.", 'key'], ['chocolate', "Mmm! I've got ___.", 'chocolate'],
+        ['banana', 'a yellow fruit', 'banana'], ['gloves', "They're on my hands.", 'gloves'], ['scarf', "It's long and it's red.", 'scarf'],
+        ['water bottle', 'Water is in it.', 'bottle'], ['coat', "He's cold. He hasn't got a ___.", 'jacket'], ['football', 'a ball', 'football']
+      ]),
       W('a1-lv-', 'Unit 14 · Out and About', [
         ['train', 'transport', 'train'], ['plane', 'transport: in the sky', 'plane'], ['taxi', 'a yellow car. You pay the driver.', 'taxi'],
         ['boat', 'transport: on the water', 'boat'], ['tram', 'transport in the city', ''], ['Underground', 'trains under the city (the Tube)', ''],
@@ -46,8 +66,18 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['concert', 'Music! Lots of people!', 'microphone'], ['TV show', 'You watch it.', 'TV']
       ])
     ) },
-    /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 13 Healthy Bodies ---------- */
+    /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12) ---------- */
     { words: [].concat(
+      W('a2-lv-u15-', 'Unit 15 · Mysteries in Nature', [
+        ['island', 'land with water all around it', 'island'], ['cliff', 'very high, next to the sea', ''], ['mountain', 'very high: Chimgan is one', 'mountain'],
+        ['river', 'The Amu Darya is a long ___.', ''], ['footprints', 'The explorers saw ___ in the snow.', ''], ['deep', 'How ___ is the lake? 230 metres!', ''],
+        ['foggy', 'fog → ___', ''], ['sunny', 'sun → ___', 'sun'], ['windy', 'wind → ___', 'wind']
+      ]),
+      W('a2-lv-u16-', 'Unit 16 · Amazing Animals', [
+        ['monkey', 'a wild animal: it climbs trees', 'monkey'], ['insect', 'a very small animal with six legs', 'ant'], ['chicken', 'a farm animal: it gives us eggs', 'chicken'],
+        ['elephant', 'a big grey wild animal', 'elephant'], ['rabbit', 'a pet with long ears', 'rabbit'], ['mouse', 'a very small animal: cats like it!', 'mouse'],
+        ['lion', 'a big wild cat', 'lion'], ['bear', 'The mother ___ helped Jack.', 'bear'], ['duck', 'a farm animal: it swims', 'duck']
+      ]),
       W('a2-lv-', 'Unit 13 · Healthy Bodies', [
         ['headache', "I've got a ___.", ''], ['temperature', "I've got a ___. I'm very hot.", 'thermometer'], ['stomach ache', "I've got a ___.", ''],
         ['toothache', "I've got ___.", 'toothache'], ['broken arm', "I've got a ___.", 'arm'], ['hospital', 'Doctors and nurses work here.', 'hospital']
@@ -78,8 +108,18 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['entrepreneur', 'Someone who starts their own business', ''], ['online', 'You buy it on the internet.', 'computer']
       ])
     ) },
-    /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 15 Digital Life ---------- */
+    /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 17 Talented Part 1 (16, 17 added 2026-12-12) ---------- */
     { words: [].concat(
+      W('a2p-lv-u16-', 'Unit 16 · Amazing Science', [
+        ['experiment', 'Scientists carry it out.'], ['scientist', 'a person who works in science'], ['electrician', 'a person who repairs electrical things'],
+        ['inventor', 'a person who invents things'], ['achievement', 'something great that you did'], ['float', 'stay on top of the water'],
+        ['pour', '___ the hot water into a cup'], ['stir', 'move it round with a spoon'], ['wrap', '___ a present in paper']
+      ]),
+      W('a2p-lv-u17-', 'Unit 17 · Talented', [
+        ['audience', 'the people who watch a play or a film'], ['gallery', 'a place where art is shown'], ['sculpture', 'art made of stone, metal or wood'],
+        ['biography', "the true story of someone's life"], ['novel', 'a long story about imaginary people'], ['poetry', 'what a poet writes'],
+        ['director', 'the person who tells the actors what to do'], ['ghostwriter', 'writes a book for a famous person'], ['stunt double', 'does the dangerous actions in a film']
+      ]),
       W('a2p-lv-', 'Unit 15 · Digital Life', [
         ['password', 'secret letters and numbers'], ['upload', '___ photos to the internet'], ['install', '___ an app on your phone'],
         ['podcast', 'a radio show you can download'], ['search', 'do a ___ on Google'], ['share links', '___ with your friends']
@@ -110,8 +150,18 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['species', 'a type of animal or plant'], ['definitely', '100% sure'], ['probably', 'about 80% sure']
       ])
     ) },
-    /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 15 City or Country? ---------- */
+    /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12) ---------- */
     { words: [].concat(
+      W('b1-lv-u16-', 'Unit 16 · Lights, Camera, Action!', [
+        ['soundtrack', 'the music of a film'], ['performance', 'how well an actor plays a role'], ['director', 'the person who directs a film'],
+        ['lead role', 'the main part in a film'], ['red carpet', 'Film stars walk on it.'], ['paparazzi', 'photographers who follow famous people'],
+        ['feature film', 'a full-length film for the cinema'], ['musical', 'a film or show with a lot of songs'], ['come out', 'When does the film ___? Next Friday.']
+      ]),
+      W('b1-lv-u17-', 'Unit 17 · Getting the Message', [
+        ['apologise', 'say sorry (for something)'], ['complain', "say you aren't happy (about something)"], ['remind', 'help someone remember'],
+        ['warn', 'tell someone about a danger'], ['disagree', 'have a different opinion'], ['promise', 'say you will really do it'],
+        ['genuine', 'real, not fake'], ['face to face', 'not online: in the same room'], ['keep in touch', 'stay in contact']
+      ]),
       W('b1-lv-', 'Unit 15 · City or Country?', [
         ['pollution', 'dirty air and water'], ['wildlife', 'animals and plants in nature'], ['valley', 'low land between mountains'],
         ['facilities', 'shops, gyms, health centres...'], ['ruins', 'what is left of very old buildings'], ['street lights', 'They light the roads at night.'],

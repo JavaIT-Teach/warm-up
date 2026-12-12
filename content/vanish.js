@@ -1,15 +1,27 @@
 /* Warm Up: content for VANISHING SENTENCE (writing). A sentence from the last lessons appears; the class reads it aloud.
    Words vanish a few at a time and the class reads it again, missing words too, until nothing is left.
    Then everyone writes the whole sentence on paper, and the words come back so students check their spelling.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-04).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-12).
    items[level]: { id, text, focus, pic, stress }. stress = the stressed words, separated by commas (empty = automatic:
      the content words, not a / the / is / to...). Shown big in the first reading so the class reads with rhythm. focus = the grammar or vocabulary it practises (shown as a tag).
    id is PERMANENT: teacher edits (Edit mode) point at it. Never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.vanish = [
-  /* ---------- 0. Beginner (A1): Unit 7 My Day to Unit 14 Out and About ---------- */
+  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12) ---------- */
   {
     items: [
+      { id: "a1-vs-u0-these-pens-black", text: "These pens are black.", focus: "Unit 0 · this, that, these, those", pic: "pen" },
+      { id: "a1-vs-u0-what-colour-desk", text: "What colour is that desk?", focus: "Unit 0 · What colour is...?", pic: "desk" },
+      { id: "a1-vs-u0-an-orange", text: "This is an orange.", focus: "Unit 0 · a / an", pic: "orange" },
+      { id: "a1-vs-u1-where-from", text: "Where are you from?", focus: "Unit 1 · be: questions", pic: "" },
+      { id: "a1-vs-u1-spanish-not-mexican", text: "She's Spanish. She isn't Mexican.", focus: "Unit 1 · be: + and -", pic: "" },
+      { id: "a1-vs-u1-his-name-sam", text: "His name is Sam and he's twelve.", focus: "Unit 1 · my, your, his, her", pic: "" },
+      { id: "a1-vs-u2-oscar-rubys-brother", text: "Oscar is Ruby's brother.", focus: "Unit 2 · possessive 's", pic: "brother" },
+      { id: "a1-vs-u2-are-you-hungry", text: "Are you hungry? Yes, I am.", focus: "Unit 2 · be questions and short answers", pic: "apple" },
+      { id: "a1-vs-u2-their-dad-tired", text: "Their dad is tired.", focus: "Unit 2 · our, their · feelings", pic: "father" },
+      { id: "a1-vs-u4-scarf-and-hat", text: "I've got a scarf and a hat.", focus: "Unit 4 · have got", pic: "scarf" },
+      { id: "a1-vs-u4-hasnt-got-keys", text: "He hasn't got his keys.", focus: "Unit 4 · haven't got / hasn't got", pic: "key" },
+      { id: "a1-vs-u4-has-she-got-coat", text: "Has she got her coat?", focus: "Unit 4 · Has he / she got...?", pic: "jacket" },
       { id: "a1-vs-hes-cleaning-bath", text: "He's cleaning the bath.", focus: "Unit 10 · present continuous", pic: "bath" },
       { id: "a1-vs-are-you-tidying", text: "Are you tidying your room?", focus: "Unit 10 · present continuous questions", pic: "" },
       { id: "a1-vs-she-isnt-cooking", text: "She isn't cooking dinner now.", focus: "Unit 10 · present continuous: negative", pic: "a-cook" },
@@ -39,9 +51,15 @@ WU.content.vanish = [
       { id: "a1-vs-eat-fruit", text: "Eat fruit and you'll feel better.", focus: "Unit 9 · Health", pic: "apple" }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 13 Healthy Bodies ---------- */
+  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12) ---------- */
   {
     items: [
+      { id: "a2-vs-u15-walking-deep-snow", text: "The explorers were walking through deep snow.", focus: "Unit 15 · past continuous", pic: "snow" },
+      { id: "a2-vs-u15-what-were-you-doing", text: "What were you doing at eight o'clock yesterday?", focus: "Unit 15 · past continuous questions", pic: "clock" },
+      { id: "a2-vs-u15-foggy-couldnt-see", text: "It was foggy, so we couldn't see the lake.", focus: "Unit 15 · the weather", pic: "" },
+      { id: "a2-vs-u16-while-jack-watching", text: "While Jack was watching the bears, something hit him.", focus: "Unit 16 · past simple and past continuous", pic: "bear" },
+      { id: "a2-vs-u16-reading-phone-rang", text: "I was reading when the phone rang.", focus: "Unit 16 · when / while", pic: "phone" },
+      { id: "a2-vs-u16-lion-jumped", text: "A mountain lion jumped onto his back.", focus: "Unit 16 · animals", pic: "lion" },
       { id: "a2-vs-jumper-wool", text: "My jumper is made of wool.", focus: "Unit 9 · materials", pic: "" },
       { id: "a2-vs-a-few-coins", text: "I've got a few coins in my purse.", focus: "Unit 10 · some, any, a lot of, a few", pic: "money" },
       { id: "a2-vs-isnt-any-milk", text: "There isn't any milk in the fridge.", focus: "Unit 10 · some, any", pic: "fridge" },
@@ -70,9 +88,15 @@ WU.content.vanish = [
       { id: "a2-vs-bright-red-cap", text: "His cap is bright red.", focus: "Unit 9 · clothes · pale / bright", pic: "cap" }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 15 Digital Life ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 17 Talented Part 1 (16, 17 added 2026-12-12) ---------- */
   {
     items: [
+      { id: "a2p-vs-u16-heat-water-boils", text: "If you heat water to 100 degrees, it boils.", focus: "Unit 16 · zero conditional", pic: "" },
+      { id: "a2p-vs-u16-unless-you-text", text: "I won't come unless you text me later.", focus: "Unit 16 · first conditional: unless", pic: "" },
+      { id: "a2p-vs-u16-carried-out-experiment", text: "We carried out a simple experiment in class.", focus: "Unit 16 · phrasal verbs: science", pic: "" },
+      { id: "a2p-vs-u17-author-biography", text: "The author wrote a biography of a famous painter.", focus: "Unit 17 · arts and entertainment", pic: "" },
+      { id: "a2p-vs-u17-stunt-double", text: "Some famous actors have a stunt double.", focus: "Unit 17 · Who are the real artists?", pic: "" },
+      { id: "a2p-vs-u17-gallery-sculptures", text: "The gallery is full of paintings and sculptures.", focus: "Unit 17 · arts and entertainment", pic: "" },
       { id: "a2p-vs-will-rain", text: "I think it will rain tomorrow.", focus: "Unit 11 · will and be going to", pic: "" },
       { id: "a2p-vs-going-to-see-doctor", text: "I'm going to see a doctor this afternoon.", focus: "Unit 11 · will and be going to", pic: "" },
       { id: "a2p-vs-might-be-fox", text: "It might be a fox.", focus: "Unit 12 · modals of probability", pic: "" },
@@ -101,9 +125,15 @@ WU.content.vanish = [
       { id: "a2p-vs-hurt-knee", text: "He fell and hurt his knee.", focus: "Unit 11 · parts of the body", pic: "" }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 15 City or Country? ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12) ---------- */
   {
     items: [
+      { id: "b1-vs-u16-dad-enjoyed-performance", text: "My dad said he had really enjoyed the performance.", focus: "Unit 16 · reported speech", pic: "" },
+      { id: "b1-vs-u16-suggested-see-musical", text: "She suggested that we see the new musical.", focus: "Unit 16 · reporting verbs: suggest that", pic: "" },
+      { id: "b1-vs-u16-foreground-red-carpet", text: "In the foreground, there are two actors on the red carpet.", focus: "Unit 16 · describing a picture", pic: "" },
+      { id: "b1-vs-u17-apologised-late", text: "I apologised for being late.", focus: "Unit 17 · verbs of communication", pic: "" },
+      { id: "b1-vs-u17-reminded-send-text", text: "She reminded me to send her a text.", focus: "Unit 17 · remind someone to", pic: "" },
+      { id: "b1-vs-u17-promised-call", text: "He promised to give me a call tonight.", focus: "Unit 17 · verbs of communication", pic: "" },
       { id: "b1-vs-had-already-started", text: "When we arrived, the lesson had already started.", focus: "Unit 11 · past perfect", pic: "" },
       { id: "b1-vs-dont-have-to-wear", text: "You don't have to wear a uniform.", focus: "Unit 12 · modals: obligation and necessity", pic: "" },
       { id: "b1-vs-need-to-book", text: "You need to book your ticket before you travel.", focus: "Unit 12 · need to / don't need to", pic: "" },
