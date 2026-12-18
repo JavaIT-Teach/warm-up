@@ -75,6 +75,8 @@ WU.content.games = [
     unit: ['Unit 4 · My Things', 'Unit 16 · Amazing Animals', 'Unit 17 · Talented', 'Unit 17 · Getting the Message'], levels: [0, 3], preview: ['B', 'COLOURS', 'FAMILY', 'GO!'] },
   { id: 'dictation', skills: ['reading', 'writing'], name: 'Running Dictation', hook: 'The runner reads and remembers. The writer writes it down!', trains: 'Reading to remember · spelling · whole sentences', color: '#33c24d', added: '2026-12-12',
     unit: ['Unit 2 · My Family', 'Unit 16 · Amazing Animals', 'Unit 17 · Talented', 'Unit 17 · Getting the Message'], levels: [0, 3], preview: ['PEEK!', 'RUN', 'WRITE', 'SWAP!'] },
+  { id: 'adjfit', skills: ['vocab'], name: 'Adjective Fit', hook: 'One noun, four adjectives. Which ones fit?', trains: 'Adjectives · noun + adjective partners · topics', color: '#ff9a1f', added: '2026-12-18',
+    preview: ['___ SOUP', 'HOT ✓', 'TALL ✗'] },
   /* ---------- Grammar games: one grammar point each (in the Grammar menu) ---------- */
   { id: 'articles', skills: ['grammar'], grammar: true, hidden: true, name: 'Article Showdown', hook: '3, 2, 1... fingers up: a, an, the or nothing?', trains: 'Articles: a / an / the / no article', color: '#c6ff00' },
   { id: 'flash', skills: ['grammar'], grammar: true, name: 'Flash Room', hook: "Look fast. It's gone. What was there?", trains: 'There is / There are · was / were', color: '#00e5c7', levels: [0, 3] },

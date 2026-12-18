@@ -426,6 +426,12 @@ body.phone button { color: var(--ink); }
 .oop-card.right { background: var(--lime); }
 .oop-card.wrong { background: #ff8a8a; }
 .oop-card.dim { opacity: .45; }
+.afp-noun { margin: 4px 0 10px; text-align: center; font-family: var(--display); font-size: 30px; }
+.afp-noun b { padding: 2px 12px; background: var(--ink); color: #fff; }
+.afp-topics { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.oop-card.pick { background: var(--yellow); box-shadow: 5px 5px 0 var(--ink); }
+.oop-card.miss { background: #fff3a8; outline: 3px dashed var(--ink); }
+.oop-card.cross span { text-decoration: line-through; }
 .qmp-ans { font-size: 22px; font-weight: 800; line-height: 1.3; text-align: left; }
 .qmp-ans mark { background: #ffe600; color: inherit; padding: 0 4px; }
 .mup-list { display: flex; flex-direction: column; gap: 10px; }

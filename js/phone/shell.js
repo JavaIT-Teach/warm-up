@@ -35,6 +35,7 @@
     clues: 'Read the clues. Type the word with as few clues as you can.',
     quickread: 'Read the text before it vanishes. Then true or false?',
     oddone: 'Four words. Tap the one that does not belong.',
+    adjfit: 'One noun, four adjectives. Tap every one that fits.',
     qmaker: 'Here is the answer. Type the question.',
     sortit: 'Left or right? Put every word in its group.',
     matchup: 'Match each beginning with its ending.',
