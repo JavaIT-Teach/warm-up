@@ -14,8 +14,24 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
     /* ---------- 1. Elementary (A2): not made for this level ---------- */
     { words: [] },
     /* ---------- 2. Pre-Intermediate (A2+): everyday things, places, jobs ---------- */
-    /* Weekly words (2026-12-12): taught units (Unit 15 Digital Life, Unit 16 Amazing Science, Unit 17 Talented Part 1). They play first for 14 days. */
+    /* Weekly words (2026-12-19): taught units (Unit 17 Talented Part 2, Unit 18 The World of Work). They play first for 14 days. */
     { words: [
+      { id: 'ewk2-1219-architect', text: 'architect', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-vet', text: 'vet', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-politician', text: 'politician', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-hairdresser', text: 'hairdresser', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-journalist', text: 'journalist', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-babysitter', text: 'babysitter', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-lawyer', text: 'lawyer', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-firefighter', text: 'firefighter', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-pharmacist', text: 'pharmacist', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-receptionist', text: 'receptionist', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-goalkeeper', text: 'goalkeeper', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-comedian', text: 'comedian', unit: 'Unit 18 · The World of Work', added: '2026-12-19' },
+      { id: 'ewk2-1219-peaceful', text: 'peaceful', unit: 'Unit 17 · Talented', added: '2026-12-19' },
+      { id: 'ewk2-1219-painful', text: 'painful', unit: 'Unit 17 · Talented', added: '2026-12-19' },
+      { id: 'ewk2-1219-cheerful', text: 'cheerful', unit: 'Unit 17 · Talented', added: '2026-12-19' },
+      /* Weekly words (2026-12-12): taught units (Unit 15 Digital Life, Unit 16 Amazing Science, Unit 17 Talented Part 1). They play first for 14 days. */
       { id: 'ewk2-1212-experiment', text: 'experiment', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
       { id: 'ewk2-1212-inventor', text: 'inventor', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
       { id: 'ewk2-1212-electrician', text: 'electrician', unit: 'Unit 16 · Amazing Science', added: '2026-12-12' },
@@ -111,8 +127,24 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
       ['tired', 'tired'], ['hungry', 'hungry'], ['angry', 'angry'], ['bored', 'bored'], ['scared', 'scared']
     ])) },
     /* ---------- 3. Intermediate (B1): work, travel, media, life events ---------- */
-    /* Weekly words (2026-12-12): taught units (Unit 15 City or Country?, Unit 16 Lights, Camera, Action!, Unit 17 Getting the Message Part 1). They play first for 14 days. */
+    /* Weekly words (2026-12-19): taught units (Unit 17 Getting the Message Part 2, Unit 18 We Love Celebs!). They play first for 14 days. */
     { words: [
+      { id: 'ewk3-1219-curious', text: 'curious', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-lonely', text: 'lonely', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-charming', text: 'charming', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-delighted', text: 'delighted', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-rude', text: 'rude', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-annoyed', text: 'annoyed', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-role-model', text: 'role model', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-selfie', text: 'selfie', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-charity-concert', text: 'charity concert', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-bullying', text: 'bullying', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-camp-out', text: 'camp out', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-mansion', text: 'mansion', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-reporter', text: 'reporter', unit: 'Unit 18 · We Love Celebs!', added: '2026-12-19' },
+      { id: 'ewk3-1219-well-behaved', text: 'well-behaved', unit: 'Unit 17 · Getting the Message', added: '2026-12-19' },
+      { id: 'ewk3-1219-texting', text: 'texting', unit: 'Unit 17 · Getting the Message', added: '2026-12-19' },
+      /* Weekly words (2026-12-12): taught units (Unit 15 City or Country?, Unit 16 Lights, Camera, Action!, Unit 17 Getting the Message Part 1). They play first for 14 days. */
       { id: 'ewk3-1212-soundtrack', text: 'soundtrack', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
       { id: 'ewk3-1212-red-carpet', text: 'red carpet', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },
       { id: 'ewk3-1212-paparazzi', text: 'paparazzi', unit: 'Unit 16 · Lights, Camera, Action!', added: '2026-12-12' },

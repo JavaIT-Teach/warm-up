@@ -1,7 +1,7 @@
 /* Warm Up: content for STORY SHUFFLE (reading). A short text from the taught units is cut into lines and shuffled
    (A, B, C...). Pairs read the lines and write the right order (for example C A D B E); then the lines move into place
    one by one and a picked student answers a question about the text.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; topped up 2026-12-12).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; topped up 2026-12-19).
    texts[level]: { id, title, unit, l1 ... l6, q, a }
      l1 ... l6 = the lines in the RIGHT order (3 to 6 lines; empty = not used). The game shuffles them.
      title = shown at the top (the class may read it). unit = the taught unit (tag).
@@ -10,9 +10,13 @@
    id is PERMANENT: teacher edits (Edit mode) point at it. Never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.shuffle = [
-  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom, Unit 1 All About Me, Unit 2 My Family, Unit 4 My Things p.28-29 (added 2026-12-12); Unit 9 Feeling Good, Unit 10 Things We Do, Unit 11 My Digital Life (Part 1) ---------- */
+  /* ---------- 0. Beginner (A1): Unit 3 My Home, Unit 4 My Things Part 2 p.30-31 (added 2026-12-19); Unit 0 In the Classroom, Unit 1 All About Me, Unit 2 My Family, Unit 4 My Things p.28-29 (added 2026-12-12); Unit 9 Feeling Good, Unit 10 Things We Do, Unit 11 My Digital Life (Part 1) ---------- */
   {
     texts: [
+      { id: "a1-sh-1219-u3-paolos-home", title: "Paolo's home", unit: "Unit 3 · My Home", l1: "Hi! I'm Paolo. This is my home.", l2: "It's a house, and it's big.", l3: "There are three bedrooms and a bathroom.", l4: "There's a bath and a shower in the bathroom.", l5: "And my bedroom? It's small, but it's got two windows.", l6: "", q: "How many bedrooms are there?", a: "There are three." },
+      { id: "a1-sh-1219-u3-my-room", title: "My room", unit: "Unit 3 · My Home", l1: "This is my bedroom.", l2: "It's got blue walls and a big window.", l3: "There's a bed, a desk and a chair.", l4: "I've also got a guitar and a computer.", l5: "And my sister? She's got two pet fish!", l6: "", q: "What colour are the walls?", a: "They're blue." },
+      { id: "a1-sh-1219-u4-lost-property", title: "Lost property", unit: "Unit 4 · My Things", l1: "Good morning. Can I help you?", l2: "Yes. Have you got my bag?", l3: "What colour is it?", l4: "It's small and dark brown.", l5: "Is it new or old?", l6: "It's old and dirty.", q: "What colour is the bag?", a: "It's dark brown." },
+      { id: "a1-sh-1219-u4-a-pencil", title: "Have you got a pencil?", unit: "Unit 4 · My Things", l1: "Have you got a pencil, Emma?", l2: "No, I haven't. Sorry!", l3: "Has Tom got a pencil?", l4: "Yes, he has. He's got a long red pencil.", l5: "Great! Thank you, Tom!", l6: "", q: "Has Emma got a pencil?", a: "No, she hasn't." },
       { id: "a1-sh-u0-new-student", title: "A new student", unit: "Unit 0 · In the Classroom",
         l1: "Hello! What's your name?", l2: "Hi! My name's Paolo.", l3: "How do you spell it?", l4: "P-A-O-L-O.", l5: "How old are you, Paolo?", l6: "I'm twelve.",
         q: "How old is Paolo?", a: "He's twelve." },
@@ -54,9 +58,13 @@ WU.content.shuffle = [
         q: 'What is Jason doing?', a: "He's cooking dinner." }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 16 Amazing Animals Part 1 (11, 12, 13 added 2026-12-05; 15, 16 added 2026-12-12) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 16 Amazing Animals Part 1 (11, 12, 13 added 2026-12-05; 15, 16 added 2026-12-12); Unit 16 Amazing Animals Part 2, Unit 17 What Are You Watching? (added 2026-12-19) ---------- */
   {
     texts: [
+      { id: "a2-sh-1219-u16-marthas-purse", title: "Martha's purse", unit: "Unit 16 · Amazing Animals", l1: "One day, Martha was walking down the street.", l2: "While she was walking, her purse fell out of her handbag.", l3: "She didn't see it, but a little dog was following her.", l4: "The dog picked up the purse.", l5: "Later, Martha was looking for her purse when the dog gave it back to her.", l6: "", q: "Who picked up the purse?", a: "A little dog." },
+      { id: "a2-sh-1219-u16-animal-helpers", title: "Animal helpers", unit: "Unit 16 · Amazing Animals", l1: "Some animals have very important jobs.", l2: "For example, guide dogs look after blind people.", l3: "They help them cross roads and get on and off buses.", l4: "In Italy, some dogs work as lifeguards on the beaches.", l5: "They even jump from helicopters to rescue people!", l6: "", q: "How do guide dogs help blind people?", a: "They help them cross roads and get on and off buses." },
+      { id: "a2-sh-1219-u17-the-match", title: "The big match", unit: "Unit 17 · What Are You Watching?", l1: "Ella, are you going to watch the match on Saturday?", l2: "Yes, I am! I think it's on Channel 6.", l3: "I'm going to watch it at my house. Would you like to come?", l4: "Yes, I'd love to! Your TV has got a bigger screen.", l5: "Great! See you on Saturday evening!", l6: "", q: "Which channel is the match on?", a: "Channel 6 (Ella thinks)." },
+      { id: "a2-sh-1219-u17-singer-search", title: "Singer Search", unit: "Unit 17 · What Are You Watching?", l1: "Singer Search is a talent show on TV.", l2: "This year, there were three singers in the final: AJ, Kris and Jason.", l3: "They sang on stage in front of a big audience.", l4: "After that, the viewers voted for their favourite singer.", l5: "AJ and Jason were great, but Kris was the winner!", l6: "", q: "Who won Singer Search?", a: "Kris." },
       { id: "a2-sh-u15-yeti", title: "Footprints in the snow", unit: "Unit 15 · Mysteries in Nature",
         l1: "In 1951, two explorers were climbing in the Himalayas.", l2: "They were walking through deep snow.", l3: "Suddenly, they saw some very big footprints.", l4: "They took a photo of one of the footprints.", l5: "Was it the Yeti? Nobody knows!", l6: "",
         q: "What were the explorers doing when they saw the footprints?", a: "They were walking through deep snow." },
@@ -98,9 +106,13 @@ WU.content.shuffle = [
         q: 'What was the jumper made of?', a: 'It was made of wool.' }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 17 Talented Part 1 (13, 14, 15 added 2026-12-05; 16, 17 added 2026-12-12) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 17 Talented Part 1 (13, 14, 15 added 2026-12-05; 16, 17 added 2026-12-12); Unit 17 Talented Part 2, Unit 18 The World of Work (added 2026-12-19) ---------- */
   {
     texts: [
+      { id: "a2p-sh-1219-u17-taylor-swift", title: "A biography", unit: "Unit 17 · Talented", l1: "Taylor Swift was born in the USA in 1989.", l2: "As a child, she lived on her family's Christmas tree farm.", l3: "At the age of 14, she moved to Nashville with her family.", l4: "Two years later, she made her first album.", l5: "Nowadays, she is famous all over the world.", l6: "", q: "Where did Taylor live as a child?", a: "On her family's Christmas tree farm." },
+      { id: "a2p-sh-1219-u17-coach-told-us", title: "What the coach told us", unit: "Unit 17 · Talented", l1: "Before the match, our coach gave us some advice.", l2: "First, he told us to warm up for ten minutes.", l3: "Then he warned us not to play too fast at the start.", l4: "He also reminded us to drink plenty of water.", l5: "Finally, he told us not to worry and to enjoy the game!", l6: "", q: "What did the coach warn them not to do?", a: "Not to play too fast at the start." },
+      { id: "a2p-sh-1219-u18-takeover", title: "Takeover Challenge", unit: "Unit 18 · The World of Work", l1: "Every year, thousands of young people in England do the Takeover Challenge.", l2: "For one day, they take over an adult's job.", l3: "First, we spoke to Sophie, who was a head teacher for the day.", l4: "She told us there were too many long meetings.", l5: "Then we met Alexandra, a politician for the day.", l6: "She said it was a 24/7 job, with no time for lunch!", q: "Why did Alexandra have no time for lunch?", a: "Because it's a 24/7 job." },
+      { id: "a2p-sh-1219-u18-weekend-job", title: "A weekend job", unit: "Unit 18 · The World of Work", l1: "I'd like a weekend job, but I don't know which one.", l2: "What about walking dogs? You love animals.", l3: "That's true, but the problem with walking dogs is the weather.", l4: "Well, if I were you, I'd work in a café.", l5: "Good idea! If I worked in a café, I'd get tips too.", l6: "", q: "What job does the friend suggest in the end?", a: "Working in a café." },
       { id: "a2p-sh-u16-ig-nobel", title: "The Ig Nobel Prize", unit: "Unit 16 · Amazing Science",
         l1: "Everyone knows the Nobel Prize, an award for a great scientific achievement.", l2: "But there is another prize: the Ig Nobel Prize.", l3: "It is for research that makes people smile, and then think.", l4: "For example, one winner showed that cows produce more milk if they have a name.", l5: "Another scientist made a frog float in the air!", l6: "",
         q: "What is the Ig Nobel Prize for?", a: "Research that makes people smile, and then think." },
@@ -139,9 +151,13 @@ WU.content.shuffle = [
         q: 'Why can\'t it be a dog?', a: 'Because it sounds like a big cat.' }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 17 Getting the Message Part 1 (13, 14, 15 added 2026-12-05; 16, 17 added 2026-12-12) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 17 Getting the Message Part 1 (13, 14, 15 added 2026-12-05; 16, 17 added 2026-12-12); Unit 17 Getting the Message Part 2, Unit 18 We Love Celebs! (added 2026-12-19) ---------- */
   {
     texts: [
+      { id: "b1-sh-1219-u17-interview", title: "The interview", unit: "Unit 17 · Getting the Message", l1: "Last week, a journalist interviewed me about my time online.", l2: "First, she asked me if I often wrote emails.", l3: "I told her I hardly ever did, because I mostly used WhatsApp.", l4: "Then she wanted to know how many hours I spent online every day.", l5: "Finally, she asked whether I had ever lost my phone.", l6: "", q: "What did the journalist ask first?", a: "If he / she often wrote emails." },
+      { id: "b1-sh-1219-u17-time-online", title: "Time online", unit: "Unit 17 · Getting the Message", l1: "Many people think teenagers spend too much time online.", l2: "Other people may think it is a waste of time, but I think it is pretty useful.", l3: "For example, I use the internet to research my homework.", l4: "I also keep in touch with my friends on Snapchat and WhatsApp.", l5: "In my opinion, the real problem is texting while walking!", l6: "", q: "What does the writer use the internet for?", a: "To research homework and to keep in touch with friends." },
+      { id: "b1-sh-1219-u18-caring-footballer", title: "A caring celeb", unit: "Unit 18 · We Love Celebs!", l1: "When a famous footballer heard about a sick boy, he decided to help.", l2: "In his next match, he scored a goal and dedicated it to the boy.", l3: "After that, he paid for the boy's treatment.", l4: "The boy's family were delighted, and the fans were proud of him.", l5: "Not all celebrities are rude: some are real role models!", l6: "", q: "What did the footballer pay for?", a: "The boy's treatment." },
+      { id: "b1-sh-1219-u18-busy-saturday", title: "A busy Saturday", unit: "Unit 18 · We Love Celebs!", l1: "On Saturday morning, I had my hair cut at the hairdresser's.", l2: "After that, I took my bike to have it serviced.", l3: "At lunchtime, I was too tired to cook, so I had a pizza delivered.", l4: "In the afternoon, I went to a charity concert with my friends.", l5: "Unfortunately, I had my phone stolen there, so I didn't get any selfies!", l6: "", q: "What happened at the concert?", a: "He / she had his / her phone stolen." },
       { id: "b1-sh-u16-young-director", title: "A young director", unit: "Unit 16 · Lights, Camera, Action!",
         l1: "Evan is 16, and he's from the USA.", l2: "He has always enjoyed making films.", l3: "When he was a child, he filmed his toy cars with his dad's video camera.", l4: "Later, he took the lead role in a film called Round of Your Life.", l5: "He loved being on the other end of the camera, too.", l6: "Now he's one of the youngest directors of a feature film.",
         q: "What did Evan film when he was a child?", a: "His toy cars." },

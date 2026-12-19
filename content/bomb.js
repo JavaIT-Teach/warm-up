@@ -27,6 +27,10 @@ WU.content.bomb = [
     rule: "One word is OK. Pointing is OK!",
     tickRule: "One word. Pass it on!",
     cats: [
+      { id: "wk1219-a1-rooms-in-my-home-u3", name: "Rooms in my home", tag: "home", icon: "house", frame: "There's ___ in my home.", examples: [{ w: "kitchen", art: "a", pic: "fridge" }, { w: "bathroom", art: "a", pic: "bath" }, { w: "bedroom", art: "a", pic: "bed" }, { w: "hall", art: "a", pic: "door" }] },
+      { id: "wk1219-a1-things-in-my-bedroom-u3", name: "My bedroom", tag: "bedroom", icon: "bed", frame: "I've got ___.", examples: ["bed", "clock", "guitar", "computer"] },
+      { id: "wk1219-a1-in-the-bathroom-u3", name: "In the bathroom", tag: "home", icon: "bath", frame: "There's ___.", examples: ["bath", "shower", "window", "door"] },
+      { id: "wk1219-a1-my-things-adjectives-u4", name: "My things (a big red bag...)", tag: "bag", icon: "bag", frame: "I've got ___.", examples: [{ w: "big red bag", art: "a", pic: "bag" }, { w: "short blue ruler", art: "a", pic: "ruler" }, { w: "old grey coat", art: "an", pic: "jacket" }, { w: "new phone", art: "a", pic: "phone" }] },
       { id: "wk1212-a1-things-in-my-bag-u4", name: "My bag", tag: "bag", icon: "wallet", frame: "I've got ___.", examples: ["wallet", { w: "keys", art: "", pic: "key" }, { w: "water bottle", art: "a", pic: "bottle" }, "chocolate"] },
       { id: "wk1212-a1-cold-day-clothes-u4", name: "Clothes for a cold day", tag: "clothes", icon: "scarf", frame: "I've got ___.", examples: ["scarf", "gloves", "hat", { w: "coat", art: "a", pic: "jacket" }] },
       { id: "wk1212-a1-people-in-my-family-u2", name: "My family", tag: "family", icon: "family", frame: "This is my ___.", examples: ["mother", "father", "sister", "brother"] },
@@ -104,6 +108,10 @@ WU.content.bomb = [
     rule: "Say one word. Pass it on. Don't get caught holding it.",
     tickRule: "One word each. Keep it moving!",
     cats: [
+      { id: "wk1219-a2-tv-programmes-u17", name: "TV programmes (a quiz show, the news...)" },
+      { id: "wk1219-a2-going-to-next-saturday-u17", name: "Things you're going to do next Saturday" },
+      { id: "wk1219-a2-looking-after-a-pet-u16", name: "Ways to look after a pet (feed it...)" },
+      { id: "wk1219-a2-talent-show-people-u17", name: "People and things on a talent show (the judges...)" },
       { id: "wk1212-a2-nature-places-u15", name: "Places in nature (a lake, a cliff...)" },
       { id: "wk1212-a2-wild-and-farm-animals-u16", name: "Wild animals and farm animals" },
       { id: "wk1212-a2-weather-words-u15", name: "Weather words (foggy, icy...)" },
@@ -198,6 +206,10 @@ WU.content.bomb = [
     rule: "One word or a short phrase. Pass it on.",
     tickRule: "Keep it moving!",
     cats: [
+      { id: "wk1219-a2p-jobs-with-a-degree-u18", name: "Jobs you need a degree for (a lawyer, a vet...)" },
+      { id: "wk1219-a2p-weekend-jobs-u18", name: "Weekend jobs (walking dogs, babysitting...)" },
+      { id: "wk1219-a2p-al-ful-adjectives-u17", name: "Adjectives with -al or -ful (useful, digital...)" },
+      { id: "wk1219-a2p-told-me-to-u17", name: "Things people told you to do (My mum told me to...)" },
       { id: "wk1212-a2p-experiment-verbs-u16", name: "Verbs for experiments (stir, pour...)" },
       { id: "wk1212-a2p-people-in-the-arts-u17", name: "People in the arts (an actor, a poet...)" },
       { id: "wk1212-a2p-pour-peel-wrap-u16", name: "Things you can pour, peel or wrap" },
@@ -290,6 +302,10 @@ WU.content.bomb = [
     rule: "Say a full sentence. Then pass it on.",
     tickRule: "Full sentences. Keep it moving!",
     cats: [
+      { id: "wk1219-b1-have-something-done-u18", name: "Things you have done for you (I have my hair cut...)" },
+      { id: "wk1219-b1-what-fans-do-u18", name: "Things fans do for their favourite celebrity" },
+      { id: "wk1219-b1-describing-celebs-u18", name: "Adjectives for celebrities (charming, rude...)" },
+      { id: "wk1219-b1-questions-people-asked-u17", name: "Questions people asked you this week (She asked me if...)" },
       { id: "wk1212-b1-things-people-complain-about-u17", name: "Things people complain about" },
       { id: "wk1212-b1-ways-to-keep-in-touch-u17", name: "Ways to keep in touch with friends" },
       { id: "wk1212-b1-red-carpet-u16", name: "People and things on the red carpet" },

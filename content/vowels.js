@@ -1,7 +1,7 @@
 /* Warm Up: content for LOST VOWELS (writing). Words from the taught units lose their vowels (a, e, i, o, u):
    "_nt_rt__nm_nt". Students write the whole words on paper before the time runs out; then the vowels drop back in
    one word at a time and students check their spelling.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; topped up 2026-12-12).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-21; topped up 2026-12-19).
    words[level]: { id, word, clue, pic, unit }
      word = the word or short phrase (letters and spaces). clue = a short help line under it (empty = none).
      pic  = picture (Beginner and Elementary: shows the meaning). unit = the taught unit (teacher screen).
@@ -13,8 +13,22 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
     return list.map(function (x) { return { id: prefix + x[0].toLowerCase().replace(/[^a-z]+/g, '-'), word: x[0], clue: x[1] || '', pic: x[2] || '', unit: unit }; });
   }
   WU.content.vowels = [
-    /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12) ---------- */
+    /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12; Unit 2 feelings, Unit 3, Unit 4 p.30-31 added 2026-12-19) ---------- */
     { words: [].concat(
+      W('a1-lv-u2-1219-', 'Unit 2 · My Family', [
+        ['sad', 'a feeling: not happy', ''], ['bored', "Is the film funny? No. I'm ___.", ''], ['angry', 'a feeling: Grrr!', ''],
+        ['funny', "Ha ha! You're ___!", ''], ['clever', "She's ___: 10 out of 10!", ''], ['hot', "It's 40 degrees. I'm ___.", 'sun']
+      ]),
+      W('a1-lv-u3-1219-', 'Unit 3 · My Home', [
+        ['bathroom', "There's a bath in the ___.", 'bath'], ['bedroom', "There's a bed in the ___.", 'bed'], ['living room', "There's a TV in the ___.", 'sofa'],
+        ['kitchen', 'a room in the house', 'fridge'], ['window', 'a door and a ___', 'window'], ['shower', "It's in the bathroom.", 'shower'],
+        ['bookcase', 'My books are in it.', 'book'], ['clock', "It's on the wall: 1, 2, 3... 12", 'clock'], ['poster', "It's on my bedroom wall.", '']
+      ]),
+      W('a1-lv-u4-1219-', 'Unit 4 · My Things', [
+        ['dirty', 'not clean', ''], ['clean', 'not dirty', ''], ['long', 'a ___ scarf: not short', 'scarf'],
+        ['short', 'a ___ red ruler: not long', 'ruler'], ['old', 'an ___ grey coat: not new', 'jacket'], ['light blue', 'not dark blue', 'c-blue'],
+        ['dark brown', 'a ___ bag: not light brown', 'c-brown']
+      ]),
       W('a1-lv-u0-', 'Unit 0 · In the Classroom', [
         ['pencil case', 'a classroom object', ''], ['ruler', 'a classroom object', 'ruler'], ['rubber', 'a classroom object', 'eraser'],
         ['desk', 'a classroom object', 'desk'], ['apple', 'a fruit: red or green', 'apple'], ['fourteen', '13, ___, 15', ''],
@@ -66,8 +80,18 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['concert', 'Music! Lots of people!', 'microphone'], ['TV show', 'You watch it.', 'TV']
       ])
     ) },
-    /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12) ---------- */
+    /* ---------- 1. Elementary (A2): Unit 8 Favourite Places to Unit 17 What Are You Watching? (15, 16 added 2026-12-12; 16 Part 2, 17 added 2026-12-19) ---------- */
     { words: [].concat(
+      W('a2-lv-u16-1219-', 'Unit 16 · Amazing Animals', [
+        ['guide dog', 'It helps a blind person.', 'dog'], ['horse', 'A guide ___ can help blind people too.', 'horse'], ['lifeguard', 'This person saves people in the water.', ''],
+        ['helicopter', 'The dogs jump from it into the sea.', 'helicopter'], ['look after', '___ a pet: feed it and keep it clean', 'cat'], ['pick up', 'The dog can ___ the phone.', 'phone'],
+        ['turn off', '___ the TV', 'TV'], ['thirsty', "I need water! I'm ___.", 'water'], ['cage', "Clean your rabbit's ___ once a week.", 'rabbit']
+      ]),
+      W('a2-lv-u17-1219-', 'Unit 17 · What Are You Watching?', [
+        ['cartoon', 'a programme with drawings, often funny', ''], ['the news', 'a programme: what is happening today', ''], ['quiz show', 'a programme with questions and a prize', ''],
+        ['remote control', 'You change the channel with it.', 'TV'], ['channel', 'BBC One is a TV ___.', ''], ['audience', 'the people who watch a show in the studio', ''],
+        ['judges', 'They choose the winner.', ''], ['winner', 'first in the competition', 'trophy'], ['stage', 'The singers perform on it.', 'microphone']
+      ]),
       W('a2-lv-u15-', 'Unit 15 · Mysteries in Nature', [
         ['island', 'land with water all around it', 'island'], ['cliff', 'very high, next to the sea', ''], ['mountain', 'very high: Chimgan is one', 'mountain'],
         ['river', 'The Amu Darya is a long ___.', ''], ['footprints', 'The explorers saw ___ in the snow.', ''], ['deep', 'How ___ is the lake? 230 metres!', ''],
@@ -108,8 +132,18 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['entrepreneur', 'Someone who starts their own business', ''], ['online', 'You buy it on the internet.', 'computer']
       ])
     ) },
-    /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 17 Talented Part 1 (16, 17 added 2026-12-12) ---------- */
+    /* ---------- 2. Pre-Intermediate (A2+): Unit 10 Taste This! to Unit 18 The World of Work (16, 17 added 2026-12-12; 17 Part 2, 18 added 2026-12-19) ---------- */
     { words: [].concat(
+      W('a2p-lv-u17-1219-', 'Unit 17 · Talented', [
+        ['colourful', 'with a lot of colours'], ['peaceful', 'quiet, with no noise or fighting'], ['original', 'new and different, not a copy'],
+        ['painful', 'It hurts!'], ['cheerful', 'happy and smiling'], ['stressful', 'Exams can be ___.'],
+        ['traditional', 'done in the same way for many years'], ['environmental', 'about nature and the planet'], ['professional', 'doing a job very well, for money']
+      ]),
+      W('a2p-lv-u18-1219-', 'Unit 18 · The World of Work', [
+        ['architect', 'This person designs buildings.'], ['hairdresser', 'This person cuts and styles hair.'], ['pharmacist', 'This person gives you medicine.'],
+        ['lawyer', 'This person helps you with the law.'], ['babysitter', 'This person looks after children.'], ['receptionist', 'This person says hello to visitors.'],
+        ['comedian', 'This person makes people laugh.'], ['novelist', 'This person writes novels.'], ['well paid', 'You get a lot of money for this job.']
+      ]),
       W('a2p-lv-u16-', 'Unit 16 · Amazing Science', [
         ['experiment', 'Scientists carry it out.'], ['scientist', 'a person who works in science'], ['electrician', 'a person who repairs electrical things'],
         ['inventor', 'a person who invents things'], ['achievement', 'something great that you did'], ['float', 'stay on top of the water'],
@@ -150,8 +184,18 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
         ['species', 'a type of animal or plant'], ['definitely', '100% sure'], ['probably', 'about 80% sure']
       ])
     ) },
-    /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12) ---------- */
+    /* ---------- 3. Intermediate (B1): Unit 10 Animals in Danger to Unit 18 We Love Celebs! (16, 17 added 2026-12-12; 17 Part 2, 18 added 2026-12-19) ---------- */
     { words: [].concat(
+      W('b1-lv-u17-1219-', 'Unit 17 · Getting the Message', [
+        ['fairly', 'a little: ___ confident'], ['pretty', 'quite: a ___ large bedroom'], ['quite', "I'm ___ a confident person."],
+        ['reasonably', '___ well-behaved (= fairly)'], ['whether', 'She asked ___ I had lost my phone.'], ['opinion', 'In my ___, ...'],
+        ['confident', 'sure that you can do things well'], ['texting', 'sending messages on your phone'], ['social media', 'Instagram, Snapchat...']
+      ]),
+      W('b1-lv-u18-1219-', 'Unit 18 · We Love Celebs!', [
+        ['curious', 'wanting to know about something'], ['lonely', 'sad because you are alone'], ['charming', 'pleasant, friendly and easy to like'],
+        ['delighted', 'very pleased'], ['annoyed', 'a bit angry'], ['rude', 'not polite'],
+        ['mansion', 'a very big, expensive house'], ['role model', 'someone young people want to be like'], ['unwell', 'ill, not well']
+      ]),
       W('b1-lv-u16-', 'Unit 16 · Lights, Camera, Action!', [
         ['soundtrack', 'the music of a film'], ['performance', 'how well an actor plays a role'], ['director', 'the person who directs a film'],
         ['lead role', 'the main part in a film'], ['red carpet', 'Film stars walk on it.'], ['paparazzi', 'photographers who follow famous people'],

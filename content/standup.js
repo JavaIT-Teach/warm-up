@@ -7,6 +7,10 @@ WU.content.standup = [
   /* ---------- 0. Beginner (A1) ---------- */
   {
     sentences: [
+      { id: "wk1219-a1-s-got-a-pet-fish-u3", text: "Stand up if you've got a pet fish.", pic: "fish", follow: "I've got ___ fish." },
+      { id: "wk1219-a1-s-tv-in-bedroom-u3", text: "Stand up if there's a TV in your bedroom.", pic: "TV", follow: "My TV is ___." },
+      { id: "wk1219-a1-s-home-is-a-flat-u3", text: "Stand up if your home is a flat.", pic: "city", follow: "There are ___ rooms in my flat." },
+      { id: "wk1219-a1-s-bag-is-new-u4", text: "Stand up if your bag is new.", pic: "bag", follow: "My bag is ___." },
       { id: "wk1212-a1-s-got-a-brother-u4", text: "Stand up if you've got a brother.", pic: "brother", follow: "His name is ___." },
       { id: "wk1212-a1-s-keys-in-bag-u4", text: "Stand up if you've got keys in your bag.", pic: "key", follow: "I've got ___ keys." },
       { id: "wk1212-a1-s-got-a-scarf-u4", text: "Stand up if you've got a scarf.", pic: "scarf", follow: "My scarf is ___." },
@@ -45,6 +49,10 @@ WU.content.standup = [
   /* ---------- 1. Elementary (A2) ---------- */
   {
     sentences: [
+      { id: "wk1219-a2-s-going-to-watch-tv-u17", text: "Stand up if you are going to watch TV this evening.", pic: "TV", follow: "I'm going to watch ___." },
+      { id: "wk1219-a2-s-fan-of-talent-show-u17", text: "Stand up if you are a fan of a talent show.", pic: "microphone", follow: "My favourite talent show is ___." },
+      { id: "wk1219-a2-s-feed-a-pet-u16", text: "Stand up if you feed a pet every day.", pic: "dog", follow: "I look after my ___." },
+      { id: "wk1219-a2-s-saw-a-dog-while-walking-u16", text: "Stand up if you saw a dog while you were walking here today.", pic: "dog", follow: "It was ___." },
       { id: "a2-s-stand-up-if-you-got-up", text: "Stand up if you got up before seven today.", pic: "clock", follow: "I got up at ___." },
       { id: "a2-s-stand-up-if-you-walked-here", text: "Stand up if you walked here today.", pic: "foot", follow: "I walked with ___." },
       { id: "a2-s-stand-up-if-you-have-a", text: "Stand up if you have a pet.", pic: "rabbit", follow: "My pet's name is ___." },
@@ -77,6 +85,10 @@ WU.content.standup = [
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   {
     sentences: [
+      { id: "wk1219-a2p-s-would-be-presenter-u18", text: "Stand up if you would be a TV presenter if you had the chance.", pic: "microphone", follow: "If I were a presenter, I'd ___." },
+      { id: "wk1219-a2p-s-done-babysitting-u18", text: "Stand up if you have ever done babysitting.", pic: "baby", follow: "I looked after ___." },
+      { id: "wk1219-a2p-s-told-not-to-use-phone-u17", text: "Stand up if a teacher has ever told you not to use your phone in class.", pic: "phone", follow: "The teacher told me not to ___." },
+      { id: "wk1219-a2p-s-job-with-uniform-u18", text: "Stand up if you would like a job with a uniform.", pic: "police officer", follow: "I'd like to be ___ because ___." },
       { id: "a2p-s-stand-up-if-you-have-ever", text: "Stand up if you have ever been on a plane.", pic: "plane", follow: "The first time I flew, I went to ___." },
       { id: "a2p-s-stand-up-if-you-have-met", text: "Stand up if you have met a famous person.", pic: "star", follow: "I met ___ in ___." },
       { id: "a2p-s-stand-up-if-you-have-tried", text: "Stand up if you have tried sushi.", pic: "rice", follow: "I tried it in ___. It was ___." },
@@ -107,6 +119,10 @@ WU.content.standup = [
   /* ---------- 3. Intermediate (B1) ---------- */
   {
     sentences: [
+      { id: "wk1219-b1-s-hair-cut-every-month-u18", text: "Stand up if you have your hair cut every month.", pic: "scissors", follow: "I usually have it cut at ___." },
+      { id: "wk1219-b1-s-fairly-confident-u17", text: "Stand up if you think you're a fairly confident person.", pic: "star", follow: "I'd describe myself as pretty ___ because ___." },
+      { id: "wk1219-b1-s-not-famous-despite-money-u18", text: "Stand up if you wouldn't want to be famous, despite the money.", pic: "money", follow: "I wouldn't want to be famous because of ___." },
+      { id: "wk1219-b1-s-food-delivered-u18", text: "Stand up if you have food delivered more than once a week.", pic: "pizza", follow: "We usually have ___ delivered." },
       { id: "b1-s-stand-up-if-you-would-rather", text: "Stand up if you would rather live in the city than the countryside.", pic: "city", follow: "I'd rather live in ___ because ___." },
       { id: "b1-s-stand-up-if-you-think-you", text: "Stand up if you think you spend too much time on your phone.", pic: "phone", follow: "I spend about ___ hours a day on ___." },
       { id: "b1-s-stand-up-if-you-have-ever", text: "Stand up if you have ever taught someone a skill.", pic: "teacher", follow: "I taught ___ how to ___." },

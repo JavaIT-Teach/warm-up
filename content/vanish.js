@@ -1,15 +1,20 @@
 /* Warm Up: content for VANISHING SENTENCE (writing). A sentence from the last lessons appears; the class reads it aloud.
    Words vanish a few at a time and the class reads it again, missing words too, until nothing is left.
    Then everyone writes the whole sentence on paper, and the words come back so students check their spelling.
-   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-12).
+   Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-19).
    items[level]: { id, text, focus, pic, stress }. stress = the stressed words, separated by commas (empty = automatic:
      the content words, not a / the / is / to...). Shown big in the first reading so the class reads with rhythm. focus = the grammar or vocabulary it practises (shown as a tag).
    id is PERMANENT: teacher edits (Edit mode) point at it. Never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.vanish = [
-  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12) ---------- */
+  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12); Unit 3 My Home, Unit 4 My Things Part 2 p.30-31 (added 2026-12-19) ---------- */
   {
     items: [
+      { id: "a1-vs-1219-u3-bath-in-bathroom", text: "There's a bath in the bathroom.", focus: "Unit 3 · there is + in / on", pic: "bath" },
+      { id: "a1-vs-1219-u3-two-windows", text: "There are two windows in my bedroom.", focus: "Unit 3 · there are", pic: "window" },
+      { id: "a1-vs-1219-u3-sister-pet-fish", text: "My sister's got two pet fish.", focus: "Unit 3 · have got (+)", pic: "fish" },
+      { id: "a1-vs-1219-u4-big-red-bag", text: "I've got a big red bag.", focus: "Unit 4 · adjective + colour", pic: "bag" },
+      { id: "a1-vs-1219-u4-have-you-got-ruler", text: "Have you got a ruler? No, I haven't.", focus: "Unit 4 · have got questions and short answers", pic: "ruler" },
       { id: "a1-vs-u0-these-pens-black", text: "These pens are black.", focus: "Unit 0 · this, that, these, those", pic: "pen" },
       { id: "a1-vs-u0-what-colour-desk", text: "What colour is that desk?", focus: "Unit 0 · What colour is...?", pic: "desk" },
       { id: "a1-vs-u0-an-orange", text: "This is an orange.", focus: "Unit 0 · a / an", pic: "orange" },
@@ -51,9 +56,14 @@ WU.content.vanish = [
       { id: "a1-vs-eat-fruit", text: "Eat fruit and you'll feel better.", focus: "Unit 9 · Health", pic: "apple" }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12); Unit 16 Amazing Animals Part 2, Unit 17 What Are You Watching? (added 2026-12-19) ---------- */
   {
     items: [
+      { id: "a2-vs-1219-u16-guide-dogs-buses", text: "Guide dogs help blind people get on and off buses.", focus: "Unit 16 · phrasal verbs", pic: "dog" },
+      { id: "a2-vs-1219-u16-feed-your-pet", text: "You should feed your pet every day.", focus: "Unit 16 · looking after pets", pic: "rabbit" },
+      { id: "a2-vs-1219-u17-going-to-watch", text: "I'm going to watch the match this evening.", focus: "Unit 17 · be going to", pic: "TV" },
+      { id: "a2-vs-1219-u17-isnt-going-to-play", text: "She isn't going to play tennis next Saturday.", focus: "Unit 17 · be going to: negative", pic: "tennis" },
+      { id: "a2-vs-1219-u17-would-you-like", text: "Would you like to come? Yes, I'd love to!", focus: "Unit 17 · invitations", pic: "" },
       { id: "a2-vs-u15-walking-deep-snow", text: "The explorers were walking through deep snow.", focus: "Unit 15 · past continuous", pic: "snow" },
       { id: "a2-vs-u15-what-were-you-doing", text: "What were you doing at eight o'clock yesterday?", focus: "Unit 15 · past continuous questions", pic: "clock" },
       { id: "a2-vs-u15-foggy-couldnt-see", text: "It was foggy, so we couldn't see the lake.", focus: "Unit 15 · the weather", pic: "" },
@@ -88,9 +98,15 @@ WU.content.vanish = [
       { id: "a2-vs-bright-red-cap", text: "His cap is bright red.", focus: "Unit 9 · clothes · pale / bright", pic: "cap" }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 17 Talented Part 1 (16, 17 added 2026-12-12) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 17 Talented Part 1 (16, 17 added 2026-12-12); Unit 17 Talented Part 2, Unit 18 The World of Work (added 2026-12-19) ---------- */
   {
     items: [
+      { id: "a2p-vs-1219-u17-told-not-to-run", text: "The father told his child not to run.", focus: "Unit 17 · reported commands", pic: "" },
+      { id: "a2p-vs-1219-u17-reminded-not-forget", text: "She reminded me not to forget my keys.", focus: "Unit 17 · reported commands: not to", pic: "key" },
+      { id: "a2p-vs-1219-u17-peaceful-colourful", text: "The garden was peaceful and colourful.", focus: "Unit 17 · adjectives: -al and -ful", pic: "flower" },
+      { id: "a2p-vs-1219-u18-if-i-were-journalist", text: "If I were a journalist, I'd write about fashion.", focus: "Unit 18 · second conditional", pic: "" },
+      { id: "a2p-vs-1219-u18-weekend-job-save", text: "If I had a weekend job, I'd save money.", focus: "Unit 18 · second conditional", pic: "piggy bank" },
+      { id: "a2p-vs-1219-u18-vet-degree", text: "You need a degree to become a vet.", focus: "Unit 18 · jobs", pic: "" },
       { id: "a2p-vs-u16-heat-water-boils", text: "If you heat water to 100 degrees, it boils.", focus: "Unit 16 · zero conditional", pic: "" },
       { id: "a2p-vs-u16-unless-you-text", text: "I won't come unless you text me later.", focus: "Unit 16 · first conditional: unless", pic: "" },
       { id: "a2p-vs-u16-carried-out-experiment", text: "We carried out a simple experiment in class.", focus: "Unit 16 · phrasal verbs: science", pic: "" },
@@ -125,9 +141,15 @@ WU.content.vanish = [
       { id: "a2p-vs-hurt-knee", text: "He fell and hurt his knee.", focus: "Unit 11 · parts of the body", pic: "" }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12); Unit 17 Getting the Message Part 2, Unit 18 We Love Celebs! (added 2026-12-19) ---------- */
   {
     items: [
+      { id: "b1-vs-1219-u17-asked-if-emails", text: "She asked him if he often wrote emails.", focus: "Unit 17 · reported questions", pic: "" },
+      { id: "b1-vs-1219-u17-wanted-know-where", text: "He wanted to know where I lived.", focus: "Unit 17 · reported questions: wh-", pic: "" },
+      { id: "b1-vs-1219-u17-fairly-confident", text: "I'm fairly confident, but I'm not very patient.", focus: "Unit 17 · adverbs of degree", pic: "" },
+      { id: "b1-vs-1219-u18-had-hair-cut", text: "I had my hair cut last week.", focus: "Unit 18 · have something done", pic: "" },
+      { id: "b1-vs-1219-u18-bike-stolen", text: "He had his bike stolen outside the cinema.", focus: "Unit 18 · have something done: victims", pic: "bike" },
+      { id: "b1-vs-1219-u18-despite-the-rain", text: "The fans camped out all night despite the rain.", focus: "Unit 18 · linkers: despite", pic: "rain" },
       { id: "b1-vs-u16-dad-enjoyed-performance", text: "My dad said he had really enjoyed the performance.", focus: "Unit 16 · reported speech", pic: "" },
       { id: "b1-vs-u16-suggested-see-musical", text: "She suggested that we see the new musical.", focus: "Unit 16 · reporting verbs: suggest that", pic: "" },
       { id: "b1-vs-u16-foreground-red-carpet", text: "In the foreground, there are two actors on the red carpet.", focus: "Unit 16 · describing a picture", pic: "" },

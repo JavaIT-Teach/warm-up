@@ -7,6 +7,11 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.hotseat = [
   /* ---------- 0. Beginner (A1) ---------- */
   { words: [
+      { id: "wk1219-a1-h-bed-u3", pic: "bed" },
+      { id: "wk1219-a1-h-bath-u3", pic: "bath" },
+      { id: "wk1219-a1-h-shower-u3", pic: "shower" },
+      { id: "wk1219-a1-h-clock-u3", pic: "clock" },
+      { id: "wk1219-a1-h-pet-fish-u3", text: "pet fish", pic: "fish" },
       { id: "wk1212-a1-h-wallet-u4", pic: "wallet" },
       { id: "wk1212-a1-h-scarf-u4", pic: "scarf" },
       { id: "wk1212-a1-h-gloves-u4", pic: "gloves" },
@@ -102,6 +107,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 1. Elementary (A2) ---------- */
   { words: [
+      { id: "wk1219-a2-h-remote-control-u17", text: "remote control" },
+      { id: "wk1219-a2-h-cartoon-u17", text: "cartoon" },
+      { id: "wk1219-a2-h-quiz-show-u17", text: "quiz show" },
+      { id: "wk1219-a2-h-audience-u17", text: "audience" },
+      { id: "wk1219-a2-h-helicopter-u16", text: "helicopter", pic: "helicopter" },
+      { id: "wk1219-a2-h-guide-dog-u16", text: "guide dog", pic: "dog" },
       { id: "wk1212-a2-h-lake-u15", text: "lake" },
       { id: "wk1212-a2-h-cliff-u15", text: "cliff" },
       { id: "wk1212-a2-h-footprint-u15", text: "footprint" },
@@ -201,6 +212,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   { words: [
+      { id: "wk1219-a2p-h-architect-u18", text: "architect", banned: "buildings, design, house" },
+      { id: "wk1219-a2p-h-hairdresser-u18", text: "hairdresser", banned: "hair, cut, salon" },
+      { id: "wk1219-a2p-h-journalist-u18", text: "journalist", banned: "news, write, newspaper" },
+      { id: "wk1219-a2p-h-babysitter-u18", text: "babysitter", banned: "children, baby, parents" },
+      { id: "wk1219-a2p-h-pharmacist-u18", text: "pharmacist", banned: "medicine, chemist, doctor" },
+      { id: "wk1219-a2p-h-vet-u18", text: "vet", banned: "animals, doctor, pets" },
       { id: "wk1212-a2p-h-scientist-u16", text: "scientist", banned: "science, experiment, job" },
       { id: "wk1212-a2p-h-invention-u16", text: "invention", banned: "invent, new, idea" },
       { id: "wk1212-a2p-h-gallery-u17", text: "gallery", banned: "paintings, art, museum" },
@@ -298,6 +315,12 @@ WU.content.hotseat = [
     ] },
   /* ---------- 3. Intermediate (B1) ---------- */
   { words: [
+      { id: "wk1219-b1-h-selfie-u18", text: "selfie", banned: "photo, phone, yourself" },
+      { id: "wk1219-b1-h-role-model-u18", text: "role model", banned: "example, copy, young" },
+      { id: "wk1219-b1-h-signed-photo-u18", text: "signed photo", banned: "autograph, name, famous" },
+      { id: "wk1219-b1-h-mansion-u18", text: "mansion", banned: "house, big, rich" },
+      { id: "wk1219-b1-h-charity-concert-u18", text: "charity concert", banned: "money, music, help" },
+      { id: "wk1219-b1-h-private-life-u18", text: "private life", banned: "secret, home, family" },
       { id: "wk1212-b1-h-red-carpet-u16", text: "red carpet", banned: "film, stars, walk" },
       { id: "wk1212-b1-h-paparazzi-u16", text: "paparazzi", banned: "photos, famous, cameras" },
       { id: "wk1212-b1-h-lead-role-u16", text: "lead role", banned: "actor, main, film" },

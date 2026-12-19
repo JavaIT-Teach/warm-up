@@ -7,6 +7,10 @@ WU.content.chat = [
   /* ---------- 0. Beginner (A1) ---------- */
   {
     questions: [
+      { id: "wk1219-a1-c-house-or-flat-u3", ask: "Is your home a house or a flat?", answer: "It's a ___.", report: "___'s home is a ___.", pic: "house" },
+      { id: "wk1219-a1-c-in-your-bedroom-u3", ask: "What's in your bedroom?", answer: "There's a ___. There are ___.", report: "There's a ___ in ___'s bedroom.", pic: "bed" },
+      { id: "wk1219-a1-c-fav-colour-u3", ask: "What's your favourite colour?", answer: "My favourite colour is ___.", report: "___'s favourite colour is ___.", pic: "c-blue" },
+      { id: "wk1219-a1-c-phone-new-or-old-u4", ask: "Is your phone new or old?", answer: "It's ___.", report: "___'s phone is ___.", pic: "phone" },
       { id: "wk1212-a1-c-how-old-u1", ask: "How old are you?", answer: "I'm ___.", report: "___ is ___.", pic: "cake" },
       { id: "wk1212-a1-c-got-brother-sister-u4", ask: "Have you got a brother or a sister?", answer: "Yes, I have. / No, I haven't.", report: "___ has got a ___.", pic: "sister" },
       { id: "wk1212-a1-c-bag-colour-u0", ask: "What colour is your bag?", answer: "My bag is ___.", report: "___'s bag is ___.", pic: "bag" },
@@ -32,6 +36,10 @@ WU.content.chat = [
   /* ---------- 1. Elementary (A2) ---------- */
   {
     questions: [
+      { id: "wk1219-a2-c-tomorrow-morning-u17", ask: "What are you going to do tomorrow morning?", answer: "I'm going to ___.", report: "___ is going to ___ tomorrow morning.", pic: "sun" },
+      { id: "wk1219-a2-c-fav-tv-programme-u17", ask: "What's your favourite TV programme?", answer: "My favourite programme is ___. It's a ___.", report: "___'s favourite programme is ___.", pic: "TV" },
+      { id: "wk1219-a2-c-would-you-like-to-come-u17", ask: "Would you like to come to the cinema next Saturday?", answer: "Yes, I'd love to! / Sorry, I can't. I'm going to ___.", report: "___ would love to come. / ___ is going to ___.", pic: "invitation" },
+      { id: "wk1219-a2-c-watching-last-night-u16", ask: "What were you watching on TV last night?", answer: "I was watching ___.", report: "___ was watching ___ last night.", pic: "phone" },
       { id: "a2-c-last-weekend", ask: "What did you do last weekend?", answer: "I ___.", report: "Last weekend ___ ___.", pic: "park" },
       { id: "a2-c-film-yesterday", ask: "Did you watch a film yesterday?", answer: "Yes, I did. / No, I didn't.", report: "___ watched ___.", pic: "TV" },
       { id: "a2-c-fav-game", ask: "What's your favourite game?", answer: "My favourite game is ___.", report: "___'s favourite game is ___.", pic: "a-games" },
@@ -49,6 +57,10 @@ WU.content.chat = [
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   {
     questions: [
+      { id: "wk1219-a2p-c-famous-singer-u18", ask: "What would you do if you were a famous singer?", answer: "If I were a famous singer, I'd ___.", report: "___ would ___.", pic: "singer" },
+      { id: "wk1219-a2p-c-weekend-job-u18", ask: "If you had a weekend job, what would you do?", answer: "I'd ___ because ___.", report: "___ would ___.", pic: "wallet" },
+      { id: "wk1219-a2p-c-teacher-told-u17", ask: "What did a teacher tell you to do this week?", answer: "My teacher told me to ___.", report: "___'s teacher told them to ___.", pic: "teacher" },
+      { id: "wk1219-a2p-c-job-for-a-day-u18", ask: "Which job would you do for a day if you could?", answer: "I'd be ___ for a day because ___.", report: "___ would be ___ for a day.", pic: "firefighter" },
       { id: "a2p-c-ever-concert", ask: "Have you ever been to a concert?", answer: "Yes, I have. I saw ___. / No, I haven't.", report: "___ has seen ___.", pic: "microphone" },
       { id: "a2p-c-going-weekend", ask: "What are you going to do this weekend?", answer: "I'm going to ___.", report: "___ is going to ___.", pic: "sun" },
       { id: "a2p-c-ever-famous", ask: "Have you ever met a famous person?", answer: "Yes, I have. / No, I haven't.", report: "___ met ___.", pic: "star" },
@@ -64,6 +76,10 @@ WU.content.chat = [
   /* ---------- 3. Intermediate (B1) ---------- */
   {
     questions: [
+      { id: "wk1219-b1-c-role-model-u18", ask: "Which celebrity do you think is a good role model?", answer: "I think ___ is a good role model because ___.", report: "___ thinks ___ is a good role model.", pic: "star" },
+      { id: "wk1219-b1-c-love-to-have-done-u18", ask: "What would you love to have done for you?", answer: "I'd love to have my ___ ___.", report: "___ would love to have ___.", pic: "scissors" },
+      { id: "wk1219-b1-c-teacher-asked-u17", ask: "What did your teacher ask you in the last lesson?", answer: "My teacher asked me if / what ___.", report: "___'s teacher asked them ___.", pic: "teacher" },
+      { id: "wk1219-b1-c-leave-celebs-alone-u18", ask: "Should reporters leave celebrities alone?", answer: "It depends, doesn't it? ___", report: "___ thinks ___.", pic: "camera" },
       { id: "b1-c-rather-city", ask: "Would you rather live in a big city or a small town?", answer: "I'd rather ___ because ___.", report: "___ would rather ___ because ___.", pic: "city" },
       { id: "b1-c-if-famous", ask: "If you could be famous for one day, what would you do?", answer: "I would ___.", report: "___ would ___.", pic: "star" },
       { id: "b1-c-used-to", ask: "What did you use to love when you were a child?", answer: "I used to love ___.", report: "___ used to love ___.", pic: "kite" },

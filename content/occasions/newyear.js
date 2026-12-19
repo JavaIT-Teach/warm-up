@@ -2,11 +2,13 @@
    Adds items with theme: 'newyear' to the games' lists, per level (0 = Beginner, 1 = Elementary, 2 = Pre-Intermediate,
    3 = Intermediate). Same item formats and permanent-id rules as each game's own content file.
    Language: taught material + a few theme words (New Year tree, fireworks, present, snowman, midnight, wish, party).
-   Re-checked 2026-12-12 against what every group has been taught by then (safe for Dec 25-31):
-   - Beginner (Beginner 14:00 Mon/Wed/Fri: Units 0, 1, 2 and Unit 4 p.28-29): be, have got, this / that, colours, numbers,
-     family, feelings, classroom and Unit 4 things, my / your / our. No present simple (I like), can, past or there is, so
+   Re-checked 2026-12-19 against what every group has been taught by then (safe for Dec 25-31; no classes Dec 29 - Jan 3):
+   - Beginner (Beginner 14:00 Mon/Wed/Fri: Units 0-4): be, have got (+ / - / ?), there is / there are + in / on, this / that,
+     colours, numbers, months, family, feelings, classroom, home and Unit 4 things, adjectives (big / small, new / old...),
+     my / your / our / their, 's. No present simple (I like), can or past ("cold" and "please" are not taught either), so
      Tug of War and Four Zones items carry their own frames instead of the level frame "I like ___.".
-   - Elementary (up to Unit 16 Part 1): past simple and past continuous, should, comparatives / superlatives; no going to.
+   - Elementary (up to Unit 17): past simple and past continuous, should, comparatives / superlatives, be going to.
+   - Pre-Intermediate (up to Unit 18) and Intermediate (up to Unit 18): no "gadget", "decorate", "countdown", "wrapping paper", "handmade".
    - Pre-Intermediate and Intermediate: Hot Seat words have banned words like the level's own list (banN 1 / 2).
    - Intermediate: "promise" (Unit 17) instead of the untaught "resolution"; second conditional instead of "would rather". */
 (function () {
@@ -18,7 +20,7 @@
     { id: 'ny-a1-c-things', name: 'New Year things', tag: 'newyear', icon: 'ny-tree', frame: "It's ___.", examples: ['ny-tree', 'fireworks', 'present', 'snowman'] },
     { id: 'ny-a1-c-party-food', name: 'New Year tree colours', tag: 'colour', icon: 'ny-tree', frame: 'My New Year tree is ___.', examples: ['c-green', 'c-red', 'c-white', 'c-yellow'] },
     { id: 'ny-a1-c-presents', name: 'Presents for my family', tag: 'bag', icon: 'present', frame: "It's ___.", examples: ['watch', 'scarf', 'wallet', 'chocolate'] },
-    { id: 'ny-a1-c-winter', name: 'Clothes for a cold day', tag: 'cold', icon: 'snowman', frame: "I've got ___.", examples: ['scarf', 'gloves', 'hat', { w: 'coat', art: 'a', pic: 'jacket' }] }
+    { id: 'ny-a1-c-winter', name: 'Clothes for my snowman', tag: 'cold', icon: 'snowman', frame: 'My snowman has got ___.', examples: ['scarf', 'gloves', 'hat', { w: 'coat', art: 'a', pic: 'jacket' }] }
   ]);
   // Theme words + taught Unit 1 / Unit 4 things (ids kept from the first version: star, cake... now show taught words).
   add('hotseat', 'words', 0, [
@@ -34,12 +36,12 @@
     { id: 'ny-a1-h-clock', pic: 'watch' }
   ]);
   add('tug', 'topics', 0, [
-    { id: 'ny-a1-t-cake-vs-sweets', left: 'chocolate', leftPic: 'chocolate', right: 'oranges', rightPic: 'orange', frame: '___, please!' },
+    { id: 'ny-a1-t-cake-vs-sweets', left: 'chocolate', leftPic: 'chocolate', right: 'an orange', rightPic: 'orange', frame: '___ is nice!' },
     { id: 'ny-a1-t-snow-vs-sun', left: 'fireworks', leftPic: 'fireworks', right: 'snowmen', rightPic: 'snowman', frame: '___ are nice!' },
     { id: 'ny-a1-t-presents-vs-parties', left: 'presents', leftPic: 'present', right: 'parties', rightPic: 'balloon', frame: '___ are nice!' }
   ]);
   add('standup', 'sentences', 0, [
-    { id: 'ny-a1-s-like-snow', text: "Stand up if you're cold today.", pic: 'snow', follow: "I'm ___." },
+    { id: 'ny-a1-s-like-snow', text: "Stand up if you're happy today.", pic: 'balloon', follow: "I'm happy and ___." },
     { id: 'ny-a1-s-tree-at-home', text: "Stand up if your family has got a New Year tree.", pic: 'ny-tree', follow: 'Our tree is ___.' },
     { id: 'ny-a1-s-like-presents', text: "Stand up if you've got a present for your family.", pic: 'present', follow: "It's ___." },
     { id: 'ny-a1-s-like-cake', text: 'Stand up if your birthday is in December.', pic: 'cake', follow: "I'm ___." }
@@ -86,7 +88,7 @@
     { id: 'ny-a2p-h-fireworks', text: 'fireworks', banned: 'sky, night, colours' },
     { id: 'ny-a2p-h-midnight', text: 'midnight', banned: 'twelve, night, clock' },
     { id: 'ny-a2p-h-present', text: 'present', banned: 'give, birthday, box' },
-    { id: 'ny-a2p-h-new-year-tree', text: 'New Year tree', banned: 'green, lights, decorate' },
+    { id: 'ny-a2p-h-new-year-tree', text: 'New Year tree', banned: 'green, lights, December' },
     { id: 'ny-a2p-h-countdown', text: 'snowman', banned: 'snow, white, winter' },
     { id: 'ny-a2p-h-party', text: 'party', banned: 'music, dance, friends' },
     { id: 'ny-a2p-h-holiday', text: 'holiday', banned: 'school, work, travel' },
@@ -108,7 +110,7 @@
   add('zones', 'questions', 2, [
     { id: 'ny-a2p-z-tradition', q: 'Best New Year tradition?', a1: 'fireworks', p1: 'fireworks', a2: 'a family dinner', p2: 'family', a3: 'presents', p3: 'present', a4: 'watching TV', p4: 'TV' },
     { id: 'ny-a2p-z-next-year', q: 'Next year, I want to...', a1: 'learn something new', p1: 'book', a2: 'travel', p2: 'plane', a3: 'do more sport', p3: 'football', a4: 'make new friends', p4: 'family' },
-    { id: 'ny-a2p-z-present', q: 'Best New Year present?', a1: 'a trip', p1: 'plane', a2: 'clothes', p2: 'T-shirt', a3: 'a gadget', p3: 'phone', a4: 'money', p4: 'money' }
+    { id: 'ny-a2p-z-present', q: 'Best New Year present?', a1: 'a trip', p1: 'plane', a2: 'clothes', p2: 'T-shirt', a3: 'a new phone', p3: 'phone', a4: 'money', p4: 'money' }
   ]);
 
   /* ---------- 3. Intermediate ---------- */
@@ -121,19 +123,19 @@
   add('hotseat', 'words', 3, [
     { id: 'ny-b1-h-new-year-resolution', text: 'New Year party', banned: 'music, friends, midnight' },
     { id: 'ny-b1-h-fireworks', text: 'fireworks', banned: 'sky, night, colours' },
-    { id: 'ny-b1-h-countdown', text: 'countdown', banned: 'ten, numbers, midnight' },
+    { id: 'ny-b1-h-countdown', text: 'New Year wish', banned: 'want, hope, future' },
     { id: 'ny-b1-h-midnight', text: 'midnight', banned: 'twelve, night, clock' },
     { id: 'ny-b1-h-celebration', text: 'celebration', banned: 'party, celebrate, happy' },
     { id: 'ny-b1-h-tradition', text: 'tradition', banned: 'old, every year, family' },
     { id: 'ny-b1-h-grandfather-frost', text: 'Grandfather Frost', banned: 'presents, beard, children' },
     { id: 'ny-b1-h-new-year-s-eve', text: "New Year's Eve", banned: 'December, night, midnight' },
-    { id: 'ny-b1-h-wrapping-paper', text: 'wrapping paper', banned: 'present, wrap, colourful' },
+    { id: 'ny-b1-h-wrapping-paper', text: 'present', banned: 'give, birthday, box' },
     { id: 'ny-b1-h-winter-holiday', text: 'winter holiday', banned: 'school, cold, January' }
   ]);
   add('tug', 'topics', 3, [
     { id: 'ny-b1-t-family-vs-friends', left: 'celebrating with family', leftPic: 'family', right: 'celebrating with friends', rightPic: 'balloon' },
     { id: 'ny-b1-t-resolutions-vs-moment', left: 'making promises for the new year', leftPic: 'book', right: 'just enjoying the moment', rightPic: 'fireworks' },
-    { id: 'ny-b1-t-expensive-vs-handmade', left: 'expensive presents', leftPic: 'money', right: 'handmade presents', rightPic: 'present' }
+    { id: 'ny-b1-t-expensive-vs-handmade', left: 'expensive presents', leftPic: 'money', right: 'presents you make yourself', rightPic: 'present' }
   ]);
   add('standup', 'sentences', 3, [
     { id: 'ny-b1-s-used-to-believe', text: 'Stand up if you used to believe in Grandfather Frost.', pic: 'present', follow: 'I used to think ___.' },
@@ -142,7 +144,7 @@
     { id: 'ny-b1-s-decided', text: "Stand up if you have already decided what to do on New Year's Eve.", pic: 'clock', follow: "I'm going to ___." }
   ]);
   add('zones', 'questions', 3, [
-    { id: 'ny-b1-z-important', q: 'Most important part of New Year?', a1: 'family', p1: 'family', a2: 'food', p2: 'cake', a3: 'presents', p3: 'present', a4: 'the countdown', p4: 'clock' },
+    { id: 'ny-b1-z-important', q: 'Most important part of New Year?', a1: 'family', p1: 'family', a2: 'food', p2: 'cake', a3: 'presents', p3: 'present', a4: 'midnight', p4: 'clock' },
     { id: 'ny-b1-z-resolution', q: 'Best promise to make for the new year?', a1: 'learn a language', p1: 'book', a2: 'exercise more', p2: 'football', a3: 'save money', p3: 'money', a4: 'spend less time online', p4: 'phone' },
     { id: 'ny-b1-z-where', q: 'If you could, where would you celebrate?', a1: 'in the mountains', p1: 'mountain', a2: 'on a beach', p2: 'beach', a3: 'in a big city', p3: 'city', a4: 'at home', p4: 'house' }
   ]);

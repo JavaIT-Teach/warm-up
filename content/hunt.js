@@ -1,5 +1,5 @@
 /* Warm Up: content for WORD HUNT (reading). A letter grid hides words from the last lessons; the class reads the clues,
-   finds the words and shows where they are. Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-12).
+   finds the words and shows where they are. Built from the taught lessons in the Lesson Plan Builder (weekly job, 2026-11-15; topped up 2026-12-19).
    sets[level]  : { id, name }  one puzzle per set (N = next set). name is shown above the clues.
    words[level] : { id, set, word, clue, pic }
      set  = the id of its set. word = the hidden word (letters only are used in the grid; max the grid size).
@@ -8,9 +8,12 @@
    id is PERMANENT: teacher edits (Edit mode) point at it. Never change or reuse an id. */
 window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.hunt = [
-  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12) ---------- */
+  /* ---------- 0. Beginner (A1): Unit 0 In the Classroom to Unit 14 Out and About (Units 0, 1, 2, 4 p.28-29 added 2026-12-12; Unit 2 feelings, Unit 3, Unit 4 p.30-31 added 2026-12-19) ---------- */
   {
     sets: [
+      { id: "a1-wh-set-u2-1219-feelings", name: "Unit 2 · How do you feel?" },
+      { id: "a1-wh-set-u3-1219-home", name: "Unit 3 · My home" },
+      { id: "a1-wh-set-u4-1219-adjectives", name: "Unit 4 · Big or small?" },
       { id: "a1-wh-set-u0-classroom", name: "Unit 0 · Classroom" },
       { id: "a1-wh-set-u1-objects", name: "Unit 1 · Objects" },
       { id: "a1-wh-set-u2-family", name: "Unit 2 · My family" },
@@ -26,6 +29,35 @@ WU.content.hunt = [
       { id: "a1-wh-set-day", name: "Unit 7 · My day" }
     ],
     words: [
+      { id: "a1-wh-u2-1219-happy", set: "a1-wh-set-u2-1219-feelings", word: "happy", clue: "a feeling: not sad", pic: "" },
+      { id: "a1-wh-u2-1219-sad", set: "a1-wh-set-u2-1219-feelings", word: "sad", clue: "a feeling: not happy", pic: "" },
+      { id: "a1-wh-u2-1219-bored", set: "a1-wh-set-u2-1219-feelings", word: "bored", clue: "Is the film funny? No. I'm ___.", pic: "" },
+      { id: "a1-wh-u2-1219-hot", set: "a1-wh-set-u2-1219-feelings", word: "hot", clue: "It's 40 degrees. I'm ___.", pic: "sun" },
+      { id: "a1-wh-u2-1219-hungry", set: "a1-wh-set-u2-1219-feelings", word: "hungry", clue: "I'm ___. An apple, please!", pic: "apple" },
+      { id: "a1-wh-u2-1219-tired", set: "a1-wh-set-u2-1219-feelings", word: "tired", clue: "I'm ___. My bed, please!", pic: "bed" },
+      { id: "a1-wh-u2-1219-angry", set: "a1-wh-set-u2-1219-feelings", word: "angry", clue: "Grrr! He's ___.", pic: "" },
+      { id: "a1-wh-u2-1219-funny", set: "a1-wh-set-u2-1219-feelings", word: "funny", clue: "Ha ha! You're ___!", pic: "" },
+      { id: "a1-wh-u2-1219-clever", set: "a1-wh-set-u2-1219-feelings", word: "clever", clue: "She's ___: 10 out of 10!", pic: "" },
+      { id: "a1-wh-u3-1219-bathroom", set: "a1-wh-set-u3-1219-home", word: "bathroom", clue: "There's a bath in the ___.", pic: "bath" },
+      { id: "a1-wh-u3-1219-bedroom", set: "a1-wh-set-u3-1219-home", word: "bedroom", clue: "There's a bed in the ___.", pic: "bed" },
+      { id: "a1-wh-u3-1219-kitchen", set: "a1-wh-set-u3-1219-home", word: "kitchen", clue: "a room in the house", pic: "fridge" },
+      { id: "a1-wh-u3-1219-hall", set: "a1-wh-set-u3-1219-home", word: "hall", clue: "a room: the door is in it", pic: "" },
+      { id: "a1-wh-u3-1219-window", set: "a1-wh-set-u3-1219-home", word: "window", clue: "a door and a ___", pic: "window" },
+      { id: "a1-wh-u3-1219-door", set: "a1-wh-set-u3-1219-home", word: "door", clue: "a ___ and a window", pic: "door" },
+      { id: "a1-wh-u3-1219-shower", set: "a1-wh-set-u3-1219-home", word: "shower", clue: "It's in the bathroom.", pic: "shower" },
+      { id: "a1-wh-u3-1219-clock", set: "a1-wh-set-u3-1219-home", word: "clock", clue: "It's on the wall: 1, 2, 3... 12", pic: "clock" },
+      { id: "a1-wh-u3-1219-bookcase", set: "a1-wh-set-u3-1219-home", word: "bookcase", clue: "My books are in it.", pic: "book" },
+      { id: "a1-wh-u3-1219-guitar", set: "a1-wh-set-u3-1219-home", word: "guitar", clue: "I've got a ___. I play music.", pic: "guitar" },
+      { id: "a1-wh-u4-1219-big", set: "a1-wh-set-u4-1219-adjectives", word: "big", clue: "not small", pic: "" },
+      { id: "a1-wh-u4-1219-small", set: "a1-wh-set-u4-1219-adjectives", word: "small", clue: "not big", pic: "" },
+      { id: "a1-wh-u4-1219-long", set: "a1-wh-set-u4-1219-adjectives", word: "long", clue: "a ___ scarf: not short", pic: "scarf" },
+      { id: "a1-wh-u4-1219-short", set: "a1-wh-set-u4-1219-adjectives", word: "short", clue: "a ___ ruler: not long", pic: "ruler" },
+      { id: "a1-wh-u4-1219-new", set: "a1-wh-set-u4-1219-adjectives", word: "new", clue: "not old", pic: "" },
+      { id: "a1-wh-u4-1219-old", set: "a1-wh-set-u4-1219-adjectives", word: "old", clue: "not new", pic: "" },
+      { id: "a1-wh-u4-1219-clean", set: "a1-wh-set-u4-1219-adjectives", word: "clean", clue: "not dirty", pic: "" },
+      { id: "a1-wh-u4-1219-dirty", set: "a1-wh-set-u4-1219-adjectives", word: "dirty", clue: "not clean", pic: "" },
+      { id: "a1-wh-u4-1219-light", set: "a1-wh-set-u4-1219-adjectives", word: "light", clue: "___ blue: not dark blue", pic: "" },
+      { id: "a1-wh-u4-1219-dark", set: "a1-wh-set-u4-1219-adjectives", word: "dark", clue: "___ brown: not light brown", pic: "" },
       { id: "a1-wh-u0-pen", set: "a1-wh-set-u0-classroom", word: "pen", clue: "a classroom object", pic: "pen" },
       { id: "a1-wh-u0-pencil", set: "a1-wh-set-u0-classroom", word: "pencil", clue: "a classroom object", pic: "pencil" },
       { id: "a1-wh-u0-ruler", set: "a1-wh-set-u0-classroom", word: "ruler", clue: "a classroom object", pic: "ruler" },
@@ -137,9 +169,11 @@ WU.content.hunt = [
       { id: "a1-wh-school", set: "a1-wh-set-day", word: "school", clue: "walk to ___", pic: "school" }
     ]
   },
-  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 16 Amazing Animals Part 1 (15, 16 added 2026-12-12) ---------- */
+  /* ---------- 1. Elementary (A2): Unit 7 An Exciting Trip to Unit 17 What Are You Watching? (15, 16 added 2026-12-12; 16 Part 2, 17 added 2026-12-19) ---------- */
   {
     sets: [
+      { id: "a2-wh-set-u16-1219-helpers", name: "Unit 16 · Animal helpers" },
+      { id: "a2-wh-set-u17-1219-tv", name: "Unit 17 · TV shows" },
       { id: "a2-wh-set-u15-places", name: "Unit 15 · Geographical features" },
       { id: "a2-wh-set-u16-animals", name: "Unit 16 · Animals" },
       { id: "a2-wh-set-u13-ill", name: "Unit 13 · Illness" },
@@ -153,6 +187,27 @@ WU.content.hunt = [
       { id: "a2-wh-set-verbs", name: "Unit 7 · Past simple" }
     ],
     words: [
+      { id: "a2-wh-u16-1219-blind", set: "a2-wh-set-u16-1219-helpers", word: "blind", clue: "A ___ person can't see.", pic: "" },
+      { id: "a2-wh-u16-1219-horse", set: "a2-wh-set-u16-1219-helpers", word: "horse", clue: "A guide ___ can help blind people too.", pic: "horse" },
+      { id: "a2-wh-u16-1219-lifeguard", set: "a2-wh-set-u16-1219-helpers", word: "lifeguard", clue: "This person saves people in the water.", pic: "" },
+      { id: "a2-wh-u16-1219-helicopter", set: "a2-wh-set-u16-1219-helpers", word: "helicopter", clue: "Dogs jump from it into the sea.", pic: "helicopter" },
+      { id: "a2-wh-u16-1219-cage", set: "a2-wh-set-u16-1219-helpers", word: "cage", clue: "Clean the rabbit's ___ once a week.", pic: "rabbit" },
+      { id: "a2-wh-u16-1219-feed", set: "a2-wh-set-u16-1219-helpers", word: "feed", clue: "___ your pet every day.", pic: "" },
+      { id: "a2-wh-u16-1219-thirsty", set: "a2-wh-set-u16-1219-helpers", word: "thirsty", clue: "Animals get hungry and ___ like us.", pic: "water" },
+      { id: "a2-wh-u16-1219-kind", set: "a2-wh-set-u16-1219-helpers", word: "kind", clue: "Be ___ to your pet. Don't hurt it.", pic: "" },
+      { id: "a2-wh-u16-1219-purse", set: "a2-wh-set-u16-1219-helpers", word: "purse", clue: "Martha dropped her ___.", pic: "" },
+      { id: "a2-wh-u16-1219-handbag", set: "a2-wh-set-u16-1219-helpers", word: "handbag", clue: "Her purse fell out of her ___.", pic: "bag" },
+      { id: "a2-wh-u17-1219-cartoon", set: "a2-wh-set-u17-1219-tv", word: "cartoon", clue: "a programme with drawings, often funny", pic: "" },
+      { id: "a2-wh-u17-1219-news", set: "a2-wh-set-u17-1219-tv", word: "news", clue: "Watch the ___ to know what is happening.", pic: "" },
+      { id: "a2-wh-u17-1219-series", set: "a2-wh-set-u17-1219-tv", word: "series", clue: "a programme with a lot of episodes", pic: "" },
+      { id: "a2-wh-u17-1219-channel", set: "a2-wh-set-u17-1219-tv", word: "channel", clue: "BBC One is a TV ___.", pic: "" },
+      { id: "a2-wh-u17-1219-stream", set: "a2-wh-set-u17-1219-tv", word: "stream", clue: "watch on the internet: ___ a film", pic: "" },
+      { id: "a2-wh-u17-1219-live", set: "a2-wh-set-u17-1219-tv", word: "live", clue: "happening now, not recorded", pic: "" },
+      { id: "a2-wh-u17-1219-judges", set: "a2-wh-set-u17-1219-tv", word: "judges", clue: "They choose the winner.", pic: "" },
+      { id: "a2-wh-u17-1219-audience", set: "a2-wh-set-u17-1219-tv", word: "audience", clue: "the people who watch a show in the studio", pic: "" },
+      { id: "a2-wh-u17-1219-prize", set: "a2-wh-set-u17-1219-tv", word: "prize", clue: "The winner gets it.", pic: "trophy" },
+      { id: "a2-wh-u17-1219-stage", set: "a2-wh-set-u17-1219-tv", word: "stage", clue: "The singers perform on it.", pic: "microphone" },
+      { id: "a2-wh-u17-1219-studio", set: "a2-wh-set-u17-1219-tv", word: "studio", clue: "Talent shows are made in a ___.", pic: "" },
       { id: "a2-wh-u15-lake", set: "a2-wh-set-u15-places", word: "lake", clue: "Loch Ness is a ___ in Scotland.", pic: "" },
       { id: "a2-wh-u15-river", set: "a2-wh-set-u15-places", word: "river", clue: "The Amu Darya is a long ___.", pic: "" },
       { id: "a2-wh-u15-mountain", set: "a2-wh-set-u15-places", word: "mountain", clue: "very high: Chimgan is one", pic: "mountain" },
@@ -251,9 +306,11 @@ WU.content.hunt = [
       { id: "a2-wh-slept", set: "a2-wh-set-verbs", word: "slept", clue: "sleep → ?", pic: "" }
     ]
   },
-  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 17 Talented Part 1 (16, 17 added 2026-12-12) ---------- */
+  /* ---------- 2. Pre-Intermediate (A2+): Unit 9 Shop Till You Drop to Unit 18 The World of Work (16, 17 added 2026-12-12; 17 Part 2, 18 added 2026-12-19) ---------- */
   {
     sets: [
+      { id: "a2p-wh-set-u17-1219-adjectives", name: "Unit 17 · -al and -ful" },
+      { id: "a2p-wh-set-u18-1219-jobs", name: "Unit 18 · Jobs" },
       { id: "a2p-wh-set-u16-experiments", name: "Unit 16 · Doing experiments" },
       { id: "a2p-wh-set-u17-arts", name: "Unit 17 · Arts and entertainment" },
       { id: "a2p-wh-set-u15-computer", name: "Unit 15 · Computer phrases" },
@@ -266,6 +323,28 @@ WU.content.hunt = [
       { id: "a2p-wh-set-money", name: "Unit 9 · Money and shopping" }
     ],
     words: [
+      { id: "a2p-wh-u17-1219-colourful", set: "a2p-wh-set-u17-1219-adjectives", word: "colourful", clue: "with a lot of colours", pic: "" },
+      { id: "a2p-wh-u17-1219-peaceful", set: "a2p-wh-set-u17-1219-adjectives", word: "peaceful", clue: "quiet, with no noise or fighting", pic: "" },
+      { id: "a2p-wh-u17-1219-original", set: "a2p-wh-set-u17-1219-adjectives", word: "original", clue: "new and different, not a copy", pic: "" },
+      { id: "a2p-wh-u17-1219-painful", set: "a2p-wh-set-u17-1219-adjectives", word: "painful", clue: "It hurts!", pic: "" },
+      { id: "a2p-wh-u17-1219-cheerful", set: "a2p-wh-set-u17-1219-adjectives", word: "cheerful", clue: "happy and smiling", pic: "" },
+      { id: "a2p-wh-u17-1219-stressful", set: "a2p-wh-set-u17-1219-adjectives", word: "stressful", clue: "Exams can be ___.", pic: "" },
+      { id: "a2p-wh-u17-1219-digital", set: "a2p-wh-set-u17-1219-adjectives", word: "digital", clue: "a ___ camera, ___ music", pic: "" },
+      { id: "a2p-wh-u17-1219-useful", set: "a2p-wh-set-u17-1219-adjectives", word: "useful", clue: "It helps you a lot.", pic: "" },
+      { id: "a2p-wh-u17-1219-careful", set: "a2p-wh-set-u17-1219-adjectives", word: "careful", clue: "Be ___! The road is busy.", pic: "" },
+      { id: "a2p-wh-u17-1219-traditional", set: "a2p-wh-set-u17-1219-adjectives", word: "traditional", clue: "done in the same way for many years", pic: "" },
+      { id: "a2p-wh-u17-1219-cultural", set: "a2p-wh-set-u17-1219-adjectives", word: "cultural", clue: "about the art, music and life of a country", pic: "" },
+      { id: "a2p-wh-u18-1219-architect", set: "a2p-wh-set-u18-1219-jobs", word: "architect", clue: "designs buildings", pic: "" },
+      { id: "a2p-wh-u18-1219-builder", set: "a2p-wh-set-u18-1219-jobs", word: "builder", clue: "builds houses", pic: "" },
+      { id: "a2p-wh-u18-1219-vet", set: "a2p-wh-set-u18-1219-jobs", word: "vet", clue: "a doctor for animals", pic: "" },
+      { id: "a2p-wh-u18-1219-politician", set: "a2p-wh-set-u18-1219-jobs", word: "politician", clue: "works in politics and wants your vote", pic: "" },
+      { id: "a2p-wh-u18-1219-hairdresser", set: "a2p-wh-set-u18-1219-jobs", word: "hairdresser", clue: "cuts and styles hair", pic: "" },
+      { id: "a2p-wh-u18-1219-presenter", set: "a2p-wh-set-u18-1219-jobs", word: "presenter", clue: "presents a programme on TV", pic: "" },
+      { id: "a2p-wh-u18-1219-journalist", set: "a2p-wh-set-u18-1219-jobs", word: "journalist", clue: "writes news stories", pic: "" },
+      { id: "a2p-wh-u18-1219-babysitter", set: "a2p-wh-set-u18-1219-jobs", word: "babysitter", clue: "looks after children when parents go out", pic: "" },
+      { id: "a2p-wh-u18-1219-lawyer", set: "a2p-wh-set-u18-1219-jobs", word: "lawyer", clue: "helps people with the law", pic: "" },
+      { id: "a2p-wh-u18-1219-pharmacist", set: "a2p-wh-set-u18-1219-jobs", word: "pharmacist", clue: "gives you medicine", pic: "" },
+      { id: "a2p-wh-u18-1219-coach", set: "a2p-wh-set-u18-1219-jobs", word: "coach", clue: "trains a sports team", pic: "" },
       { id: "a2p-wh-u16-blow", set: "a2p-wh-set-u16-experiments", word: "blow", clue: "___ on hot soup to cool it", pic: "" },
       { id: "a2p-wh-u16-tie", set: "a2p-wh-set-u16-experiments", word: "tie", clue: "___ your hair back", pic: "" },
       { id: "a2p-wh-u16-rub", set: "a2p-wh-set-u16-experiments", word: "rub", clue: "___ your hands together to warm them", pic: "" },
@@ -364,9 +443,11 @@ WU.content.hunt = [
       { id: "a2p-wh-regret", set: "a2p-wh-set-money", word: "regret", clue: "Feel sorry you did something: I ___ buying it.", pic: "" }
     ]
   },
-  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 17 Getting the Message Part 1 (16, 17 added 2026-12-12) ---------- */
+  /* ---------- 3. Intermediate (B1): Unit 9 The Future Is Now to Unit 18 We Love Celebs! (16, 17 added 2026-12-12; 17 Part 2, 18 added 2026-12-19) ---------- */
   {
     sets: [
+      { id: "b1-wh-set-u17-1219-opinions", name: "Unit 17 · Opinions" },
+      { id: "b1-wh-set-u18-1219-qualities", name: "Unit 18 · Qualities" },
       { id: "b1-wh-set-u16-film", name: "Unit 16 · Film" },
       { id: "b1-wh-set-u17-message", name: "Unit 17 · Verbs of communication" },
       { id: "b1-wh-set-u15-world", name: "Unit 15 · Artificial and natural world" },
@@ -379,6 +460,26 @@ WU.content.hunt = [
       { id: "b1-wh-set-tech", name: "Unit 9 · Technology" }
     ],
     words: [
+      { id: "b1-wh-u17-1219-fairly", set: "b1-wh-set-u17-1219-opinions", word: "fairly", clue: "a little: ___ confident", pic: "" },
+      { id: "b1-wh-u17-1219-pretty", set: "b1-wh-set-u17-1219-opinions", word: "pretty", clue: "quite (informal): a ___ large bedroom; ___ good", pic: "" },
+      { id: "b1-wh-u17-1219-quite", set: "b1-wh-set-u17-1219-opinions", word: "quite", clue: "I'm ___ a confident person.", pic: "" },
+      { id: "b1-wh-u17-1219-reasonably", set: "b1-wh-set-u17-1219-opinions", word: "reasonably", clue: "___ well-behaved (= fairly)", pic: "" },
+      { id: "b1-wh-u17-1219-whether", set: "b1-wh-set-u17-1219-opinions", word: "whether", clue: "She asked ___ I had lost my phone.", pic: "" },
+      { id: "b1-wh-u17-1219-opinion", set: "b1-wh-set-u17-1219-opinions", word: "opinion", clue: "In my ___, ...", pic: "" },
+      { id: "b1-wh-u17-1219-confident", set: "b1-wh-set-u17-1219-opinions", word: "confident", clue: "sure that you can do things well", pic: "" },
+      { id: "b1-wh-u17-1219-texting", set: "b1-wh-set-u17-1219-opinions", word: "texting", clue: "sending messages on your phone", pic: "" },
+      { id: "b1-wh-u17-1219-online", set: "b1-wh-set-u17-1219-opinions", word: "online", clue: "time ___: on the internet", pic: "" },
+      { id: "b1-wh-u18-1219-curious", set: "b1-wh-set-u18-1219-qualities", word: "curious", clue: "wanting to know about something", pic: "" },
+      { id: "b1-wh-u18-1219-mad", set: "b1-wh-set-u18-1219-qualities", word: "mad", clue: "very interested: ___ about football", pic: "" },
+      { id: "b1-wh-u18-1219-lonely", set: "b1-wh-set-u18-1219-qualities", word: "lonely", clue: "sad because you are alone", pic: "" },
+      { id: "b1-wh-u18-1219-shy", set: "b1-wh-set-u18-1219-qualities", word: "shy", clue: "nervous with people you don't know", pic: "" },
+      { id: "b1-wh-u18-1219-unexpected", set: "b1-wh-set-u18-1219-qualities", word: "unexpected", clue: "surprising: you didn't think it would happen", pic: "" },
+      { id: "b1-wh-u18-1219-nasty", set: "b1-wh-set-u18-1219-qualities", word: "nasty", clue: "very unkind", pic: "" },
+      { id: "b1-wh-u18-1219-charming", set: "b1-wh-set-u18-1219-qualities", word: "charming", clue: "pleasant, friendly and easy to like", pic: "" },
+      { id: "b1-wh-u18-1219-delighted", set: "b1-wh-set-u18-1219-qualities", word: "delighted", clue: "very pleased", pic: "" },
+      { id: "b1-wh-u18-1219-rude", set: "b1-wh-set-u18-1219-qualities", word: "rude", clue: "not polite", pic: "" },
+      { id: "b1-wh-u18-1219-annoyed", set: "b1-wh-set-u18-1219-qualities", word: "annoyed", clue: "a bit angry", pic: "" },
+      { id: "b1-wh-u18-1219-stressful", set: "b1-wh-set-u18-1219-qualities", word: "stressful", clue: "making you worried: a ___ day", pic: "" },
       { id: "b1-wh-u16-animated", set: "b1-wh-set-u16-film", word: "animated", clue: "___ films are made with drawings or computer images.", pic: "" },
       { id: "b1-wh-u16-recording", set: "b1-wh-set-u16-film", word: "recording", clue: "a film, song or sound that is kept", pic: "" },
       { id: "b1-wh-u16-appear", set: "b1-wh-set-u16-film", word: "appear", clue: "be seen in a film or on TV", pic: "" },

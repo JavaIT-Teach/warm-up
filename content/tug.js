@@ -7,6 +7,9 @@ window.WU = window.WU || {}; WU.content = WU.content || {};
 WU.content.tug = [
   /* ---------- 0. Beginner (A1) ---------- */
   { topics: [
+      { id: "wk1219-a1-t-house-vs-flat-u3", left: "a house", leftPic: "house", right: "a flat", rightPic: "city", frame: "___ is nice!" },
+      { id: "wk1219-a1-t-bath-vs-shower-u3", left: "a bath", leftPic: "bath", right: "a shower", rightPic: "shower", frame: "___ is nice!" },
+      { id: "wk1219-a1-t-tv-vs-computer-u3", left: "a TV", leftPic: "TV", right: "a computer", rightPic: "computer", frame: "___ is nice!" },
       { id: "a1-t-pizza-vs-burgers", left: "pizza", leftPic: "pizza", right: "burgers", rightPic: "burger" },
       { id: "a1-t-cats-vs-dogs", left: "cats", leftPic: "cat", right: "dogs", rightPic: "dog" },
       { id: "a1-t-apples-vs-bananas", left: "apples", leftPic: "apple", right: "bananas", rightPic: "banana" },
@@ -55,6 +58,10 @@ WU.content.tug = [
     ] },
   /* ---------- 1. Elementary (A2) ---------- */
   { topics: [
+      { id: "wk1219-a2-t-tv-vs-laptop-u17", left: "watching on TV", leftPic: "TV", right: "watching on a laptop", rightPic: "computer" },
+      { id: "wk1219-a2-t-live-vs-on-demand-u17", left: "watching sport live", leftPic: "football", right: "watching it on demand", rightPic: "phone" },
+      { id: "wk1219-a2-t-quiz-vs-talent-show-u17", left: "quiz shows", leftPic: "test", right: "talent shows", rightPic: "microphone" },
+      { id: "wk1219-a2-t-dog-vs-rabbit-u16", left: "looking after a dog", leftPic: "dog", right: "looking after a rabbit", rightPic: "rabbit" },
       { id: "wk1212-a2-t-mountains-vs-island-u15", left: "a holiday in the mountains", leftPic: "mountain", right: "a holiday on an island", rightPic: "island" },
       { id: "wk1212-a2-t-sunny-vs-snowy-u15", left: "sunny weather", leftPic: "sun", right: "snowy weather", rightPic: "snow" },
       { id: "wk1212-a2-t-wild-vs-farm-animals-u16", left: "wild animals", leftPic: "lion", right: "farm animals", rightPic: "chicken" },
@@ -108,6 +115,9 @@ WU.content.tug = [
     ] },
   /* ---------- 2. Pre-Intermediate (A2+) ---------- */
   { topics: [
+      { id: "wk1219-a2p-t-cafe-vs-walking-dogs-u18", left: "a weekend job in a café", leftPic: "coffee", right: "walking dogs", rightPic: "dog" },
+      { id: "wk1219-a2p-t-office-vs-outside-u18", left: "working in an office", leftPic: "computer", right: "working outside", rightPic: "tree" },
+      { id: "wk1219-a2p-t-well-paid-vs-helping-u18", left: "a job that pays well", leftPic: "money", right: "a job that helps people", rightPic: "nurse" },
       { id: "wk1212-a2p-t-science-vs-arts-u16", left: "science subjects", leftPic: "microscope", right: "arts subjects", rightPic: "a-draw" },
       { id: "wk1212-a2p-t-novel-vs-biography-u17", left: "a novel", leftPic: "book", right: "a biography", rightPic: "a-read" },
       { id: "wk1212-a2p-t-actor-vs-author-u17", left: "being an actor", leftPic: "camera", right: "being an author", rightPic: "a-write" },
@@ -161,6 +171,9 @@ WU.content.tug = [
     ] },
   /* ---------- 3. Intermediate (B1) ---------- */
   { topics: [
+      { id: "wk1219-b1-t-famous-vs-private-life-u18", left: "being famous", leftPic: "star", right: "having a private life", rightPic: "house" },
+      { id: "wk1219-b1-t-delivered-vs-cooking-u18", left: "having food delivered", leftPic: "pizza", right: "cooking it yourself", rightPic: "a-cook" },
+      { id: "wk1219-b1-t-selfie-vs-signed-photo-u18", left: "a selfie with a star", leftPic: "phone", right: "a signed photo", rightPic: "a-write" },
       { id: "wk1212-b1-t-face-to-face-vs-online-u17", left: "chatting face to face", leftPic: "friends", right: "chatting online", rightPic: "phone" },
       { id: "wk1212-b1-t-animated-vs-real-actors-u16", left: "animated films", leftPic: "a-draw", right: "films with real actors", rightPic: "camera" },
       { id: "wk1212-b1-t-director-vs-lead-role-u16", left: "directing a film", leftPic: "camera", right: "playing the lead role", rightPic: "star" },
